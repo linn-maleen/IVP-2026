@@ -1,0 +1,33 @@
+split,path,case,inspect,reference_time,baseline_train_result
+test,test/Phrontis-commons_wikimedia_org-braun-abw41-silver.jpg,Light dial,"Start here. Check the hub, angle origin and clockwise direction.",,
+test,test/Phrontis-commons_wikimedia_org-braun-abw30-black.jpg,Dark dial,Compare with the silver Braun dial. Check that polarity changes preserve both hands.,,
+test,test/samantha-gades-unsplash.jpg,Small wall clock,Check whether the detector finds the small dial above the plant.,,
+test,test/ivan-nemchinov-unsplash.jpg,Tiny square dial,Inspect the crop at native resolution. Record whether enough pixels survive resizing.,,
+test,test/willipuschel-pixabay.jpg,Open pocket watch,Check whether the circular lid attracts the detector away from the dial.,,
+test,test/the-9th-unsplash.jpg,Square frame,Check whether the hub can be located without a circular rim.,,
+test,test/karl-callwood-unsplash.jpg,Oblique dial,Compare the hand angles before and after ellipse rectification.,,
+test,test/altumcode-unsplash.jpg,Angled street clock,Inspect whether a tilted bracket or the projected rim pulls the centre estimate away from the hub.,,
+test,test/ruxanda-scutelnic-pexels.jpg,White on white,Compare local contrast with global thresholding on the pale face.,,
+test,test/tolu-akinyemi-unsplash.jpg,Diagonal shadow,Check whether the shadow boundary produces a stronger angular peak than a hand.,,
+test,test/Paolo-Neo-commons_wikimedia_org-maxim-wall-clock.jpg,Specular highlight,Check whether bright reflection at the pivot breaks radial continuity.,,
+test,test/seldina-pehlic-unsplash.jpg,Open Roman dial,Check whether the long decorative strokes compete with the hands.,,
+test,test/sunriseforever-pixabay.jpg,Cutlery markers,Check whether outer radial decorations win the hand-length comparison.,,
+test,test/didgeman-pixabay.jpg,Hands near twelve,Inspect the angular profile near twelve before suppressing adjacent peaks.,,
+test,test/srijan-mohan-unsplash.jpg,Subsidiary dial,Check whether short strokes on the small inner dial affect hand selection.,,
+test,test/Joe-Futrelle-commons_wikimedia_org-circular-quartz-clock.jpg,Coloured thin hand,Compare luminance and colour crops when deciding which two hands give the time.,,
+test,test/alexas-792291_pixabay.jpg,Grass occlusion,Does the upper rim provide enough evidence to span the hidden lower arc?,,
+test,test/Studio-Alijn-commons_wikimedia_org-yellow-junghans-alarm.jpg,Rounded corners,Compare the rounded housing with the boundary of the dark dial.,,
+test,test/Amit-Lonen-commons_wikimedia_org-blue-ikea-alarm.jpg,Square housing,Does the outline enclose the inner dial or the outer blue case?,,
+test,test/efrem-efre-pexels.jpg,Brick behind hands,Inspect how masonry edges compete with the perimeter and markers.,,
+train,train/ocean-ng-unsplash.jpg,Clean reference,Verify the clockwise angle convention and the conversion to hh:mm.,10:08,10:09
+train,train/akshar-dave-2-unsplash.jpg,Reversed polarity,Check foreground polarity on a black face.,10:07,no circle
+train,train/carlos-guevara-pexels.jpg,Small tower clock,Check scale search and retain native detail in the face crop.,06:42,no circle
+train,train/PauloAvida-commons_wikimedia_org-rectangular-dojana-clock.jpg,Rectangular dial,Inspect the centre estimate when circular-rim evidence is weak.,07:32,no circle
+train,train/yanghong-yu-unsplash.jpg,Perspective,Compare hand bearings before and after rectification.,05:59,06:38
+train,train/mikhail-nilov-pexels.jpg,Low contrast,Compare local and global contrast on the same face.,02:03,no circle
+train,train/chirayu-trivedi-2-unsplash.jpg,No continuous rim,Inspect whether the hub is found using the hands and isolated markers.,11:06,no circle
+train,train/joan-tran-unsplash.jpg,Extra thin hand,Inspect length and width of all radial candidates.,10:09,09:47
+train,train/652234-pixabay.jpg,Nearby hands,Check whether smoothing merges two hands close to twelve.,12:03,12:03
+train,train/Slcreza-commons_wikimedia_org-casio-wall-clock.jpg,Nearly aligned hands,Check whether the time decoder can assign two hands within the exclusion angle.,07:34,06:32
+train,train/alexas_pixabay_001.jpg,Weathered face,Inspect whether vertical streaks produce false radial support.,11:55,11:32
+train,train/variousphotography-pixabay.jpg,Wood-grain face,Compare true hand directions with grain and numeral edges.,12:04,12:34
