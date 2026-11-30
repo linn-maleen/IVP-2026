@@ -1,0 +1,251 @@
+split,row,path,status,note
+train,1,train/mikebird-pexels.jpg,correct,
+train,2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,
+train,3,train/isaac-martin-unsplash.jpg,correct,
+train,4,train/pixabay-pexels.jpg,correct,
+train,5,train/kathyryn-tripp-unsplash.jpg,borderline,Oval extends above and below bezel
+train,6,train/akshar-dave-2-unsplash.jpg,correct,
+train,7,train/ace-lang-unsplash.jpg,correct,
+train,8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,
+train,9,train/jonny-gios-unsplash.jpg,correct,
+train,10,train/ruslansikunov-coffee-pixabay.jpg,correct,
+train,11,train/pasja1000-pixabay.jpg,correct,
+train,12,train/content-pixie-unsplash.jpg,borderline,Undersized and shifted left
+train,13,train/mikhail-nilov-pexels.jpg,correct,
+train,14,train/yaniv-knobel-unsplash.jpg,borderline,Fit extends below face
+train,15,train/Silent-killer18-commons_wikimedia_org-pink-alarm-clock.jpg,correct,
+train,16,train/julius-dollefeld-unsplash.jpg,correct,
+train,17,train/Air-fans-commons_wikimedia_org-coca-cola-clock.jpg,correct,
+train,18,train/lukas-blazek-unsplash.jpg,correct,
+train,19,train/rory-mckeever-unsplash.jpg,correct,
+train,20,train/carlos-guevara-pexels.jpg,correct,
+train,21,train/chirayu-trivedi-2-unsplash.jpg,miss,One hour marker
+train,22,train/variousphotography-pixabay.jpg,correct,
+train,23,train/pdphotos-pixabay.jpg,correct,
+train,24,train/nathan-dumlao-unsplash.jpg,correct,
+train,25,train/yash-parashar-2-unsplash.jpg,correct,
+train,26,train/engin-akyurt-2-unsplash.jpg,correct,
+train,27,train/ondrej-supitar-unsplash.jpg,correct,
+train,28,train/ximena-balderas-unsplash.jpg,correct,
+train,29,train/joan-tran-unsplash.jpg,correct,
+train,30,train/tookapic-pixabay.jpg,borderline,Cuts inside the left dial margin
+train,31,train/zoshua-colah-unsplash.jpg,correct,
+train,32,train/yanghong-yu-unsplash.jpg,correct,
+train,33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,
+train,34,train/djedj-pixabay.jpg,correct,
+train,35,train/peyman-shojaei-unsplash.jpg,correct,
+train,36,train/coyot-pixabay.jpg,correct,
+train,37,train/jessica-mangano-unsplash.jpg,correct,
+train,38,train/sevenstormphotography-pexels_001.jpg,miss,Marks above the dial
+train,39,train/ruslansikunov-pixabay_001.jpg,borderline,Cuts across left-side numerals
+train,40,train/adhitya-sibikumar-unsplash.jpg,correct,
+train,41,train/turker-buk-turgut-pexels.jpg,miss,Clock support and lower housing
+train,42,train/abdul-artega-unsplash.jpg,correct,
+train,43,train/dpsinghbhullar-pexels.jpg,correct,
+train,44,train/damir-pexels.jpg,correct,
+train,45,train/alexas_pixabay_001.jpg,miss,Right half of face
+train,46,train/monoar_cgi-pixabay.jpg,miss,Tabletop object below clock
+train,47,train/necip-duman-pexels.jpg,correct,
+train,48,train/PauloAvida-commons_wikimedia_org-rectangular-dojana-clock.jpg,correct,
+train,49,train/k-unsplash.jpg,correct,
+train,50,train/alexas-4125858_pixabay.jpg,correct,
+train,51,train/krebsatka-pexels.jpg,correct,
+train,52,train/sikunovruslan-pexels.jpg,borderline,Tall oval extends into bells and base
+train,53,train/Sridhar-Rao-commons_wikimedia_org-black-gold-rolex-clock.jpg,correct,
+train,54,train/linda-gerbec-unsplash.jpg,borderline,Extends into bracket below face
+train,55,train/waynejackson-pexels.jpg,correct,
+train,56,train/Stefi123-commons_wikimedia_org-square-silvoz-clock.jpg,correct,
+train,57,train/652234-pixabay.jpg,correct,
+train,58,train/shiona-das-unsplash.jpg,correct,
+train,59,train/jason-tirta-unsplash.jpg,borderline,Slanted oval cuts off upper numerals
+train,60,train/ihor-lypnytskyi-pexels.jpg,miss,Tower panel around clock
+train,61,train/daniil-onischenko-unsplash.jpg,correct,
+train,62,train/yash-parashar-3-unsplash.jpg,miss,Wood background beside watch
+train,63,train/Islander61-commons_wikimedia_org-red-wall-clock.jpg,correct,
+train,64,train/Slcreza-commons_wikimedia_org-casio-wall-clock.jpg,correct,
+train,65,train/alexas-364076_pixabay.jpg,correct,
+train,66,train/mayya666-pixabay.jpg,correct,
+train,67,train/elijah-grimm-unsplash.jpg,correct,
+train,68,train/publicdomainpictures-pixabay_001.jpg,correct,
+train,69,train/ali-berke-gul-pexels.jpg,correct,
+train,70,train/rodolfo-barretto-unsplash.jpg,correct,
+train,71,train/ali-bokhari-unsplash.jpg,correct,
+train,72,train/justin-dyer-unsplash.jpg,correct,
+train,73,train/will-grobbelaar-unsplash.jpg,correct,
+train,74,train/congerdesign-new-year-pixabay.jpg,borderline,Tall oval extends above face
+train,75,train/conor-murphy-unsplash.jpg,miss,Part of a Roman numeral
+train,76,train/concha-mayo-unsplash.jpg,correct,
+train,77,train/chiara-guercio-unsplash.jpg,correct,
+train,78,train/imad-alassiry-unsplash.jpg,correct,
+train,79,train/indra-projects-4-unsplash.jpg,correct,
+train,80,train/Adoscam-commons_wikimedia_org-gold-white-wall-clock.jpg,correct,
+train,81,train/jimmykphotos-pexels.jpg,borderline,Square panel around circular dial
+train,82,train/piro4d-the-summer-pixabay.jpg,correct,
+train,83,train/Zv0486-commonswiki-commons_wikimedia_org-white-two-hand-clock.jpg,correct,
+train,84,train/ruslansikunov-pixabay_002.jpg,borderline,Cuts off left edge of face
+train,85,train/monikawl999-pixabay.jpg,miss,Ornament above dial
+train,86,train/immo-wegmann-unsplash.jpg,correct,
+train,87,train/Head-commons_wikimedia_org-plain-wall-clock.jpg,correct,
+train,88,train/tumisu-pixabay.jpg,correct,
+train,89,train/Chippollino-commons_wikimedia_org-gold-woven-frame-clock.jpg,correct,
+train,90,train/thepaintedsquare-pexels.jpg,correct,
+train,91,train/ocean-ng-unsplash.jpg,correct,
+train,92,train/tubagus-andri-maulana-unsplash.jpg,correct,
+train,93,train/piro4d-alarm-clock-pixabay.jpg,correct,
+train,94,train/Banffy-commons_wikimedia_org-braun-4765-alarm.jpg,correct,
+train,95,train/brandi-redd-unsplash.jpg,correct,
+train,96,train/joshua-hoehne-2-unsplash.jpg,correct,
+train,97,train/teodora-popa-unsplash.jpg,correct,
+train,98,train/maria-ionova-unsplash.jpg,correct,
+train,99,train/alexas_pixabay_002.jpg,correct,
+train,100,train/koolshooters-pexels.jpg,correct,
+test,1,test/ruslansikunov-pixabay_003.jpg,correct,
+test,2,test/felix-mittermeier-pexels.jpg,correct,
+test,3,test/introspectivedsgn-pexels.jpg,correct,
+test,4,test/Luispihormiguero-commons_wikimedia_org-white-minimal-clock.jpg,correct,
+test,5,test/khadeeja-yasser-unsplash.jpg,borderline,Cuts across the upper hour marks
+test,6,test/obpia30-pixabay.jpg,correct,
+test,7,test/time-pixabay.jpg,borderline,"Undersized, offset on the dial"
+test,8,test/indra-projects-unsplash.jpg,correct,
+test,9,test/ignacio-estevo-unsplash.jpg,correct,
+test,10,test/erik-mclean-unsplash.jpg,miss,Full pendulum case
+test,11,test/joshua-hoehne-unsplash.jpg,correct,
+test,12,test/call-me-fred-nw-unsplash.jpg,correct,
+test,13,test/majid-rangraz-unsplash.jpg,correct,
+test,14,test/wal_172619-pixabay.jpg,miss,Ceiling detail beside dial
+test,15,test/ruxanda-scutelnic-pexels.jpg,correct,
+test,16,test/farfalina-pexels.jpg,borderline,Includes offset architectural moulding
+test,17,test/malte-gottschalk-pexels.jpg,correct,
+test,18,test/trishaan-bairwa-unsplash.jpg,borderline,Extends onto wall at left
+test,19,test/akshar-dave-unsplash.jpg,correct,
+test,20,test/s-h-a-r-ee-q-a-unsplash.jpg,correct,
+test,21,test/ekk814-pixabay.jpg,correct,
+test,22,test/isaac-maffeis-2-unsplash.jpg,miss,Decorative rosette above dial
+test,23,test/Studio-Alijn-commons_wikimedia_org-yellow-junghans-alarm.jpg,correct,
+test,24,test/alexas-pixabay_001.jpg,correct,
+test,25,test/Ocrein-commons_wikimedia_org-white-wall-clock.jpg,miss,One numeral
+test,26,test/malvestida-unsplash.jpg,correct,
+test,27,test/stocksnap-pixabay.jpg,correct,
+test,28,test/pexels-pixabay_001.jpg,borderline,Rounded fit on square face
+test,29,test/ales-krivec-unsplash.jpg,correct,
+test,30,test/juliane-richards-pexels.jpg,correct,
+test,31,test/khfalk-tower-pixabay.jpg,correct,
+test,32,test/adrien-robert-unsplash.jpg,correct,
+test,33,test/samantha-gades-unsplash.jpg,correct,
+test,34,test/katniss12-alarm-pixabay.jpg,correct,
+test,35,test/publicdomainpictures-pixabay_002.jpg,correct,
+test,36,test/ewei2805-pexels.jpg,correct,
+test,37,test/tina-bach-unsplash.jpg,correct,
+test,38,test/Air-fans-commons_wikimedia_org-white-calendar-clock.jpg,correct,
+test,39,test/the-daphne-lens-pexels.jpg,miss,Part of a Roman numeral
+test,40,test/antgarprats-pixabay.jpg,correct,
+test,41,test/deepak-yadav-pexels.jpg,correct,
+test,42,test/Corvin76-commons_wikimedia_org-silver-wall-clock.jpg,correct,
+test,43,test/siempre3e-pexels-2.jpg,correct,
+test,44,test/Oyvind-Holmstad-commons_wikimedia_org-white-junghans-alarm.jpg,correct,
+test,45,test/berkecanavci-pexels.jpg,miss,Small section of dial
+test,46,test/nowbelov-unsplash.jpg,correct,
+test,47,test/alexas-4189793_pixabay.jpg,borderline,Slants out into grass at lower right
+test,48,test/mrgajowy3-pixabay.jpg,borderline,Cuts across outer numerals
+test,49,test/rochelle-lee-unsplash.jpg,correct,
+test,50,test/marsha-levina-unsplash.jpg,correct,
+test,51,test/brady-leavell-unsplash.jpg,miss,Window panel beside dial
+test,52,test/hao-feng-unsplash.jpg,miss,Large region extending into background
+test,53,test/daria-ivanenko-pexels.jpg,correct,
+test,54,test/Phrontis-commons_wikimedia_org-braun-abw41-silver.jpg,correct,
+test,55,test/Air-fans-commons_wikimedia_org-grey-green-wall-clock.jpg,correct,
+test,56,test/alexas-pixabay_002.jpg,miss,Alarm handle and bells
+test,57,test/efrem-efre-pexels.jpg,miss,One masonry marker
+test,58,test/alex-unsplash.jpg,miss,Facade and part of face
+test,59,test/pawel-czerwinski-unsplash.jpg,correct,
+test,60,test/srijan-mohan-unsplash.jpg,correct,
+test,61,test/mpho-mojapelo-unsplash.jpg,correct,
+test,62,test/foto-retusz-clock-pixabay.jpg,correct,
+test,63,test/Joe-Futrelle-commons_wikimedia_org-circular-quartz-clock.jpg,correct,
+test,64,test/julian-hochgesang-unsplash.jpg,correct,
+test,65,test/kaleb-simanton-unsplash.jpg,correct,
+test,66,test/Amit-Lonen-commons_wikimedia_org-blue-ikea-alarm.jpg,correct,
+test,67,test/murat-ilik-unsplash.jpg,correct,
+test,68,test/domeckopol-pixabay.jpg,correct,
+test,69,test/szucs-laszlo-unsplash.jpg,correct,
+test,70,test/tillbrmnn-pixabay.jpg,correct,
+test,71,test/publicdomainpictures-pixabay_003.jpg,correct,
+test,72,test/amanda-jones-unsplash.jpg,correct,
+test,73,test/willipuschel-pixabay.jpg,correct,
+test,74,test/rohit-jawalkar-unsplash.jpg,borderline,Outline shifted up and left
+test,75,test/Mettness-commons_wikimedia_org-anker-alarm.jpg,correct,
+test,76,test/mari-helin-unsplash.jpg,correct,
+test,77,test/Phrontis-commons_wikimedia_org-braun-abw30-black.jpg,correct,
+test,78,test/learnersoumya-pexels.jpg,correct,
+test,79,test/siempre3e-pexels.jpg,correct,
+test,80,test/mitrey-pixabay.jpg,correct,
+test,81,test/matthew-wiebe-unsplash.jpg,correct,
+test,82,test/olaseni-omoare-pexels.jpg,correct,
+test,83,test/altumcode-unsplash.jpg,correct,
+test,84,test/debby-hudson-unsplash.jpg,correct,
+test,85,test/fotios-photos-pexels.jpg,correct,
+test,86,test/tolu-akinyemi-unsplash.jpg,correct,
+test,87,test/prometheus-unsplash.jpg,correct,
+test,88,test/steve-a-johnson-unsplash.jpg,correct,
+test,89,test/tyler-hardie-unsplash.jpg,miss,Side of clock housing
+test,90,test/iridial-unsplash.jpg,correct,
+test,91,test/bantar-prakoso-unsplash.jpg,correct,
+test,92,test/juliachancejc-pixabay.jpg,miss,Upper-right part of dial
+test,93,test/reynaldoyodia-pexels.jpg,correct,
+test,94,test/peter-heymans-unsplash.jpg,borderline,"Includes right-side housing, cuts off left face"
+test,95,test/isaac-maffeis-unsplash.jpg,miss,Rosette above dial
+test,96,test/roshan-chakkeeri-unsplash.jpg,correct,
+test,97,test/evgeniya-kuzmina-pexels.jpg,correct,
+test,98,test/pexels-pixabay_002.jpg,correct,
+test,99,test/sunriseforever-pixabay.jpg,miss,Cutlery and right half of face
+test,100,test/alexas-1254213_pixabay.jpg,correct,
+test,101,test/didgeman-pixabay.jpg,correct,
+test,102,test/adriano-pucciarelli-unsplash.jpg,borderline,Extends into base below dial
+test,103,test/denise-jans-unsplash.jpg,correct,
+test,104,test/Anka-Albrecht-commons_wikimedia_org-black-twin-bell-alarm.jpg,correct,
+test,105,test/tommy-sze-unsplash.jpg,correct,
+test,106,test/seldina-pehlic-unsplash.jpg,correct,
+test,107,test/raghavendra-mithare-unsplash.jpg,correct,
+test,108,test/alexas-792291_pixabay.jpg,borderline,Cuts inside the visible right rim
+test,109,test/indra-projects-2-unsplash.jpg,correct,
+test,110,test/negativespace-pexels.jpg,correct,
+test,111,test/Kacper-Perschke-commons_wikimedia_org-black-tcm-wall-clock.jpg,correct,
+test,112,test/rachur-anil-kumar-unsplash.jpg,borderline,Cuts across right-side numerals
+test,113,test/kiran-ck-unsplash.jpg,correct,
+test,114,test/Air-fans-commons_wikimedia_org-silver-seta-clock.jpg,correct,
+test,115,test/mabelamber-pixabay.jpg,correct,
+test,116,test/n-i-e-r-o-s-h-o-t-s-pexels.jpg,correct,
+test,117,test/vp68-pixabay.jpg,correct,
+test,118,test/vitolda-klein-unsplash.jpg,correct,
+test,119,test/congerdesign-pixabay.jpg,miss,Left edge of housing and dial
+test,120,test/the-9th-unsplash.jpg,borderline,Circle misses square corners
+test,121,test/indra-projects-5-unsplash.jpg,correct,
+test,122,test/towfiqu-barbhuiya-unsplash.jpg,correct,
+test,123,test/insung-yoon-unsplash.jpg,correct,
+test,124,test/karl-callwood-unsplash.jpg,correct,
+test,125,test/aedrian-salazar-unsplash.jpg,correct,
+test,126,test/shuliak-pexels.jpg,correct,
+test,127,test/leahrstark-pixabay.jpg,correct,
+test,128,test/mabelamber-pexels.jpg,correct,
+test,129,test/Paolo-Neo-commons_wikimedia_org-maxim-wall-clock.jpg,correct,
+test,130,test/voltamax-pixabay.jpg,correct,
+test,131,test/badhon-ebrahim-unsplash.jpg,correct,
+test,132,test/Kskhh-commons_wikimedia_org-dojana-round-clock.jpg,correct,
+test,133,test/ivan-nemchinov-unsplash.jpg,correct,
+test,134,test/wastedgeneration-pixabay.jpg,correct,
+test,135,test/julia-tretel-unsplash.jpg,correct,
+test,136,test/anthony-derosa-pexels.jpg,correct,
+test,137,test/sevenstormphotography-pexels_002.jpg,correct,
+test,138,test/alexas-5017535_pixabay.jpg,correct,
+test,139,test/Islam90-commons_wikimedia_org-cream-wall-clock.jpg,miss,One numeral
+test,140,test/indraprojectsofficial-pexels.jpg,correct,
+test,141,test/Hardyplants-commons_wikimedia_org-westclox-wall-clock.jpg,correct,
+test,142,test/turan-kadir-kara-pexels.jpg,correct,
+test,143,test/16871531-pixabay.jpg,correct,
+test,144,test/maksim-zhashkevych-unsplash.jpg,correct,
+test,145,test/kapa65-pixabay.jpg,miss,Building around clock
+test,146,test/ivan-diaz-unsplash.jpg,correct,
+test,147,test/jatocreate-pixabay.jpg,correct,
+test,148,test/GP-commons_wikimedia_org-red-alarm-clock.jpg,correct,
+test,149,test/clickerhappy-pixabay.jpg,miss,One numeral
+test,150,test/annie-le-unsplash.jpg,correct,

@@ -1,0 +1,501 @@
+row,path,reader,truth,prediction,error,main_found,both,ordered,peak_oracle,bearing_run_prediction
+1,train/mikebird-pexels.jpg,main,193,191,2,True,True,True,True,191
+1,train/mikebird-pexels.jpg,polar contrast,193,194,1,True,True,True,True,194
+1,train/mikebird-pexels.jpg,polar shape,193,17,176,True,False,False,True,17
+1,train/mikebird-pexels.jpg,rays,193,194,1,True,True,True,True,194
+1,train/mikebird-pexels.jpg,main on pooled dial,193,197,4,True,True,False,True,197
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,main,369,369,0,True,True,True,True,369
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,polar contrast,369,360,9,True,False,False,True,360
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,polar shape,369,360,9,True,False,False,True,360
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,rays,369,360,9,True,False,False,True,360
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,main on pooled dial,369,377,8,True,False,False,True,377
+3,train/isaac-martin-unsplash.jpg,main,614,719,105,True,False,False,False,719
+3,train/isaac-martin-unsplash.jpg,polar contrast,614,510,104,True,False,False,False,510
+3,train/isaac-martin-unsplash.jpg,polar shape,614,390,224,True,False,False,False,390
+3,train/isaac-martin-unsplash.jpg,rays,614,374,240,True,False,False,False,374
+3,train/isaac-martin-unsplash.jpg,main on pooled dial,614,510,104,True,False,False,False,510
+4,train/pixabay-pexels.jpg,main,449,448,1,True,True,True,True,448
+4,train/pixabay-pexels.jpg,polar contrast,449,449,0,True,True,True,True,449
+4,train/pixabay-pexels.jpg,polar shape,449,449,0,True,True,True,True,449
+4,train/pixabay-pexels.jpg,rays,449,449,0,True,True,True,True,449
+4,train/pixabay-pexels.jpg,main on pooled dial,449,449,0,True,True,True,True,449
+5,train/kathyryn-tripp-unsplash.jpg,main,447,338,109,True,False,False,True,338
+5,train/kathyryn-tripp-unsplash.jpg,polar contrast,447,448,1,True,True,True,True,448
+5,train/kathyryn-tripp-unsplash.jpg,polar shape,447,434,13,True,False,False,True,434
+5,train/kathyryn-tripp-unsplash.jpg,rays,447,160,287,True,False,False,True,160
+5,train/kathyryn-tripp-unsplash.jpg,main on pooled dial,447,508,61,True,False,False,True,508
+6,train/akshar-dave-2-unsplash.jpg,main,607,0,113,False,False,False,True,0
+6,train/akshar-dave-2-unsplash.jpg,polar contrast,607,607,0,False,True,True,True,607
+6,train/akshar-dave-2-unsplash.jpg,polar shape,607,607,0,False,True,True,True,607
+6,train/akshar-dave-2-unsplash.jpg,rays,607,607,0,False,True,True,True,607
+6,train/akshar-dave-2-unsplash.jpg,main on pooled dial,607,607,0,False,True,True,True,607
+7,train/ace-lang-unsplash.jpg,main,113,0,113,False,False,False,False,0
+7,train/ace-lang-unsplash.jpg,polar contrast,113,609,224,False,False,False,False,609
+7,train/ace-lang-unsplash.jpg,polar shape,113,110,3,False,False,False,False,110
+7,train/ace-lang-unsplash.jpg,rays,113,531,302,False,False,False,False,531
+7,train/ace-lang-unsplash.jpg,main on pooled dial,113,589,244,False,False,False,False,589
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,main,610,130,240,True,False,False,True,130
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,polar contrast,610,250,360,True,False,False,True,250
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,polar shape,610,381,229,True,False,False,True,381
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,rays,610,500,110,True,False,False,True,500
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,main on pooled dial,610,130,240,True,False,False,True,130
+9,train/jonny-gios-unsplash.jpg,main,651,650,1,True,True,True,True,650
+9,train/jonny-gios-unsplash.jpg,polar contrast,651,611,40,True,False,False,True,611
+9,train/jonny-gios-unsplash.jpg,polar shape,651,611,40,True,False,False,True,611
+9,train/jonny-gios-unsplash.jpg,rays,651,612,39,True,False,False,True,612
+9,train/jonny-gios-unsplash.jpg,main on pooled dial,651,651,0,True,True,True,True,651
+10,train/ruslansikunov-coffee-pixabay.jpg,main,424,663,239,True,False,False,True,663
+10,train/ruslansikunov-coffee-pixabay.jpg,polar contrast,424,416,8,True,False,False,True,416
+10,train/ruslansikunov-coffee-pixabay.jpg,polar shape,424,356,68,True,False,False,True,356
+10,train/ruslansikunov-coffee-pixabay.jpg,rays,424,426,2,True,False,False,True,426
+10,train/ruslansikunov-coffee-pixabay.jpg,main on pooled dial,424,423,1,True,True,True,True,423
+11,train/pasja1000-pixabay.jpg,main,69,125,56,True,True,False,True,125
+11,train/pasja1000-pixabay.jpg,polar contrast,69,125,56,True,True,False,True,125
+11,train/pasja1000-pixabay.jpg,polar shape,69,125,56,True,True,False,True,125
+11,train/pasja1000-pixabay.jpg,rays,69,125,56,True,True,False,True,125
+11,train/pasja1000-pixabay.jpg,main on pooled dial,69,70,1,True,True,True,True,70
+12,train/content-pixie-unsplash.jpg,main,220,220,0,True,True,True,True,220
+12,train/content-pixie-unsplash.jpg,polar contrast,220,340,120,True,False,False,True,340
+12,train/content-pixie-unsplash.jpg,polar shape,220,220,0,True,True,True,True,220
+12,train/content-pixie-unsplash.jpg,rays,220,344,124,True,False,False,True,344
+12,train/content-pixie-unsplash.jpg,main on pooled dial,220,220,0,True,True,True,True,220
+13,train/mikhail-nilov-pexels.jpg,main,123,0,123,False,False,False,True,0
+13,train/mikhail-nilov-pexels.jpg,polar contrast,123,4,119,False,False,False,True,4
+13,train/mikhail-nilov-pexels.jpg,polar shape,123,60,63,False,False,False,True,60
+13,train/mikhail-nilov-pexels.jpg,rays,123,4,119,False,False,False,True,4
+13,train/mikhail-nilov-pexels.jpg,main on pooled dial,123,15,108,False,False,False,True,15
+14,train/yaniv-knobel-unsplash.jpg,main,346,192,154,True,False,False,False,120
+14,train/yaniv-knobel-unsplash.jpg,polar contrast,346,691,345,True,False,False,False,691
+14,train/yaniv-knobel-unsplash.jpg,polar shape,346,691,345,True,False,False,False,691
+14,train/yaniv-knobel-unsplash.jpg,rays,346,361,15,True,False,False,False,361
+14,train/yaniv-knobel-unsplash.jpg,main on pooled dial,346,257,89,True,False,False,False,257
+15,train/Silent-killer18-commons_wikimedia_org-pink-alarm-clock.jpg,main,679,681,2,True,False,False,True,681
+15,train/Silent-killer18-commons_wikimedia_org-pink-alarm-clock.jpg,polar contrast,679,258,299,True,False,False,True,258
+15,train/Silent-killer18-commons_wikimedia_org-pink-alarm-clock.jpg,polar shape,679,678,1,True,True,True,True,678
+15,train/Silent-killer18-commons_wikimedia_org-pink-alarm-clock.jpg,rays,679,204,245,True,False,False,True,204
+15,train/Silent-killer18-commons_wikimedia_org-pink-alarm-clock.jpg,main on pooled dial,679,237,278,True,True,False,True,237
+16,train/julius-dollefeld-unsplash.jpg,main,335,28,307,True,False,False,True,28
+16,train/julius-dollefeld-unsplash.jpg,polar contrast,335,426,91,True,False,False,True,426
+16,train/julius-dollefeld-unsplash.jpg,polar shape,335,276,59,True,False,False,True,276
+16,train/julius-dollefeld-unsplash.jpg,rays,335,426,91,True,False,False,True,426
+16,train/julius-dollefeld-unsplash.jpg,main on pooled dial,335,276,59,True,False,False,True,276
+17,train/Air-fans-commons_wikimedia_org-coca-cola-clock.jpg,main,430,549,119,True,False,False,True,549
+17,train/Air-fans-commons_wikimedia_org-coca-cola-clock.jpg,polar contrast,430,431,1,True,True,True,True,431
+17,train/Air-fans-commons_wikimedia_org-coca-cola-clock.jpg,polar shape,430,431,1,True,True,True,True,431
+17,train/Air-fans-commons_wikimedia_org-coca-cola-clock.jpg,rays,430,431,1,True,True,True,True,431
+17,train/Air-fans-commons_wikimedia_org-coca-cola-clock.jpg,main on pooled dial,430,432,2,True,True,True,True,432
+18,train/lukas-blazek-unsplash.jpg,main,138,138,0,True,True,True,True,138
+18,train/lukas-blazek-unsplash.jpg,polar contrast,138,219,81,True,False,False,True,219
+18,train/lukas-blazek-unsplash.jpg,polar shape,138,219,81,True,False,False,True,219
+18,train/lukas-blazek-unsplash.jpg,rays,138,219,81,True,False,False,True,219
+18,train/lukas-blazek-unsplash.jpg,main on pooled dial,138,138,0,True,True,True,True,138
+19,train/rory-mckeever-unsplash.jpg,main,390,390,0,True,True,True,True,390
+19,train/rory-mckeever-unsplash.jpg,polar contrast,390,364,26,True,False,False,True,364
+19,train/rory-mckeever-unsplash.jpg,polar shape,390,331,59,True,False,False,True,331
+19,train/rory-mckeever-unsplash.jpg,rays,390,390,0,True,True,True,True,390
+19,train/rory-mckeever-unsplash.jpg,main on pooled dial,390,392,2,True,False,False,True,392
+20,train/carlos-guevara-pexels.jpg,main,402,0,318,False,False,False,False,0
+20,train/carlos-guevara-pexels.jpg,polar contrast,402,523,121,False,False,False,False,523
+20,train/carlos-guevara-pexels.jpg,polar shape,402,162,240,False,False,False,False,162
+20,train/carlos-guevara-pexels.jpg,rays,402,462,60,False,False,False,False,462
+20,train/carlos-guevara-pexels.jpg,main on pooled dial,402,342,60,False,False,False,False,342
+21,train/chirayu-trivedi-2-unsplash.jpg,main,666,0,54,False,False,False,False,0
+21,train/chirayu-trivedi-2-unsplash.jpg,polar contrast,666,295,349,False,False,False,False,295
+21,train/chirayu-trivedi-2-unsplash.jpg,polar shape,666,295,349,False,False,False,False,295
+21,train/chirayu-trivedi-2-unsplash.jpg,rays,666,683,17,False,False,False,False,683
+21,train/chirayu-trivedi-2-unsplash.jpg,main on pooled dial,666,657,9,False,False,False,False,657
+22,train/variousphotography-pixabay.jpg,main,4,34,30,True,False,False,False,34
+22,train/variousphotography-pixabay.jpg,polar contrast,4,366,358,True,False,False,False,366
+22,train/variousphotography-pixabay.jpg,polar shape,4,366,358,True,False,False,False,366
+22,train/variousphotography-pixabay.jpg,rays,4,89,85,True,False,False,False,89
+22,train/variousphotography-pixabay.jpg,main on pooled dial,4,27,23,True,False,False,False,27
+23,train/pdphotos-pixabay.jpg,main,244,460,216,True,False,False,False,460
+23,train/pdphotos-pixabay.jpg,polar contrast,244,65,179,True,False,False,False,65
+23,train/pdphotos-pixabay.jpg,polar shape,244,5,239,True,False,False,False,5
+23,train/pdphotos-pixabay.jpg,rays,244,60,184,True,False,False,False,60
+23,train/pdphotos-pixabay.jpg,main on pooled dial,244,245,1,True,True,True,False,245
+24,train/nathan-dumlao-unsplash.jpg,main,148,313,165,True,True,False,True,313
+24,train/nathan-dumlao-unsplash.jpg,polar contrast,148,149,1,True,True,True,True,149
+24,train/nathan-dumlao-unsplash.jpg,polar shape,148,149,1,True,True,True,True,149
+24,train/nathan-dumlao-unsplash.jpg,rays,148,149,1,True,True,True,True,149
+24,train/nathan-dumlao-unsplash.jpg,main on pooled dial,148,149,1,True,True,True,True,149
+25,train/yash-parashar-2-unsplash.jpg,main,454,455,1,True,True,True,True,455
+25,train/yash-parashar-2-unsplash.jpg,polar contrast,454,694,240,True,False,False,True,694
+25,train/yash-parashar-2-unsplash.jpg,polar shape,454,418,36,True,False,False,True,418
+25,train/yash-parashar-2-unsplash.jpg,rays,454,454,0,True,True,True,True,454
+25,train/yash-parashar-2-unsplash.jpg,main on pooled dial,454,454,0,True,True,True,True,454
+26,train/engin-akyurt-2-unsplash.jpg,main,706,195,209,True,False,False,True,195
+26,train/engin-akyurt-2-unsplash.jpg,polar contrast,706,545,161,True,False,False,True,545
+26,train/engin-akyurt-2-unsplash.jpg,polar shape,706,425,281,True,False,False,True,425
+26,train/engin-akyurt-2-unsplash.jpg,rays,706,545,161,True,False,False,True,545
+26,train/engin-akyurt-2-unsplash.jpg,main on pooled dial,706,195,209,True,False,False,True,195
+27,train/ondrej-supitar-unsplash.jpg,main,278,0,278,False,False,False,True,0
+27,train/ondrej-supitar-unsplash.jpg,polar contrast,278,360,82,False,False,False,True,360
+27,train/ondrej-supitar-unsplash.jpg,polar shape,278,390,112,False,False,False,True,390
+27,train/ondrej-supitar-unsplash.jpg,rays,278,360,82,False,False,False,True,360
+27,train/ondrej-supitar-unsplash.jpg,main on pooled dial,278,278,0,False,True,True,True,278
+28,train/ximena-balderas-unsplash.jpg,main,196,228,32,True,False,False,True,228
+28,train/ximena-balderas-unsplash.jpg,polar contrast,196,329,133,True,False,False,True,329
+28,train/ximena-balderas-unsplash.jpg,polar shape,196,29,167,True,False,False,True,29
+28,train/ximena-balderas-unsplash.jpg,rays,196,208,12,True,False,False,True,208
+28,train/ximena-balderas-unsplash.jpg,main on pooled dial,196,229,33,True,False,False,True,229
+29,train/joan-tran-unsplash.jpg,main,609,587,22,True,False,False,True,587
+29,train/joan-tran-unsplash.jpg,polar contrast,609,309,300,True,False,False,True,309
+29,train/joan-tran-unsplash.jpg,polar shape,609,609,0,True,True,True,True,609
+29,train/joan-tran-unsplash.jpg,rays,609,309,300,True,False,False,True,309
+29,train/joan-tran-unsplash.jpg,main on pooled dial,609,110,221,True,True,False,True,110
+30,train/tookapic-pixabay.jpg,main,684,181,217,True,False,False,True,181
+30,train/tookapic-pixabay.jpg,polar contrast,684,684,0,True,True,True,True,684
+30,train/tookapic-pixabay.jpg,polar shape,684,297,333,True,True,False,True,297
+30,train/tookapic-pixabay.jpg,rays,684,684,0,True,True,True,True,684
+30,train/tookapic-pixabay.jpg,main on pooled dial,684,684,0,True,True,True,True,684
+31,train/zoshua-colah-unsplash.jpg,main,395,202,193,True,False,False,True,202
+31,train/zoshua-colah-unsplash.jpg,polar contrast,395,397,2,True,True,True,True,397
+31,train/zoshua-colah-unsplash.jpg,polar shape,395,693,298,True,False,False,True,693
+31,train/zoshua-colah-unsplash.jpg,rays,395,396,1,True,True,True,True,396
+31,train/zoshua-colah-unsplash.jpg,main on pooled dial,395,396,1,True,True,True,True,396
+32,train/yanghong-yu-unsplash.jpg,main,359,398,39,True,False,False,True,398
+32,train/yanghong-yu-unsplash.jpg,polar contrast,359,359,0,True,True,True,True,359
+32,train/yanghong-yu-unsplash.jpg,polar shape,359,359,0,True,True,True,True,359
+32,train/yanghong-yu-unsplash.jpg,rays,359,359,0,True,True,True,True,359
+32,train/yanghong-yu-unsplash.jpg,main on pooled dial,359,360,1,True,True,True,True,360
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,main,264,0,264,False,False,False,False,0
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,polar contrast,264,524,260,False,False,False,False,524
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,polar shape,264,284,20,False,False,False,False,284
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,rays,264,535,271,False,False,False,False,535
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,main on pooled dial,264,328,64,False,False,False,False,328
+34,train/djedj-pixabay.jpg,main,593,593,0,True,True,True,True,593
+34,train/djedj-pixabay.jpg,polar contrast,593,593,0,True,True,True,True,593
+34,train/djedj-pixabay.jpg,polar shape,593,168,295,True,False,False,True,168
+34,train/djedj-pixabay.jpg,rays,593,592,1,True,True,True,True,592
+34,train/djedj-pixabay.jpg,main on pooled dial,593,592,1,True,True,True,True,592
+35,train/peyman-shojaei-unsplash.jpg,main,54,51,3,True,False,False,False,51
+35,train/peyman-shojaei-unsplash.jpg,polar contrast,54,297,243,True,False,False,False,297
+35,train/peyman-shojaei-unsplash.jpg,polar shape,54,685,89,True,False,False,False,685
+35,train/peyman-shojaei-unsplash.jpg,rays,54,385,331,True,False,False,False,385
+35,train/peyman-shojaei-unsplash.jpg,main on pooled dial,54,664,110,True,False,False,False,664
+36,train/coyot-pixabay.jpg,main,662,654,8,True,False,False,True,654
+36,train/coyot-pixabay.jpg,polar contrast,662,663,1,True,True,True,True,663
+36,train/coyot-pixabay.jpg,polar shape,662,355,307,True,False,False,True,355
+36,train/coyot-pixabay.jpg,rays,662,663,1,True,True,True,True,663
+36,train/coyot-pixabay.jpg,main on pooled dial,662,714,52,True,True,False,True,714
+37,train/jessica-mangano-unsplash.jpg,main,300,300,0,True,True,True,True,300
+37,train/jessica-mangano-unsplash.jpg,polar contrast,300,300,0,True,True,True,True,300
+37,train/jessica-mangano-unsplash.jpg,polar shape,300,300,0,True,True,True,True,300
+37,train/jessica-mangano-unsplash.jpg,rays,300,300,0,True,True,True,True,300
+37,train/jessica-mangano-unsplash.jpg,main on pooled dial,300,300,0,True,True,True,True,300
+38,train/sevenstormphotography-pexels_001.jpg,main,305,65,240,True,False,False,False,65
+38,train/sevenstormphotography-pexels_001.jpg,polar contrast,305,30,275,True,False,False,False,30
+38,train/sevenstormphotography-pexels_001.jpg,polar shape,305,364,59,True,False,False,False,364
+38,train/sevenstormphotography-pexels_001.jpg,rays,305,30,275,True,False,False,False,30
+38,train/sevenstormphotography-pexels_001.jpg,main on pooled dial,305,30,275,True,False,False,False,30
+39,train/ruslansikunov-pixabay_001.jpg,main,116,714,122,True,False,False,True,714
+39,train/ruslansikunov-pixabay_001.jpg,polar contrast,116,420,304,True,False,False,True,420
+39,train/ruslansikunov-pixabay_001.jpg,polar shape,116,56,60,True,False,False,True,56
+39,train/ruslansikunov-pixabay_001.jpg,rays,116,420,304,True,False,False,True,420
+39,train/ruslansikunov-pixabay_001.jpg,main on pooled dial,116,657,179,True,False,False,True,657
+40,train/adhitya-sibikumar-unsplash.jpg,main,646,648,2,True,False,False,True,648
+40,train/adhitya-sibikumar-unsplash.jpg,polar contrast,646,646,0,True,True,True,True,646
+40,train/adhitya-sibikumar-unsplash.jpg,polar shape,646,646,0,True,True,True,True,646
+40,train/adhitya-sibikumar-unsplash.jpg,rays,646,646,0,True,True,True,True,646
+40,train/adhitya-sibikumar-unsplash.jpg,main on pooled dial,646,646,0,True,True,True,True,646
+41,train/turker-buk-turgut-pexels.jpg,main,545,197,348,True,False,False,False,257
+41,train/turker-buk-turgut-pexels.jpg,polar contrast,545,662,117,True,False,False,False,662
+41,train/turker-buk-turgut-pexels.jpg,polar shape,545,651,106,True,False,False,False,651
+41,train/turker-buk-turgut-pexels.jpg,rays,545,636,91,True,False,False,False,636
+41,train/turker-buk-turgut-pexels.jpg,main on pooled dial,545,60,235,True,False,False,False,60
+42,train/abdul-artega-unsplash.jpg,main,146,146,0,True,True,True,True,146
+42,train/abdul-artega-unsplash.jpg,polar contrast,146,307,161,True,False,False,True,307
+42,train/abdul-artega-unsplash.jpg,polar shape,146,307,161,True,False,False,True,307
+42,train/abdul-artega-unsplash.jpg,rays,146,307,161,True,False,False,True,307
+42,train/abdul-artega-unsplash.jpg,main on pooled dial,146,145,1,True,True,True,True,145
+43,train/dpsinghbhullar-pexels.jpg,main,313,188,125,True,False,False,True,188
+43,train/dpsinghbhullar-pexels.jpg,polar contrast,313,425,112,True,False,False,True,425
+43,train/dpsinghbhullar-pexels.jpg,polar shape,313,57,256,True,False,False,True,57
+43,train/dpsinghbhullar-pexels.jpg,rays,313,57,256,True,False,False,True,57
+43,train/dpsinghbhullar-pexels.jpg,main on pooled dial,313,311,2,True,False,False,True,311
+44,train/damir-pexels.jpg,main,373,373,0,True,True,True,True,373
+44,train/damir-pexels.jpg,polar contrast,373,373,0,True,True,True,True,373
+44,train/damir-pexels.jpg,polar shape,373,373,0,True,True,True,True,373
+44,train/damir-pexels.jpg,rays,373,151,222,True,True,False,True,151
+44,train/damir-pexels.jpg,main on pooled dial,373,373,0,True,True,True,True,373
+45,train/alexas_pixabay_001.jpg,main,715,692,23,True,False,False,True,692
+45,train/alexas_pixabay_001.jpg,polar contrast,715,660,55,True,True,False,True,660
+45,train/alexas_pixabay_001.jpg,polar shape,715,655,60,True,False,False,True,655
+45,train/alexas_pixabay_001.jpg,rays,715,660,55,True,True,False,True,660
+45,train/alexas_pixabay_001.jpg,main on pooled dial,715,451,264,True,False,False,True,451
+46,train/monoar_cgi-pixabay.jpg,main,113,0,113,False,False,False,False,0
+46,train/monoar_cgi-pixabay.jpg,polar contrast,113,29,84,False,False,False,False,29
+46,train/monoar_cgi-pixabay.jpg,polar shape,113,63,50,False,False,False,False,63
+46,train/monoar_cgi-pixabay.jpg,rays,113,363,250,False,False,False,False,363
+46,train/monoar_cgi-pixabay.jpg,main on pooled dial,113,328,215,False,False,False,False,328
+47,train/necip-duman-pexels.jpg,main,483,0,237,False,False,False,True,0
+47,train/necip-duman-pexels.jpg,polar contrast,483,481,2,False,False,False,True,481
+47,train/necip-duman-pexels.jpg,polar shape,483,99,336,False,False,False,True,99
+47,train/necip-duman-pexels.jpg,rays,483,480,3,False,False,False,True,480
+47,train/necip-duman-pexels.jpg,main on pooled dial,483,481,2,False,False,False,True,481
+48,train/PauloAvida-commons_wikimedia_org-rectangular-dojana-clock.jpg,main,452,0,268,False,False,False,True,0
+48,train/PauloAvida-commons_wikimedia_org-rectangular-dojana-clock.jpg,polar contrast,452,452,0,False,True,True,True,452
+48,train/PauloAvida-commons_wikimedia_org-rectangular-dojana-clock.jpg,polar shape,452,452,0,False,True,True,True,452
+48,train/PauloAvida-commons_wikimedia_org-rectangular-dojana-clock.jpg,rays,452,452,0,False,True,True,True,452
+48,train/PauloAvida-commons_wikimedia_org-rectangular-dojana-clock.jpg,main on pooled dial,452,452,0,False,True,True,True,452
+49,train/k-unsplash.jpg,main,186,187,1,True,False,False,True,187
+49,train/k-unsplash.jpg,polar contrast,186,426,240,True,False,False,True,426
+49,train/k-unsplash.jpg,polar shape,186,156,30,True,False,False,True,156
+49,train/k-unsplash.jpg,rays,186,426,240,True,False,False,True,426
+49,train/k-unsplash.jpg,main on pooled dial,186,186,0,True,True,True,True,186
+50,train/alexas-4125858_pixabay.jpg,main,709,654,55,True,False,False,False,654
+50,train/alexas-4125858_pixabay.jpg,polar contrast,709,59,70,True,False,False,False,59
+50,train/alexas-4125858_pixabay.jpg,polar shape,709,691,18,True,False,False,False,691
+50,train/alexas-4125858_pixabay.jpg,rays,709,691,18,True,False,False,False,691
+50,train/alexas-4125858_pixabay.jpg,main on pooled dial,709,574,135,True,False,False,False,574
+51,train/krebsatka-pexels.jpg,main,416,0,304,False,False,False,True,0
+51,train/krebsatka-pexels.jpg,polar contrast,416,416,0,False,True,True,True,416
+51,train/krebsatka-pexels.jpg,polar shape,416,416,0,False,True,True,True,416
+51,train/krebsatka-pexels.jpg,rays,416,716,300,False,False,False,True,716
+51,train/krebsatka-pexels.jpg,main on pooled dial,416,416,0,False,True,True,True,416
+52,train/sikunovruslan-pexels.jpg,main,440,440,0,True,True,True,True,440
+52,train/sikunovruslan-pexels.jpg,polar contrast,440,440,0,True,True,True,True,440
+52,train/sikunovruslan-pexels.jpg,polar shape,440,500,60,True,False,False,True,500
+52,train/sikunovruslan-pexels.jpg,rays,440,546,106,True,False,False,True,546
+52,train/sikunovruslan-pexels.jpg,main on pooled dial,440,440,0,True,True,True,True,440
+53,train/Sridhar-Rao-commons_wikimedia_org-black-gold-rolex-clock.jpg,main,558,633,75,True,False,False,False,633
+53,train/Sridhar-Rao-commons_wikimedia_org-black-gold-rolex-clock.jpg,polar contrast,558,234,324,True,False,False,False,234
+53,train/Sridhar-Rao-commons_wikimedia_org-black-gold-rolex-clock.jpg,polar shape,558,140,302,True,False,False,False,140
+53,train/Sridhar-Rao-commons_wikimedia_org-black-gold-rolex-clock.jpg,rays,558,225,333,True,False,False,False,225
+53,train/Sridhar-Rao-commons_wikimedia_org-black-gold-rolex-clock.jpg,main on pooled dial,558,648,90,True,False,False,False,648
+54,train/linda-gerbec-unsplash.jpg,main,475,672,197,True,False,False,False,672
+54,train/linda-gerbec-unsplash.jpg,polar contrast,475,658,183,True,False,False,False,658
+54,train/linda-gerbec-unsplash.jpg,polar shape,475,595,120,True,False,False,False,595
+54,train/linda-gerbec-unsplash.jpg,rays,475,299,176,True,False,False,False,299
+54,train/linda-gerbec-unsplash.jpg,main on pooled dial,475,466,9,True,False,False,False,466
+55,train/waynejackson-pexels.jpg,main,93,93,0,True,True,True,True,93
+55,train/waynejackson-pexels.jpg,polar contrast,93,393,300,True,False,False,True,393
+55,train/waynejackson-pexels.jpg,polar shape,93,93,0,True,True,True,True,93
+55,train/waynejackson-pexels.jpg,rays,93,93,0,True,True,True,True,93
+55,train/waynejackson-pexels.jpg,main on pooled dial,93,93,0,True,True,True,True,93
+56,train/Stefi123-commons_wikimedia_org-square-silvoz-clock.jpg,main,222,0,222,False,False,False,True,0
+56,train/Stefi123-commons_wikimedia_org-square-silvoz-clock.jpg,polar contrast,222,222,0,False,True,True,True,222
+56,train/Stefi123-commons_wikimedia_org-square-silvoz-clock.jpg,polar shape,222,222,0,False,True,True,True,222
+56,train/Stefi123-commons_wikimedia_org-square-silvoz-clock.jpg,rays,222,222,0,False,True,True,True,222
+56,train/Stefi123-commons_wikimedia_org-square-silvoz-clock.jpg,main on pooled dial,222,222,0,False,True,True,True,222
+57,train/652234-pixabay.jpg,main,3,3,0,True,True,True,True,3
+57,train/652234-pixabay.jpg,polar contrast,3,64,61,True,False,False,True,64
+57,train/652234-pixabay.jpg,polar shape,3,64,61,True,False,False,True,64
+57,train/652234-pixabay.jpg,rays,3,62,59,True,False,False,True,62
+57,train/652234-pixabay.jpg,main on pooled dial,3,66,63,True,False,False,True,66
+58,train/shiona-das-unsplash.jpg,main,281,0,281,False,False,False,True,0
+58,train/shiona-das-unsplash.jpg,polar contrast,281,280,1,False,True,True,True,280
+58,train/shiona-das-unsplash.jpg,polar shape,281,280,1,False,True,True,True,280
+58,train/shiona-das-unsplash.jpg,rays,281,482,201,False,False,False,True,482
+58,train/shiona-das-unsplash.jpg,main on pooled dial,281,280,1,False,True,True,True,280
+59,train/jason-tirta-unsplash.jpg,main,700,459,241,True,False,False,True,459
+59,train/jason-tirta-unsplash.jpg,polar contrast,700,522,178,True,False,False,True,522
+59,train/jason-tirta-unsplash.jpg,polar shape,700,700,0,True,True,True,True,700
+59,train/jason-tirta-unsplash.jpg,rays,700,520,180,True,False,False,True,520
+59,train/jason-tirta-unsplash.jpg,main on pooled dial,700,520,180,True,False,False,True,520
+60,train/ihor-lypnytskyi-pexels.jpg,main,95,389,294,True,False,False,False,389
+60,train/ihor-lypnytskyi-pexels.jpg,polar contrast,95,276,181,True,False,False,False,276
+60,train/ihor-lypnytskyi-pexels.jpg,polar shape,95,335,240,True,False,False,False,335
+60,train/ihor-lypnytskyi-pexels.jpg,rays,95,635,180,True,False,False,False,635
+60,train/ihor-lypnytskyi-pexels.jpg,main on pooled dial,95,635,180,True,False,False,False,635
+61,train/daniil-onischenko-unsplash.jpg,main,244,244,0,True,True,True,True,244
+61,train/daniil-onischenko-unsplash.jpg,polar contrast,244,244,0,True,True,True,True,244
+61,train/daniil-onischenko-unsplash.jpg,polar shape,244,80,164,True,False,False,True,80
+61,train/daniil-onischenko-unsplash.jpg,rays,244,244,0,True,True,True,True,244
+61,train/daniil-onischenko-unsplash.jpg,main on pooled dial,244,20,224,True,True,False,True,20
+62,train/yash-parashar-3-unsplash.jpg,main,487,488,1,True,True,True,True,488
+62,train/yash-parashar-3-unsplash.jpg,polar contrast,487,127,360,True,False,False,True,127
+62,train/yash-parashar-3-unsplash.jpg,polar shape,487,67,300,True,False,False,True,67
+62,train/yash-parashar-3-unsplash.jpg,rays,487,127,360,True,False,False,True,127
+62,train/yash-parashar-3-unsplash.jpg,main on pooled dial,487,487,0,True,True,True,True,487
+63,train/Islander61-commons_wikimedia_org-red-wall-clock.jpg,main,511,526,15,True,False,False,True,526
+63,train/Islander61-commons_wikimedia_org-red-wall-clock.jpg,polar contrast,511,512,1,True,True,True,True,512
+63,train/Islander61-commons_wikimedia_org-red-wall-clock.jpg,polar shape,511,512,1,True,True,True,True,512
+63,train/Islander61-commons_wikimedia_org-red-wall-clock.jpg,rays,511,512,1,True,True,True,True,512
+63,train/Islander61-commons_wikimedia_org-red-wall-clock.jpg,main on pooled dial,511,512,1,True,True,True,True,512
+64,train/Slcreza-commons_wikimedia_org-casio-wall-clock.jpg,main,454,392,62,True,False,False,True,392
+64,train/Slcreza-commons_wikimedia_org-casio-wall-clock.jpg,polar contrast,454,398,56,True,True,False,True,398
+64,train/Slcreza-commons_wikimedia_org-casio-wall-clock.jpg,polar shape,454,454,0,True,True,True,True,454
+64,train/Slcreza-commons_wikimedia_org-casio-wall-clock.jpg,rays,454,154,300,True,False,False,True,154
+64,train/Slcreza-commons_wikimedia_org-casio-wall-clock.jpg,main on pooled dial,454,454,0,True,True,True,True,454
+65,train/alexas-364076_pixabay.jpg,main,715,196,201,True,False,False,False,196
+65,train/alexas-364076_pixabay.jpg,polar contrast,715,69,74,True,False,False,False,69
+65,train/alexas-364076_pixabay.jpg,polar shape,715,259,264,True,False,False,False,259
+65,train/alexas-364076_pixabay.jpg,rays,715,162,167,True,False,False,False,162
+65,train/alexas-364076_pixabay.jpg,main on pooled dial,715,493,222,True,False,False,False,493
+66,train/mayya666-pixabay.jpg,main,150,691,179,True,False,False,False,691
+66,train/mayya666-pixabay.jpg,polar contrast,150,185,35,True,False,False,False,185
+66,train/mayya666-pixabay.jpg,polar shape,150,185,35,True,False,False,False,185
+66,train/mayya666-pixabay.jpg,rays,150,60,90,True,False,False,False,60
+66,train/mayya666-pixabay.jpg,main on pooled dial,150,152,2,True,True,True,False,152
+67,train/elijah-grimm-unsplash.jpg,main,669,669,0,True,False,False,True,669
+67,train/elijah-grimm-unsplash.jpg,polar contrast,669,116,167,True,True,False,True,116
+67,train/elijah-grimm-unsplash.jpg,polar shape,669,550,119,True,False,False,True,550
+67,train/elijah-grimm-unsplash.jpg,rays,669,556,113,True,False,False,True,556
+67,train/elijah-grimm-unsplash.jpg,main on pooled dial,669,670,1,True,True,True,True,670
+68,train/publicdomainpictures-pixabay_001.jpg,main,200,7,193,True,False,False,True,7
+68,train/publicdomainpictures-pixabay_001.jpg,polar contrast,200,201,1,True,True,True,True,201
+68,train/publicdomainpictures-pixabay_001.jpg,polar shape,200,201,1,True,True,True,True,201
+68,train/publicdomainpictures-pixabay_001.jpg,rays,200,256,56,True,True,False,True,256
+68,train/publicdomainpictures-pixabay_001.jpg,main on pooled dial,200,201,1,True,True,True,True,201
+69,train/ali-berke-gul-pexels.jpg,main,706,539,167,True,True,False,True,539
+69,train/ali-berke-gul-pexels.jpg,polar contrast,706,707,1,True,True,True,True,707
+69,train/ali-berke-gul-pexels.jpg,polar shape,706,707,1,True,True,True,True,707
+69,train/ali-berke-gul-pexels.jpg,rays,706,707,1,True,True,True,True,707
+69,train/ali-berke-gul-pexels.jpg,main on pooled dial,706,539,167,True,True,False,True,539
+70,train/rodolfo-barretto-unsplash.jpg,main,66,100,34,True,False,False,True,100
+70,train/rodolfo-barretto-unsplash.jpg,polar contrast,66,66,0,True,True,True,True,66
+70,train/rodolfo-barretto-unsplash.jpg,polar shape,66,126,60,True,False,False,True,126
+70,train/rodolfo-barretto-unsplash.jpg,rays,66,71,5,True,False,False,True,71
+70,train/rodolfo-barretto-unsplash.jpg,main on pooled dial,66,100,34,True,False,False,True,100
+71,train/ali-bokhari-unsplash.jpg,main,570,0,150,False,False,False,True,0
+71,train/ali-bokhari-unsplash.jpg,polar contrast,570,570,0,False,True,True,True,570
+71,train/ali-bokhari-unsplash.jpg,polar shape,570,570,0,False,True,True,True,570
+71,train/ali-bokhari-unsplash.jpg,rays,570,570,0,False,True,True,True,570
+71,train/ali-bokhari-unsplash.jpg,main on pooled dial,570,570,0,False,True,True,True,570
+72,train/justin-dyer-unsplash.jpg,main,580,0,140,False,False,False,True,0
+72,train/justin-dyer-unsplash.jpg,polar contrast,580,581,1,False,True,True,True,581
+72,train/justin-dyer-unsplash.jpg,polar shape,580,581,1,False,True,True,True,581
+72,train/justin-dyer-unsplash.jpg,rays,580,581,1,False,True,True,True,581
+72,train/justin-dyer-unsplash.jpg,main on pooled dial,580,581,1,False,True,True,True,581
+73,train/will-grobbelaar-unsplash.jpg,main,667,56,109,True,False,False,True,56
+73,train/will-grobbelaar-unsplash.jpg,polar contrast,667,654,13,True,False,False,True,654
+73,train/will-grobbelaar-unsplash.jpg,polar shape,667,54,107,True,False,False,True,54
+73,train/will-grobbelaar-unsplash.jpg,rays,667,666,1,True,True,True,True,666
+73,train/will-grobbelaar-unsplash.jpg,main on pooled dial,667,666,1,True,True,True,True,666
+74,train/congerdesign-new-year-pixabay.jpg,main,405,569,164,True,False,False,False,569
+74,train/congerdesign-new-year-pixabay.jpg,polar contrast,405,524,119,True,False,False,False,524
+74,train/congerdesign-new-year-pixabay.jpg,polar shape,405,465,60,True,False,False,False,465
+74,train/congerdesign-new-year-pixabay.jpg,rays,405,405,0,True,False,False,False,405
+74,train/congerdesign-new-year-pixabay.jpg,main on pooled dial,405,512,107,True,True,False,False,512
+75,train/conor-murphy-unsplash.jpg,main,557,592,35,True,False,False,True,592
+75,train/conor-murphy-unsplash.jpg,polar contrast,557,558,1,True,True,True,True,558
+75,train/conor-murphy-unsplash.jpg,polar shape,557,558,1,True,True,True,True,558
+75,train/conor-murphy-unsplash.jpg,rays,557,558,1,True,True,True,True,558
+75,train/conor-murphy-unsplash.jpg,main on pooled dial,557,586,29,True,False,False,True,586
+76,train/concha-mayo-unsplash.jpg,main,56,56,0,True,True,True,True,56
+76,train/concha-mayo-unsplash.jpg,polar contrast,56,666,110,True,True,False,True,666
+76,train/concha-mayo-unsplash.jpg,polar shape,56,56,0,True,True,True,True,56
+76,train/concha-mayo-unsplash.jpg,rays,56,666,110,True,True,False,True,666
+76,train/concha-mayo-unsplash.jpg,main on pooled dial,56,56,0,True,True,True,True,56
+77,train/chiara-guercio-unsplash.jpg,main,202,0,202,False,False,False,True,0
+77,train/chiara-guercio-unsplash.jpg,polar contrast,202,497,295,False,False,False,True,497
+77,train/chiara-guercio-unsplash.jpg,polar shape,202,281,79,False,False,False,True,281
+77,train/chiara-guercio-unsplash.jpg,rays,202,581,341,False,False,False,True,581
+77,train/chiara-guercio-unsplash.jpg,main on pooled dial,202,281,79,False,False,False,True,281
+78,train/imad-alassiry-unsplash.jpg,main,682,237,275,True,True,False,True,237
+78,train/imad-alassiry-unsplash.jpg,polar contrast,682,262,300,True,False,False,True,262
+78,train/imad-alassiry-unsplash.jpg,polar shape,682,682,0,True,True,True,True,682
+78,train/imad-alassiry-unsplash.jpg,rays,682,682,0,True,True,True,True,682
+78,train/imad-alassiry-unsplash.jpg,main on pooled dial,682,682,0,True,True,True,True,682
+79,train/indra-projects-4-unsplash.jpg,main,609,609,0,True,True,True,True,609
+79,train/indra-projects-4-unsplash.jpg,polar contrast,609,608,1,True,True,True,True,608
+79,train/indra-projects-4-unsplash.jpg,polar shape,609,51,162,True,False,False,True,51
+79,train/indra-projects-4-unsplash.jpg,rays,609,608,1,True,True,True,True,608
+79,train/indra-projects-4-unsplash.jpg,main on pooled dial,609,607,2,True,False,False,True,607
+80,train/Adoscam-commons_wikimedia_org-gold-white-wall-clock.jpg,main,300,62,238,True,False,False,True,62
+80,train/Adoscam-commons_wikimedia_org-gold-white-wall-clock.jpg,polar contrast,300,299,1,True,True,True,True,299
+80,train/Adoscam-commons_wikimedia_org-gold-white-wall-clock.jpg,polar shape,300,659,359,True,False,False,True,659
+80,train/Adoscam-commons_wikimedia_org-gold-white-wall-clock.jpg,rays,300,299,1,True,True,True,True,299
+80,train/Adoscam-commons_wikimedia_org-gold-white-wall-clock.jpg,main on pooled dial,300,80,220,True,False,False,True,80
+81,train/jimmykphotos-pexels.jpg,main,333,334,1,True,False,False,False,334
+81,train/jimmykphotos-pexels.jpg,polar contrast,333,600,267,True,False,False,False,600
+81,train/jimmykphotos-pexels.jpg,polar shape,333,380,47,True,False,False,False,380
+81,train/jimmykphotos-pexels.jpg,rays,333,230,103,True,False,False,False,230
+81,train/jimmykphotos-pexels.jpg,main on pooled dial,333,331,2,True,True,True,False,331
+82,train/piro4d-the-summer-pixabay.jpg,main,180,537,357,True,False,False,False,537
+82,train/piro4d-the-summer-pixabay.jpg,polar contrast,180,199,19,True,False,False,False,199
+82,train/piro4d-the-summer-pixabay.jpg,polar shape,180,199,19,True,False,False,False,199
+82,train/piro4d-the-summer-pixabay.jpg,rays,180,139,41,True,False,False,False,139
+82,train/piro4d-the-summer-pixabay.jpg,main on pooled dial,180,420,240,True,False,False,False,420
+83,train/Zv0486-commonswiki-commons_wikimedia_org-white-two-hand-clock.jpg,main,571,571,0,True,True,True,True,571
+83,train/Zv0486-commonswiki-commons_wikimedia_org-white-two-hand-clock.jpg,polar contrast,571,571,0,True,True,True,True,571
+83,train/Zv0486-commonswiki-commons_wikimedia_org-white-two-hand-clock.jpg,polar shape,571,571,0,True,True,True,True,571
+83,train/Zv0486-commonswiki-commons_wikimedia_org-white-two-hand-clock.jpg,rays,571,571,0,True,True,True,True,571
+83,train/Zv0486-commonswiki-commons_wikimedia_org-white-two-hand-clock.jpg,main on pooled dial,571,571,0,True,True,True,True,571
+84,train/ruslansikunov-pixabay_002.jpg,main,118,717,121,True,False,False,False,717
+84,train/ruslansikunov-pixabay_002.jpg,polar contrast,118,59,59,True,False,False,False,59
+84,train/ruslansikunov-pixabay_002.jpg,polar shape,118,299,181,True,False,False,False,299
+84,train/ruslansikunov-pixabay_002.jpg,rays,118,59,59,True,False,False,False,59
+84,train/ruslansikunov-pixabay_002.jpg,main on pooled dial,118,4,114,True,False,False,False,4
+85,train/monikawl999-pixabay.jpg,main,667,668,1,True,False,False,False,668
+85,train/monikawl999-pixabay.jpg,polar contrast,667,716,49,True,False,False,False,716
+85,train/monikawl999-pixabay.jpg,polar shape,667,716,49,True,False,False,False,716
+85,train/monikawl999-pixabay.jpg,rays,667,686,19,True,False,False,False,686
+85,train/monikawl999-pixabay.jpg,main on pooled dial,667,115,168,True,False,False,False,115
+86,train/immo-wegmann-unsplash.jpg,main,715,0,5,False,False,False,True,0
+86,train/immo-wegmann-unsplash.jpg,polar contrast,715,660,55,False,True,False,True,660
+86,train/immo-wegmann-unsplash.jpg,polar shape,715,660,55,False,True,False,True,660
+86,train/immo-wegmann-unsplash.jpg,rays,715,660,55,False,True,False,True,660
+86,train/immo-wegmann-unsplash.jpg,main on pooled dial,715,715,0,False,True,True,True,715
+87,train/Head-commons_wikimedia_org-plain-wall-clock.jpg,main,260,260,0,True,True,True,True,260
+87,train/Head-commons_wikimedia_org-plain-wall-clock.jpg,polar contrast,260,260,0,True,True,True,True,260
+87,train/Head-commons_wikimedia_org-plain-wall-clock.jpg,polar shape,260,260,0,True,True,True,True,260
+87,train/Head-commons_wikimedia_org-plain-wall-clock.jpg,rays,260,260,0,True,True,True,True,260
+87,train/Head-commons_wikimedia_org-plain-wall-clock.jpg,main on pooled dial,260,260,0,True,True,True,True,260
+88,train/tumisu-pixabay.jpg,main,153,456,303,True,False,False,True,456
+88,train/tumisu-pixabay.jpg,polar contrast,153,153,0,True,True,True,True,153
+88,train/tumisu-pixabay.jpg,polar shape,153,153,0,True,True,True,True,153
+88,train/tumisu-pixabay.jpg,rays,153,153,0,True,True,True,True,153
+88,train/tumisu-pixabay.jpg,main on pooled dial,153,153,0,True,True,True,True,153
+89,train/Chippollino-commons_wikimedia_org-gold-woven-frame-clock.jpg,main,60,108,48,True,False,False,False,570
+89,train/Chippollino-commons_wikimedia_org-gold-woven-frame-clock.jpg,polar contrast,60,426,354,True,False,False,False,426
+89,train/Chippollino-commons_wikimedia_org-gold-woven-frame-clock.jpg,polar shape,60,96,36,True,False,False,False,96
+89,train/Chippollino-commons_wikimedia_org-gold-woven-frame-clock.jpg,rays,60,426,354,True,False,False,False,426
+89,train/Chippollino-commons_wikimedia_org-gold-woven-frame-clock.jpg,main on pooled dial,60,62,2,True,False,False,False,62
+90,train/thepaintedsquare-pexels.jpg,main,610,588,22,True,False,False,True,588
+90,train/thepaintedsquare-pexels.jpg,polar contrast,610,609,1,True,True,True,True,609
+90,train/thepaintedsquare-pexels.jpg,polar shape,610,591,19,True,False,False,True,591
+90,train/thepaintedsquare-pexels.jpg,rays,610,609,1,True,True,True,True,609
+90,train/thepaintedsquare-pexels.jpg,main on pooled dial,610,592,18,True,False,False,True,592
+91,train/ocean-ng-unsplash.jpg,main,608,609,1,True,True,True,True,609
+91,train/ocean-ng-unsplash.jpg,polar contrast,608,110,222,True,True,False,True,110
+91,train/ocean-ng-unsplash.jpg,polar shape,608,110,222,True,True,False,True,110
+91,train/ocean-ng-unsplash.jpg,rays,608,609,1,True,True,True,True,609
+91,train/ocean-ng-unsplash.jpg,main on pooled dial,608,110,222,True,True,False,True,110
+92,train/tubagus-andri-maulana-unsplash.jpg,main,668,61,113,True,False,False,True,61
+92,train/tubagus-andri-maulana-unsplash.jpg,polar contrast,668,104,156,True,False,False,True,104
+92,train/tubagus-andri-maulana-unsplash.jpg,polar shape,668,104,156,True,False,False,True,104
+92,train/tubagus-andri-maulana-unsplash.jpg,rays,668,104,156,True,False,False,True,104
+92,train/tubagus-andri-maulana-unsplash.jpg,main on pooled dial,668,668,0,True,True,True,True,668
+93,train/piro4d-alarm-clock-pixabay.jpg,main,180,360,180,True,False,False,True,360
+93,train/piro4d-alarm-clock-pixabay.jpg,polar contrast,180,360,180,True,False,False,True,360
+93,train/piro4d-alarm-clock-pixabay.jpg,polar shape,180,270,90,True,False,False,True,270
+93,train/piro4d-alarm-clock-pixabay.jpg,rays,180,359,179,True,False,False,True,359
+93,train/piro4d-alarm-clock-pixabay.jpg,main on pooled dial,180,180,0,True,True,True,True,180
+94,train/Banffy-commons_wikimedia_org-braun-4765-alarm.jpg,main,380,379,1,True,True,True,True,379
+94,train/Banffy-commons_wikimedia_org-braun-4765-alarm.jpg,polar contrast,380,369,11,True,False,False,True,369
+94,train/Banffy-commons_wikimedia_org-braun-4765-alarm.jpg,polar shape,380,369,11,True,False,False,True,369
+94,train/Banffy-commons_wikimedia_org-braun-4765-alarm.jpg,rays,380,249,131,True,False,False,True,249
+94,train/Banffy-commons_wikimedia_org-braun-4765-alarm.jpg,main on pooled dial,380,379,1,True,True,True,True,379
+95,train/brandi-redd-unsplash.jpg,main,611,0,109,False,False,False,True,0
+95,train/brandi-redd-unsplash.jpg,polar contrast,611,131,240,False,False,False,True,131
+95,train/brandi-redd-unsplash.jpg,polar shape,611,611,0,False,True,True,True,611
+95,train/brandi-redd-unsplash.jpg,rays,611,154,263,False,False,False,True,154
+95,train/brandi-redd-unsplash.jpg,main on pooled dial,611,611,0,False,True,True,True,611
+96,train/joshua-hoehne-2-unsplash.jpg,main,314,133,181,True,False,False,True,133
+96,train/joshua-hoehne-2-unsplash.jpg,polar contrast,314,320,6,True,False,False,True,320
+96,train/joshua-hoehne-2-unsplash.jpg,polar shape,314,320,6,True,False,False,True,320
+96,train/joshua-hoehne-2-unsplash.jpg,rays,314,255,59,True,False,False,True,255
+96,train/joshua-hoehne-2-unsplash.jpg,main on pooled dial,314,147,167,True,True,False,True,147
+97,train/teodora-popa-unsplash.jpg,main,162,106,56,True,False,False,False,106
+97,train/teodora-popa-unsplash.jpg,polar contrast,162,341,179,True,False,False,False,341
+97,train/teodora-popa-unsplash.jpg,polar shape,162,509,347,True,False,False,False,509
+97,train/teodora-popa-unsplash.jpg,rays,162,359,197,True,False,False,False,359
+97,train/teodora-popa-unsplash.jpg,main on pooled dial,162,161,1,True,False,False,False,161
+98,train/maria-ionova-unsplash.jpg,main,447,447,0,True,True,True,True,447
+98,train/maria-ionova-unsplash.jpg,polar contrast,447,327,120,True,False,False,True,327
+98,train/maria-ionova-unsplash.jpg,polar shape,447,327,120,True,False,False,True,327
+98,train/maria-ionova-unsplash.jpg,rays,447,338,109,True,True,False,True,338
+98,train/maria-ionova-unsplash.jpg,main on pooled dial,447,447,0,True,True,True,True,447
+99,train/alexas_pixabay_002.jpg,main,709,600,109,True,False,False,False,600
+99,train/alexas_pixabay_002.jpg,polar contrast,709,164,175,True,False,False,False,164
+99,train/alexas_pixabay_002.jpg,polar shape,709,311,322,True,False,False,False,311
+99,train/alexas_pixabay_002.jpg,rays,709,421,288,True,False,False,False,421
+99,train/alexas_pixabay_002.jpg,main on pooled dial,709,330,341,True,False,False,False,330
+100,train/koolshooters-pexels.jpg,main,712,712,0,True,True,True,True,712
+100,train/koolshooters-pexels.jpg,polar contrast,712,712,0,True,True,True,True,712
+100,train/koolshooters-pexels.jpg,polar shape,712,712,0,True,True,True,True,712
+100,train/koolshooters-pexels.jpg,rays,712,612,100,True,False,False,True,612
+100,train/koolshooters-pexels.jpg,main on pooled dial,712,712,0,True,True,True,True,712

@@ -1,0 +1,53 @@
+split,row,path,status,note,candidates,main_status,verdict,main_note
+train,5,train/kathyryn-tripp-unsplash.jpg,borderline,Oval extends above and below bezel,5,borderline,same grade,Larger circle includes decorative housing at lower left
+train,12,train/content-pixie-unsplash.jpg,borderline,Undersized and shifted left,1,correct,main better,Full black dial instead of an outline inside the numerals
+train,14,train/yaniv-knobel-unsplash.jpg,borderline,Fit extends below face,40,miss,prototype better,Largest circle is on the tree
+train,21,train/chirayu-trivedi-2-unsplash.jpg,miss,One hour marker,0,miss,same grade,No circle returned
+train,30,train/tookapic-pixabay.jpg,borderline,Cuts inside the left dial margin,7,borderline,same grade,Outer circle also misses part of the slanted rim
+train,38,train/sevenstormphotography-pexels_001.jpg,miss,Marks above the dial,2,borderline,main better,Encloses the dial but follows the much larger architectural arch
+train,39,train/ruslansikunov-pixabay_001.jpg,borderline,Cuts across left-side numerals,1,correct,main better,Single circle follows the visible round face across the hand occlusion
+train,41,train/turker-buk-turgut-pexels.jpg,miss,Clock support and lower housing,208,miss,same grade,Circle on lower housing
+train,45,train/alexas_pixabay_001.jpg,miss,Right half of face,80,borderline,main better,Recovers the full dial region but extends below the rim
+train,46,train/monoar_cgi-pixabay.jpg,miss,Tabletop object below clock,0,miss,same grade,No circle returned
+train,52,train/sikunovruslan-pexels.jpg,borderline,Tall oval extends into bells and base,1,correct,main better,Single circle follows dial instead of including bells and feet
+train,54,train/linda-gerbec-unsplash.jpg,borderline,Extends into bracket below face,5,miss,prototype better,Largest circle extends into sign bracket and background
+train,59,train/jason-tirta-unsplash.jpg,borderline,Slanted oval cuts off upper numerals,1,miss,prototype better,Small circle inside face
+train,60,train/ihor-lypnytskyi-pexels.jpg,miss,Tower panel around clock,4,miss,same grade,Oversized circle covers tower and background
+train,62,train/yash-parashar-3-unsplash.jpg,miss,Wood background beside watch,1,correct,main better,Single circle fits the watch rather than wood
+train,74,train/congerdesign-new-year-pixabay.jpg,borderline,Tall oval extends above face,1,borderline,same grade,Circle remains offset on the case
+train,75,train/conor-murphy-unsplash.jpg,miss,Part of a Roman numeral,4,borderline,main better,Encloses the face instead of a numeral but extends past the lower bezel
+train,81,train/jimmykphotos-pexels.jpg,borderline,Square panel around circular dial,104,borderline,same grade,Round candidate picks up the face but overshoots the rim at the top
+train,84,train/ruslansikunov-pixabay_002.jpg,borderline,Cuts off left edge of face,2,borderline,same grade,Circle still includes the alarm housing above and left
+train,85,train/monikawl999-pixabay.jpg,miss,Ornament above dial,1,correct,main better,Single circle fits main face rather than the ornament
+test,5,test/khadeeja-yasser-unsplash.jpg,borderline,Cuts across the upper hour marks,2,correct,main better,Round bezel recovered including upper hour marks
+test,7,test/time-pixabay.jpg,borderline,"Undersized, offset on the dial",1,correct,main better,Single round rim encloses the pocket-watch face
+test,10,test/erik-mclean-unsplash.jpg,miss,Full pendulum case,1,correct,main better,Dial isolated from the pendulum case
+test,14,test/wal_172619-pixabay.jpg,miss,Ceiling detail beside dial,38,miss,same grade,Oversized circle on the ceiling
+test,16,test/farfalina-pexels.jpg,borderline,Includes offset architectural moulding,13,miss,prototype better,Circle follows architectural surround
+test,18,test/trishaan-bairwa-unsplash.jpg,borderline,Extends onto wall at left,1,correct,main better,Single circle follows dial through the shadow
+test,22,test/isaac-maffeis-2-unsplash.jpg,miss,Decorative rosette above dial,2,correct,main better,Picks the dial below the decorative rosette
+test,25,test/Ocrein-commons_wikimedia_org-white-wall-clock.jpg,miss,One numeral,0,miss,same grade,No circle returned
+test,28,test/pexels-pixabay_001.jpg,borderline,Rounded fit on square face,0,miss,prototype better,No circle returned
+test,39,test/the-daphne-lens-pexels.jpg,miss,Part of a Roman numeral,41,borderline,main better,Finds face region but oversized circle extends above the Roman dial
+test,45,test/berkecanavci-pexels.jpg,miss,Small section of dial,77,miss,same grade,Circle substantially larger than clock on brickwork
+test,47,test/alexas-4189793_pixabay.jpg,borderline,Slants out into grass at lower right,1,correct,main better,Fits the round visible rim despite grass
+test,48,test/mrgajowy3-pixabay.jpg,borderline,Cuts across outer numerals,106,miss,prototype better,Large circle in the background
+test,51,test/brady-leavell-unsplash.jpg,miss,Window panel beside dial,23,miss,same grade,Large offset circle above the face
+test,52,test/hao-feng-unsplash.jpg,miss,Large region extending into background,1,correct,main better,Single circle isolates dial from furnishings
+test,56,test/alexas-pixabay_002.jpg,miss,Alarm handle and bells,1,correct,main better,Single circle follows dial rather than bells and handle
+test,57,test/efrem-efre-pexels.jpg,miss,One masonry marker,73,borderline,main better,Encloses masonry clock but includes a wide band of background
+test,58,test/alex-unsplash.jpg,miss,Facade and part of face,17,borderline,main better,Circle follows broad decorative surround around the small face
+test,74,test/rohit-jawalkar-unsplash.jpg,borderline,Outline shifted up and left,8,correct,main better,Closely follows watch face instead of shifted outline
+test,89,test/tyler-hardie-unsplash.jpg,miss,Side of clock housing,1,correct,main better,Single circle finds front dial instead of narrow side panel
+test,92,test/juliachancejc-pixabay.jpg,miss,Upper-right part of dial,13,borderline,main better,Finds round clock but includes the outer lettering and is offset
+test,94,test/peter-heymans-unsplash.jpg,borderline,"Includes right-side housing, cuts off left face",0,miss,prototype better,No circle returned
+test,95,test/isaac-maffeis-unsplash.jpg,miss,Rosette above dial,2,correct,main better,Picks the round dial below the rosette
+test,99,test/sunriseforever-pixabay.jpg,miss,Cutlery and right half of face,0,miss,same grade,No circle returned
+test,102,test/adriano-pucciarelli-unsplash.jpg,borderline,Extends into base below dial,1,correct,main better,Circle encloses dial without extending into feet
+test,108,test/alexas-792291_pixabay.jpg,borderline,Cuts inside the visible right rim,15,borderline,same grade,Circle drifts into grass to the left of the face
+test,112,test/rachur-anil-kumar-unsplash.jpg,borderline,Cuts across right-side numerals,2,miss,prototype better,Circle includes housing and background below the dial
+test,119,test/congerdesign-pixabay.jpg,miss,Left edge of housing and dial,2,correct,main better,Round bezel recovered rather than left half of face
+test,120,test/the-9th-unsplash.jpg,borderline,Circle misses square corners,0,miss,prototype better,No circle returned
+test,139,test/Islam90-commons_wikimedia_org-cream-wall-clock.jpg,miss,One numeral,0,miss,same grade,No circle returned
+test,145,test/kapa65-pixabay.jpg,miss,Building around clock,1,borderline,main better,Finds projecting clock but circle includes the bracket and oversized housing
+test,149,test/clickerhappy-pixabay.jpg,miss,One numeral,1,correct,main better,Single circle follows pale rim rather than a numeral

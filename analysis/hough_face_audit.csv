@@ -1,0 +1,251 @@
+split,row,path,contour_grade,hough_count,circle_won,pooled_grade,review_note
+train,1,train/mikebird-pexels.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+train,2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,1,0,correct,Same contour winner
+train,3,train/isaac-martin-unsplash.jpg,correct,53,1,miss,Building and clock support
+train,4,train/pixabay-pexels.jpg,correct,1,0,correct,Same contour winner
+train,5,train/kathyryn-tripp-unsplash.jpg,borderline,5,1,correct,Follows main dial or immediate bezel
+train,6,train/akshar-dave-2-unsplash.jpg,correct,0,0,correct,Same contour winner
+train,7,train/ace-lang-unsplash.jpg,correct,0,0,correct,Same contour winner
+train,8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,1,0,correct,Same contour winner
+train,9,train/jonny-gios-unsplash.jpg,correct,1,0,correct,Same contour winner
+train,10,train/ruslansikunov-coffee-pixabay.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+train,11,train/pasja1000-pixabay.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+train,12,train/content-pixie-unsplash.jpg,borderline,1,1,correct,Follows main dial or immediate bezel
+train,13,train/mikhail-nilov-pexels.jpg,correct,0,0,correct,Same contour winner
+train,14,train/yaniv-knobel-unsplash.jpg,borderline,40,1,miss,Tree trunk
+train,15,train/Silent-killer18-commons_wikimedia_org-pink-alarm-clock.jpg,correct,5,1,correct,Follows main dial or immediate bezel
+train,16,train/julius-dollefeld-unsplash.jpg,correct,2,0,correct,Same contour winner
+train,17,train/Air-fans-commons_wikimedia_org-coca-cola-clock.jpg,correct,1,0,correct,Same contour winner
+train,18,train/lukas-blazek-unsplash.jpg,correct,1,0,correct,Same contour winner
+train,19,train/rory-mckeever-unsplash.jpg,correct,3,0,correct,Same contour winner
+train,20,train/carlos-guevara-pexels.jpg,correct,0,0,correct,Same contour winner
+train,21,train/chirayu-trivedi-2-unsplash.jpg,miss,0,0,miss,Same contour winner
+train,22,train/variousphotography-pixabay.jpg,correct,28,0,correct,Same contour winner
+train,23,train/pdphotos-pixabay.jpg,correct,7,1,correct,Follows main dial or immediate bezel
+train,24,train/nathan-dumlao-unsplash.jpg,correct,1,0,correct,Same contour winner
+train,25,train/yash-parashar-2-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+train,26,train/engin-akyurt-2-unsplash.jpg,correct,1,0,correct,Same contour winner
+train,27,train/ondrej-supitar-unsplash.jpg,correct,0,0,correct,Same contour winner
+train,28,train/ximena-balderas-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+train,29,train/joan-tran-unsplash.jpg,correct,4,0,correct,Same contour winner
+train,30,train/tookapic-pixabay.jpg,borderline,7,1,correct,Follows main dial or immediate bezel
+train,31,train/zoshua-colah-unsplash.jpg,correct,4,1,borderline,Circle extends into upper housing
+train,32,train/yanghong-yu-unsplash.jpg,correct,1,0,correct,Same contour winner
+train,33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,0,0,correct,Same contour winner
+train,34,train/djedj-pixabay.jpg,correct,4,1,correct,Follows main dial or immediate bezel
+train,35,train/peyman-shojaei-unsplash.jpg,correct,2,1,correct,Follows main dial or immediate bezel
+train,36,train/coyot-pixabay.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+train,37,train/jessica-mangano-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+train,38,train/sevenstormphotography-pexels_001.jpg,miss,2,1,borderline,Architectural arch surrounds much smaller dial
+train,39,train/ruslansikunov-pixabay_001.jpg,borderline,1,1,correct,Follows main dial or immediate bezel
+train,40,train/adhitya-sibikumar-unsplash.jpg,correct,2,0,correct,Same contour winner
+train,41,train/turker-buk-turgut-pexels.jpg,miss,208,1,miss,Wall and housing below dial
+train,42,train/abdul-artega-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+train,43,train/dpsinghbhullar-pexels.jpg,correct,20,0,correct,Same contour winner
+train,44,train/damir-pexels.jpg,correct,1,0,correct,Same contour winner
+train,45,train/alexas_pixabay_001.jpg,miss,80,1,correct,Follows main dial or immediate bezel
+train,46,train/monoar_cgi-pixabay.jpg,miss,0,0,miss,Same contour winner
+train,47,train/necip-duman-pexels.jpg,correct,0,0,correct,Same contour winner
+train,48,train/PauloAvida-commons_wikimedia_org-rectangular-dojana-clock.jpg,correct,0,0,correct,Same contour winner
+train,49,train/k-unsplash.jpg,correct,5,0,correct,Same contour winner
+train,50,train/alexas-4125858_pixabay.jpg,correct,81,1,miss,Wall to right of alarm clock
+train,51,train/krebsatka-pexels.jpg,correct,0,0,correct,Same contour winner
+train,52,train/sikunovruslan-pexels.jpg,borderline,1,1,correct,Follows main dial or immediate bezel
+train,53,train/Sridhar-Rao-commons_wikimedia_org-black-gold-rolex-clock.jpg,correct,2,0,correct,Same contour winner
+train,54,train/linda-gerbec-unsplash.jpg,borderline,5,1,borderline,Includes bracket and surrounding wall
+train,55,train/waynejackson-pexels.jpg,correct,5,1,correct,Follows main dial or immediate bezel
+train,56,train/Stefi123-commons_wikimedia_org-square-silvoz-clock.jpg,correct,0,0,correct,Same contour winner
+train,57,train/652234-pixabay.jpg,correct,1,0,correct,Same contour winner
+train,58,train/shiona-das-unsplash.jpg,correct,0,0,correct,Same contour winner
+train,59,train/jason-tirta-unsplash.jpg,borderline,1,0,borderline,Same contour winner
+train,60,train/ihor-lypnytskyi-pexels.jpg,miss,4,0,miss,Same contour winner
+train,61,train/daniil-onischenko-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+train,62,train/yash-parashar-3-unsplash.jpg,miss,1,1,correct,Follows main dial or immediate bezel
+train,63,train/Islander61-commons_wikimedia_org-red-wall-clock.jpg,correct,3,0,correct,Same contour winner
+train,64,train/Slcreza-commons_wikimedia_org-casio-wall-clock.jpg,correct,6,1,correct,Follows main dial or immediate bezel
+train,65,train/alexas-364076_pixabay.jpg,correct,30,1,miss,Gravel beside clock
+train,66,train/mayya666-pixabay.jpg,correct,9,0,correct,Same contour winner
+train,67,train/elijah-grimm-unsplash.jpg,correct,1,0,correct,Same contour winner
+train,68,train/publicdomainpictures-pixabay_001.jpg,correct,9,1,correct,Follows main dial or immediate bezel
+train,69,train/ali-berke-gul-pexels.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+train,70,train/rodolfo-barretto-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+train,71,train/ali-bokhari-unsplash.jpg,correct,0,0,correct,Same contour winner
+train,72,train/justin-dyer-unsplash.jpg,correct,0,0,correct,Same contour winner
+train,73,train/will-grobbelaar-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+train,74,train/congerdesign-new-year-pixabay.jpg,borderline,1,1,borderline,Offset on the alarm case
+train,75,train/conor-murphy-unsplash.jpg,miss,4,1,borderline,Cuts left hour marks
+train,76,train/concha-mayo-unsplash.jpg,correct,1,0,correct,Same contour winner
+train,77,train/chiara-guercio-unsplash.jpg,correct,0,0,correct,Same contour winner
+train,78,train/imad-alassiry-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+train,79,train/indra-projects-4-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+train,80,train/Adoscam-commons_wikimedia_org-gold-white-wall-clock.jpg,correct,2,0,correct,Same contour winner
+train,81,train/jimmykphotos-pexels.jpg,borderline,104,0,borderline,Same contour winner
+train,82,train/piro4d-the-summer-pixabay.jpg,correct,3,1,correct,Follows main dial or immediate bezel
+train,83,train/Zv0486-commonswiki-commons_wikimedia_org-white-two-hand-clock.jpg,correct,5,0,correct,Same contour winner
+train,84,train/ruslansikunov-pixabay_002.jpg,borderline,2,1,correct,Follows main dial or immediate bezel
+train,85,train/monikawl999-pixabay.jpg,miss,1,1,correct,Follows main dial or immediate bezel
+train,86,train/immo-wegmann-unsplash.jpg,correct,0,0,correct,Same contour winner
+train,87,train/Head-commons_wikimedia_org-plain-wall-clock.jpg,correct,1,0,correct,Same contour winner
+train,88,train/tumisu-pixabay.jpg,correct,5,0,correct,Same contour winner
+train,89,train/Chippollino-commons_wikimedia_org-gold-woven-frame-clock.jpg,correct,20,1,correct,Follows main dial or immediate bezel
+train,90,train/thepaintedsquare-pexels.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+train,91,train/ocean-ng-unsplash.jpg,correct,1,0,correct,Same contour winner
+train,92,train/tubagus-andri-maulana-unsplash.jpg,correct,2,1,correct,Follows main dial or immediate bezel
+train,93,train/piro4d-alarm-clock-pixabay.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+train,94,train/Banffy-commons_wikimedia_org-braun-4765-alarm.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+train,95,train/brandi-redd-unsplash.jpg,correct,0,0,correct,Same contour winner
+train,96,train/joshua-hoehne-2-unsplash.jpg,correct,2,0,correct,Same contour winner
+train,97,train/teodora-popa-unsplash.jpg,correct,6,0,correct,Same contour winner
+train,98,train/maria-ionova-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+train,99,train/alexas_pixabay_002.jpg,correct,61,1,miss,Oversized circle around bells and wall
+train,100,train/koolshooters-pexels.jpg,correct,1,0,correct,Same contour winner
+test,1,test/ruslansikunov-pixabay_003.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,2,test/felix-mittermeier-pexels.jpg,correct,26,0,correct,Same contour winner
+test,3,test/introspectivedsgn-pexels.jpg,correct,1,0,correct,Same contour winner
+test,4,test/Luispihormiguero-commons_wikimedia_org-white-minimal-clock.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,5,test/khadeeja-yasser-unsplash.jpg,borderline,2,1,correct,Follows main dial or immediate bezel
+test,6,test/obpia30-pixabay.jpg,correct,1,0,correct,Same contour winner
+test,7,test/time-pixabay.jpg,borderline,1,1,correct,Follows main dial or immediate bezel
+test,8,test/indra-projects-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,9,test/ignacio-estevo-unsplash.jpg,correct,2,0,correct,Same contour winner
+test,10,test/erik-mclean-unsplash.jpg,miss,1,1,correct,Follows main dial or immediate bezel
+test,11,test/joshua-hoehne-unsplash.jpg,correct,1,0,correct,Same contour winner
+test,12,test/call-me-fred-nw-unsplash.jpg,correct,1,0,correct,Same contour winner
+test,13,test/majid-rangraz-unsplash.jpg,correct,0,0,correct,Same contour winner
+test,14,test/wal_172619-pixabay.jpg,miss,38,1,miss,Ceiling to left of clock
+test,15,test/ruxanda-scutelnic-pexels.jpg,correct,1,0,correct,Same contour winner
+test,16,test/farfalina-pexels.jpg,borderline,13,1,borderline,Offset on architectural surround
+test,17,test/malte-gottschalk-pexels.jpg,correct,1,0,correct,Same contour winner
+test,18,test/trishaan-bairwa-unsplash.jpg,borderline,1,1,correct,Follows main dial or immediate bezel
+test,19,test/akshar-dave-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,20,test/s-h-a-r-ee-q-a-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,21,test/ekk814-pixabay.jpg,correct,1,0,correct,Same contour winner
+test,22,test/isaac-maffeis-2-unsplash.jpg,miss,2,0,miss,Same contour winner
+test,23,test/Studio-Alijn-commons_wikimedia_org-yellow-junghans-alarm.jpg,correct,3,0,correct,Same contour winner
+test,24,test/alexas-pixabay_001.jpg,correct,5,1,correct,Follows main dial or immediate bezel
+test,25,test/Ocrein-commons_wikimedia_org-white-wall-clock.jpg,miss,0,0,miss,Same contour winner
+test,26,test/malvestida-unsplash.jpg,correct,1,0,correct,Same contour winner
+test,27,test/stocksnap-pixabay.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,28,test/pexels-pixabay_001.jpg,borderline,0,0,borderline,Same contour winner
+test,29,test/ales-krivec-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,30,test/juliane-richards-pexels.jpg,correct,4,0,correct,Same contour winner
+test,31,test/khfalk-tower-pixabay.jpg,correct,13,1,correct,Follows main dial or immediate bezel
+test,32,test/adrien-robert-unsplash.jpg,correct,7,0,correct,Same contour winner
+test,33,test/samantha-gades-unsplash.jpg,correct,0,0,correct,Same contour winner
+test,34,test/katniss12-alarm-pixabay.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,35,test/publicdomainpictures-pixabay_002.jpg,correct,10,1,correct,Follows main dial or immediate bezel
+test,36,test/ewei2805-pexels.jpg,correct,2,0,correct,Same contour winner
+test,37,test/tina-bach-unsplash.jpg,correct,1,0,correct,Same contour winner
+test,38,test/Air-fans-commons_wikimedia_org-white-calendar-clock.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,39,test/the-daphne-lens-pexels.jpg,miss,41,1,miss,Circle shifted right into stonework
+test,40,test/antgarprats-pixabay.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,41,test/deepak-yadav-pexels.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,42,test/Corvin76-commons_wikimedia_org-silver-wall-clock.jpg,correct,1,0,correct,Same contour winner
+test,43,test/siempre3e-pexels-2.jpg,correct,5,0,correct,Same contour winner
+test,44,test/Oyvind-Holmstad-commons_wikimedia_org-white-junghans-alarm.jpg,correct,1,0,correct,Same contour winner
+test,45,test/berkecanavci-pexels.jpg,miss,77,1,miss,Brickwork above clock
+test,46,test/nowbelov-unsplash.jpg,correct,17,0,correct,Same contour winner
+test,47,test/alexas-4189793_pixabay.jpg,borderline,1,1,correct,Follows main dial or immediate bezel
+test,48,test/mrgajowy3-pixabay.jpg,borderline,106,1,miss,Tree bark
+test,49,test/rochelle-lee-unsplash.jpg,correct,5,1,borderline,Large circle around square housing
+test,50,test/marsha-levina-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,51,test/brady-leavell-unsplash.jpg,miss,23,1,borderline,Decorative surround encloses smaller dial
+test,52,test/hao-feng-unsplash.jpg,miss,1,1,correct,Follows main dial or immediate bezel
+test,53,test/daria-ivanenko-pexels.jpg,correct,3,0,correct,Same contour winner
+test,54,test/Phrontis-commons_wikimedia_org-braun-abw41-silver.jpg,correct,3,1,correct,Follows main dial or immediate bezel
+test,55,test/Air-fans-commons_wikimedia_org-grey-green-wall-clock.jpg,correct,1,0,correct,Same contour winner
+test,56,test/alexas-pixabay_002.jpg,miss,1,1,correct,Follows main dial or immediate bezel
+test,57,test/efrem-efre-pexels.jpg,miss,73,1,borderline,Masonry dial with excess wall above and right
+test,58,test/alex-unsplash.jpg,miss,17,1,borderline,Broad ornamental surround
+test,59,test/pawel-czerwinski-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,60,test/srijan-mohan-unsplash.jpg,correct,15,1,correct,Follows main dial or immediate bezel
+test,61,test/mpho-mojapelo-unsplash.jpg,correct,1,0,correct,Same contour winner
+test,62,test/foto-retusz-clock-pixabay.jpg,correct,4,0,correct,Same contour winner
+test,63,test/Joe-Futrelle-commons_wikimedia_org-circular-quartz-clock.jpg,correct,4,1,correct,Follows main dial or immediate bezel
+test,64,test/julian-hochgesang-unsplash.jpg,correct,1,0,correct,Same contour winner
+test,65,test/kaleb-simanton-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,66,test/Amit-Lonen-commons_wikimedia_org-blue-ikea-alarm.jpg,correct,2,0,correct,Same contour winner
+test,67,test/murat-ilik-unsplash.jpg,correct,230,1,borderline,Includes wide band of wall
+test,68,test/domeckopol-pixabay.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,69,test/szucs-laszlo-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,70,test/tillbrmnn-pixabay.jpg,correct,1,0,correct,Same contour winner
+test,71,test/publicdomainpictures-pixabay_003.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,72,test/amanda-jones-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,73,test/willipuschel-pixabay.jpg,correct,5,1,correct,Follows main dial or immediate bezel
+test,74,test/rohit-jawalkar-unsplash.jpg,borderline,8,1,correct,Follows main dial or immediate bezel
+test,75,test/Mettness-commons_wikimedia_org-anker-alarm.jpg,correct,5,0,correct,Same contour winner
+test,76,test/mari-helin-unsplash.jpg,correct,1,0,correct,Same contour winner
+test,77,test/Phrontis-commons_wikimedia_org-braun-abw30-black.jpg,correct,1,0,correct,Same contour winner
+test,78,test/learnersoumya-pexels.jpg,correct,2,0,correct,Same contour winner
+test,79,test/siempre3e-pexels.jpg,correct,5,1,correct,Follows main dial or immediate bezel
+test,80,test/mitrey-pixabay.jpg,correct,1,0,correct,Same contour winner
+test,81,test/matthew-wiebe-unsplash.jpg,correct,3,1,borderline,Inner disc excludes the hour marks
+test,82,test/olaseni-omoare-pexels.jpg,correct,1,0,correct,Same contour winner
+test,83,test/altumcode-unsplash.jpg,correct,2,1,correct,Follows main dial or immediate bezel
+test,84,test/debby-hudson-unsplash.jpg,correct,0,0,correct,Same contour winner
+test,85,test/fotios-photos-pexels.jpg,correct,7,1,correct,Follows main dial or immediate bezel
+test,86,test/tolu-akinyemi-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,87,test/prometheus-unsplash.jpg,correct,5,1,borderline,Circle offset left into space beyond bezel
+test,88,test/steve-a-johnson-unsplash.jpg,correct,1,0,correct,Same contour winner
+test,89,test/tyler-hardie-unsplash.jpg,miss,1,1,correct,Follows main dial or immediate bezel
+test,90,test/iridial-unsplash.jpg,correct,6,1,correct,Follows main dial or immediate bezel
+test,91,test/bantar-prakoso-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,92,test/juliachancejc-pixabay.jpg,miss,13,1,miss,Wall bracket beside clock
+test,93,test/reynaldoyodia-pexels.jpg,correct,1,0,correct,Same contour winner
+test,94,test/peter-heymans-unsplash.jpg,borderline,0,0,borderline,Same contour winner
+test,95,test/isaac-maffeis-unsplash.jpg,miss,2,1,correct,Follows main dial or immediate bezel
+test,96,test/roshan-chakkeeri-unsplash.jpg,correct,4,0,correct,Same contour winner
+test,97,test/evgeniya-kuzmina-pexels.jpg,correct,1,0,correct,Same contour winner
+test,98,test/pexels-pixabay_002.jpg,correct,7,0,correct,Same contour winner
+test,99,test/sunriseforever-pixabay.jpg,miss,0,0,miss,Same contour winner
+test,100,test/alexas-1254213_pixabay.jpg,correct,2,1,correct,Follows main dial or immediate bezel
+test,101,test/didgeman-pixabay.jpg,correct,3,0,correct,Same contour winner
+test,102,test/adriano-pucciarelli-unsplash.jpg,borderline,1,0,borderline,Same contour winner
+test,103,test/denise-jans-unsplash.jpg,correct,16,1,correct,Follows main dial or immediate bezel
+test,104,test/Anka-Albrecht-commons_wikimedia_org-black-twin-bell-alarm.jpg,correct,7,0,correct,Same contour winner
+test,105,test/tommy-sze-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,106,test/seldina-pehlic-unsplash.jpg,correct,5,1,borderline,Inner disc excludes Roman numerals
+test,107,test/raghavendra-mithare-unsplash.jpg,correct,5,0,correct,Same contour winner
+test,108,test/alexas-792291_pixabay.jpg,borderline,15,1,correct,Follows main dial or immediate bezel
+test,109,test/indra-projects-2-unsplash.jpg,correct,5,0,correct,Same contour winner
+test,110,test/negativespace-pexels.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,111,test/Kacper-Perschke-commons_wikimedia_org-black-tcm-wall-clock.jpg,correct,0,0,correct,Same contour winner
+test,112,test/rachur-anil-kumar-unsplash.jpg,borderline,2,1,correct,Follows main dial or immediate bezel
+test,113,test/kiran-ck-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,114,test/Air-fans-commons_wikimedia_org-silver-seta-clock.jpg,correct,1,0,correct,Same contour winner
+test,115,test/mabelamber-pixabay.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,116,test/n-i-e-r-o-s-h-o-t-s-pexels.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,117,test/vp68-pixabay.jpg,correct,47,1,miss,Stone wall beside dial
+test,118,test/vitolda-klein-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,119,test/congerdesign-pixabay.jpg,miss,2,1,correct,Follows main dial or immediate bezel
+test,120,test/the-9th-unsplash.jpg,borderline,0,0,borderline,Same contour winner
+test,121,test/indra-projects-5-unsplash.jpg,correct,1,0,correct,Same contour winner
+test,122,test/towfiqu-barbhuiya-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,123,test/insung-yoon-unsplash.jpg,correct,1,0,correct,Same contour winner
+test,124,test/karl-callwood-unsplash.jpg,correct,12,0,correct,Same contour winner
+test,125,test/aedrian-salazar-unsplash.jpg,correct,1,0,correct,Same contour winner
+test,126,test/shuliak-pexels.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,127,test/leahrstark-pixabay.jpg,correct,51,1,miss,Stonework to right of dial
+test,128,test/mabelamber-pexels.jpg,correct,0,0,correct,Same contour winner
+test,129,test/Paolo-Neo-commons_wikimedia_org-maxim-wall-clock.jpg,correct,5,0,correct,Same contour winner
+test,130,test/voltamax-pixabay.jpg,correct,25,1,correct,Follows main dial or immediate bezel
+test,131,test/badhon-ebrahim-unsplash.jpg,correct,1,0,correct,Same contour winner
+test,132,test/Kskhh-commons_wikimedia_org-dojana-round-clock.jpg,correct,2,0,correct,Same contour winner
+test,133,test/ivan-nemchinov-unsplash.jpg,correct,0,0,correct,Same contour winner
+test,134,test/wastedgeneration-pixabay.jpg,correct,1,1,borderline,Circle shifted left onto housing
+test,135,test/julia-tretel-unsplash.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,136,test/anthony-derosa-pexels.jpg,correct,7,0,correct,Same contour winner
+test,137,test/sevenstormphotography-pexels_002.jpg,correct,1,0,correct,Same contour winner
+test,138,test/alexas-5017535_pixabay.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,139,test/Islam90-commons_wikimedia_org-cream-wall-clock.jpg,miss,0,0,miss,Same contour winner
+test,140,test/indraprojectsofficial-pexels.jpg,correct,1,0,correct,Same contour winner
+test,141,test/Hardyplants-commons_wikimedia_org-westclox-wall-clock.jpg,correct,11,1,correct,Follows main dial or immediate bezel
+test,142,test/turan-kadir-kara-pexels.jpg,correct,1,0,correct,Same contour winner
+test,143,test/16871531-pixabay.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,144,test/maksim-zhashkevych-unsplash.jpg,correct,8,1,correct,Follows main dial or immediate bezel
+test,145,test/kapa65-pixabay.jpg,miss,1,1,borderline,Includes housing above and below face
+test,146,test/ivan-diaz-unsplash.jpg,correct,31,1,correct,Follows main dial or immediate bezel
+test,147,test/jatocreate-pixabay.jpg,correct,15,1,correct,Follows main dial or immediate bezel
+test,148,test/GP-commons_wikimedia_org-red-alarm-clock.jpg,correct,1,1,correct,Follows main dial or immediate bezel
+test,149,test/clickerhappy-pixabay.jpg,miss,1,1,correct,Follows main dial or immediate bezel
+test,150,test/annie-le-unsplash.jpg,correct,3,1,correct,Follows main dial or immediate bezel

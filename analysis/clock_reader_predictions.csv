@@ -1,0 +1,637 @@
+row,path,grade,rectified,rotation,reader,reference,zero,prediction,runner_up,marked_zero,template_zero,supporting_labels,margin,accepted,label,error_min
+1,train/mikebird-pexels.jpg,correct,False,0,rays,up,0,194,193,7.2604165260430955,5,1,0.007121245066324944,False,03:13,1
+1,train/mikebird-pexels.jpg,correct,False,0,polar contrast,up,0,194,193,7.2604165260430955,5,1,0.007121245066324944,False,03:13,1
+1,train/mikebird-pexels.jpg,correct,False,0,polar shape,up,0,17,16,7.2604165260430955,5,1,0.007121245066324944,False,03:13,176
+1,train/mikebird-pexels.jpg,correct,False,0,rays,marked,7.2604165260430955,192,193,7.2604165260430955,5,1,0.007121245066324944,False,03:13,1
+1,train/mikebird-pexels.jpg,correct,False,0,polar contrast,marked,7.2604165260430955,192,193,7.2604165260430955,5,1,0.007121245066324944,False,03:13,1
+1,train/mikebird-pexels.jpg,correct,False,0,polar shape,marked,7.2604165260430955,135,136,7.2604165260430955,5,1,0.007121245066324944,False,03:13,58
+1,train/mikebird-pexels.jpg,correct,False,0,rays,templates,0,194,193,7.2604165260430955,5,1,0.007121245066324944,False,03:13,1
+1,train/mikebird-pexels.jpg,correct,False,0,polar contrast,templates,0,194,193,7.2604165260430955,5,1,0.007121245066324944,False,03:13,1
+1,train/mikebird-pexels.jpg,correct,False,0,polar shape,templates,0,17,16,7.2604165260430955,5,1,0.007121245066324944,False,03:13,176
+1,train/mikebird-pexels.jpg,correct,True,0,rays,up,0,194,193,7.258524030601995,5,1,0.00615740815798449,False,03:13,1
+1,train/mikebird-pexels.jpg,correct,True,0,polar contrast,up,0,194,193,7.258524030601995,5,1,0.00615740815798449,False,03:13,1
+1,train/mikebird-pexels.jpg,correct,True,0,polar shape,up,0,17,16,7.258524030601995,5,1,0.00615740815798449,False,03:13,176
+1,train/mikebird-pexels.jpg,correct,True,0,rays,marked,7.258524030601995,192,193,7.258524030601995,5,1,0.00615740815798449,False,03:13,1
+1,train/mikebird-pexels.jpg,correct,True,0,polar contrast,marked,7.258524030601995,192,193,7.258524030601995,5,1,0.00615740815798449,False,03:13,1
+1,train/mikebird-pexels.jpg,correct,True,0,polar shape,marked,7.258524030601995,135,136,7.258524030601995,5,1,0.00615740815798449,False,03:13,58
+1,train/mikebird-pexels.jpg,correct,True,0,rays,templates,0,194,193,7.258524030601995,5,1,0.00615740815798449,False,03:13,1
+1,train/mikebird-pexels.jpg,correct,True,0,polar contrast,templates,0,194,193,7.258524030601995,5,1,0.00615740815798449,False,03:13,1
+1,train/mikebird-pexels.jpg,correct,True,0,polar shape,templates,0,17,16,7.258524030601995,5,1,0.00615740815798449,False,03:13,176
+1,train/mikebird-pexels.jpg,correct,False,-70,rays,up,0,62,61,297.2604165260431,80,1,9.473164876294682e-05,False,03:13,131
+1,train/mikebird-pexels.jpg,correct,False,-70,polar contrast,up,0,62,65,297.2604165260431,80,1,9.473164876294682e-05,False,03:13,131
+1,train/mikebird-pexels.jpg,correct,False,-70,polar shape,up,0,5,605,297.2604165260431,80,1,9.473164876294682e-05,False,03:13,188
+1,train/mikebird-pexels.jpg,correct,False,-70,rays,marked,297.2604165260431,192,193,297.2604165260431,80,1,9.473164876294682e-05,False,03:13,1
+1,train/mikebird-pexels.jpg,correct,False,-70,polar contrast,marked,297.2604165260431,192,193,297.2604165260431,80,1,9.473164876294682e-05,False,03:13,1
+1,train/mikebird-pexels.jpg,correct,False,-70,polar shape,marked,297.2604165260431,136,135,297.2604165260431,80,1,9.473164876294682e-05,False,03:13,57
+1,train/mikebird-pexels.jpg,correct,False,-70,rays,templates,0,62,61,297.2604165260431,80,1,9.473164876294682e-05,False,03:13,131
+1,train/mikebird-pexels.jpg,correct,False,-70,polar contrast,templates,0,62,65,297.2604165260431,80,1,9.473164876294682e-05,False,03:13,131
+1,train/mikebird-pexels.jpg,correct,False,-70,polar shape,templates,0,5,605,297.2604165260431,80,1,9.473164876294682e-05,False,03:13,188
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,False,0,rays,up,0,360,359,2.4629310834279616,225,1,0.01569177707036329,False,06:09,9
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,False,0,polar contrast,up,0,360,372,2.4629310834279616,225,1,0.01569177707036329,False,06:09,9
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,False,0,polar shape,up,0,360,151,2.4629310834279616,225,1,0.01569177707036329,False,06:09,9
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,False,0,rays,marked,2.4629310834279616,359,360,2.4629310834279616,225,1,0.01569177707036329,False,06:09,10
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,False,0,polar contrast,marked,2.4629310834279616,359,360,2.4629310834279616,225,1,0.01569177707036329,False,06:09,10
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,False,0,polar shape,marked,2.4629310834279616,359,360,2.4629310834279616,225,1,0.01569177707036329,False,06:09,10
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,False,0,rays,templates,0,360,359,2.4629310834279616,225,1,0.01569177707036329,False,06:09,9
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,False,0,polar contrast,templates,0,360,372,2.4629310834279616,225,1,0.01569177707036329,False,06:09,9
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,False,0,polar shape,templates,0,360,151,2.4629310834279616,225,1,0.01569177707036329,False,06:09,9
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,True,0,rays,up,0,360,359,2.513949178535517,220,1,0.013962606588999393,False,06:09,9
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,True,0,polar contrast,up,0,360,372,2.513949178535517,220,1,0.013962606588999393,False,06:09,9
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,True,0,polar shape,up,0,360,151,2.513949178535517,220,1,0.013962606588999393,False,06:09,9
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,True,0,rays,marked,2.513949178535517,359,360,2.513949178535517,220,1,0.013962606588999393,False,06:09,10
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,True,0,polar contrast,marked,2.513949178535517,359,360,2.513949178535517,220,1,0.013962606588999393,False,06:09,10
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,True,0,polar shape,marked,2.513949178535517,359,360,2.513949178535517,220,1,0.013962606588999393,False,06:09,10
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,True,0,rays,templates,0,360,359,2.513949178535517,220,1,0.013962606588999393,False,06:09,9
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,True,0,polar contrast,templates,0,360,372,2.513949178535517,220,1,0.013962606588999393,False,06:09,9
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,True,0,polar shape,templates,0,360,151,2.513949178535517,220,1,0.013962606588999393,False,06:09,9
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,False,110,rays,up,0,229,228,112.46293108342796,330,1,0.015790532032648796,False,06:09,140
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,False,110,polar contrast,up,0,589,229,112.46293108342796,330,1,0.015790532032648796,False,06:09,220
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,False,110,polar shape,up,0,289,349,112.46293108342796,330,1,0.015790532032648796,False,06:09,80
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,False,110,rays,marked,112.46293108342796,359,360,112.46293108342796,330,1,0.015790532032648796,False,06:09,10
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,False,110,polar contrast,marked,112.46293108342796,359,360,112.46293108342796,330,1,0.015790532032648796,False,06:09,10
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,False,110,polar shape,marked,112.46293108342796,359,360,112.46293108342796,330,1,0.015790532032648796,False,06:09,10
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,False,110,rays,templates,0,229,228,112.46293108342796,330,1,0.015790532032648796,False,06:09,140
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,False,110,polar contrast,templates,0,589,229,112.46293108342796,330,1,0.015790532032648796,False,06:09,220
+2,train/Lee-Haywood-commons_wikimedia_org-protime-wall-clock.jpg,correct,False,110,polar shape,templates,0,289,349,112.46293108342796,330,1,0.015790532032648796,False,06:09,80
+3,train/isaac-martin-unsplash.jpg,miss,False,0,rays,up,0,374,375,nan,nan,0,nan,False,10:14,240
+3,train/isaac-martin-unsplash.jpg,miss,False,0,polar contrast,up,0,510,570,nan,nan,0,nan,False,10:14,104
+3,train/isaac-martin-unsplash.jpg,miss,False,0,polar shape,up,0,390,570,nan,nan,0,nan,False,10:14,224
+4,train/pixabay-pexels.jpg,correct,False,0,rays,up,0,449,338,nan,nan,0,nan,False,07:29,0
+4,train/pixabay-pexels.jpg,correct,False,0,polar contrast,up,0,449,450,nan,nan,0,nan,False,07:29,0
+4,train/pixabay-pexels.jpg,correct,False,0,polar shape,up,0,449,450,nan,nan,0,nan,False,07:29,0
+5,train/kathyryn-tripp-unsplash.jpg,correct,False,0,rays,up,0,160,159,nan,nan,0,nan,False,07:27,287
+5,train/kathyryn-tripp-unsplash.jpg,correct,False,0,polar contrast,up,0,448,338,nan,nan,0,nan,False,07:27,1
+5,train/kathyryn-tripp-unsplash.jpg,correct,False,0,polar shape,up,0,434,448,nan,nan,0,nan,False,07:27,13
+6,train/akshar-dave-2-unsplash.jpg,correct,False,0,rays,up,0,607,606,357.51121746116365,175,1,0.03381494681040442,False,10:07,0
+6,train/akshar-dave-2-unsplash.jpg,correct,False,0,polar contrast,up,0,607,608,357.51121746116365,175,1,0.03381494681040442,False,10:07,0
+6,train/akshar-dave-2-unsplash.jpg,correct,False,0,polar shape,up,0,607,7,357.51121746116365,175,1,0.03381494681040442,False,10:07,0
+6,train/akshar-dave-2-unsplash.jpg,correct,False,0,rays,marked,357.51121746116365,607,608,357.51121746116365,175,1,0.03381494681040442,False,10:07,0
+6,train/akshar-dave-2-unsplash.jpg,correct,False,0,polar contrast,marked,357.51121746116365,608,607,357.51121746116365,175,1,0.03381494681040442,False,10:07,1
+6,train/akshar-dave-2-unsplash.jpg,correct,False,0,polar shape,marked,357.51121746116365,608,607,357.51121746116365,175,1,0.03381494681040442,False,10:07,1
+6,train/akshar-dave-2-unsplash.jpg,correct,False,0,rays,templates,0,607,606,357.51121746116365,175,1,0.03381494681040442,False,10:07,0
+6,train/akshar-dave-2-unsplash.jpg,correct,False,0,polar contrast,templates,0,607,608,357.51121746116365,175,1,0.03381494681040442,False,10:07,0
+6,train/akshar-dave-2-unsplash.jpg,correct,False,0,polar shape,templates,0,607,7,357.51121746116365,175,1,0.03381494681040442,False,10:07,0
+6,train/akshar-dave-2-unsplash.jpg,correct,True,0,rays,up,0,607,606,357.6607973721112,175,1,0.042786200841267885,False,10:07,0
+6,train/akshar-dave-2-unsplash.jpg,correct,True,0,polar contrast,up,0,607,589,357.6607973721112,175,1,0.042786200841267885,False,10:07,0
+6,train/akshar-dave-2-unsplash.jpg,correct,True,0,polar shape,up,0,607,7,357.6607973721112,175,1,0.042786200841267885,False,10:07,0
+6,train/akshar-dave-2-unsplash.jpg,correct,True,0,rays,marked,357.6607973721112,607,608,357.6607973721112,175,1,0.042786200841267885,False,10:07,0
+6,train/akshar-dave-2-unsplash.jpg,correct,True,0,polar contrast,marked,357.6607973721112,607,608,357.6607973721112,175,1,0.042786200841267885,False,10:07,0
+6,train/akshar-dave-2-unsplash.jpg,correct,True,0,polar shape,marked,357.6607973721112,607,608,357.6607973721112,175,1,0.042786200841267885,False,10:07,0
+6,train/akshar-dave-2-unsplash.jpg,correct,True,0,rays,templates,0,607,606,357.6607973721112,175,1,0.042786200841267885,False,10:07,0
+6,train/akshar-dave-2-unsplash.jpg,correct,True,0,polar contrast,templates,0,607,589,357.6607973721112,175,1,0.042786200841267885,False,10:07,0
+6,train/akshar-dave-2-unsplash.jpg,correct,True,0,polar shape,templates,0,607,7,357.6607973721112,175,1,0.042786200841267885,False,10:07,0
+6,train/akshar-dave-2-unsplash.jpg,correct,False,35,rays,up,0,673,672,32.51121746116365,205,1,0.017753809690475464,False,10:07,66
+6,train/akshar-dave-2-unsplash.jpg,correct,False,35,polar contrast,up,0,673,672,32.51121746116365,205,1,0.017753809690475464,False,10:07,66
+6,train/akshar-dave-2-unsplash.jpg,correct,False,35,polar shape,up,0,673,193,32.51121746116365,205,1,0.017753809690475464,False,10:07,66
+6,train/akshar-dave-2-unsplash.jpg,correct,False,35,rays,marked,32.51121746116365,607,608,32.51121746116365,205,1,0.017753809690475464,False,10:07,0
+6,train/akshar-dave-2-unsplash.jpg,correct,False,35,polar contrast,marked,32.51121746116365,608,607,32.51121746116365,205,1,0.017753809690475464,False,10:07,1
+6,train/akshar-dave-2-unsplash.jpg,correct,False,35,polar shape,marked,32.51121746116365,608,607,32.51121746116365,205,1,0.017753809690475464,False,10:07,1
+6,train/akshar-dave-2-unsplash.jpg,correct,False,35,rays,templates,0,673,672,32.51121746116365,205,1,0.017753809690475464,False,10:07,66
+6,train/akshar-dave-2-unsplash.jpg,correct,False,35,polar contrast,templates,0,673,672,32.51121746116365,205,1,0.017753809690475464,False,10:07,66
+6,train/akshar-dave-2-unsplash.jpg,correct,False,35,polar shape,templates,0,673,193,32.51121746116365,205,1,0.017753809690475464,False,10:07,66
+7,train/ace-lang-unsplash.jpg,correct,False,0,rays,up,0,531,532,nan,nan,0,nan,False,01:53,302
+7,train/ace-lang-unsplash.jpg,correct,False,0,polar contrast,up,0,609,110,nan,nan,0,nan,False,01:53,224
+7,train/ace-lang-unsplash.jpg,correct,False,0,polar shape,up,0,110,111,nan,nan,0,nan,False,01:53,3
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,False,0,rays,up,0,500,501,359.13349289007465,175,1,0.005292793114980099,False,10:10,110
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,False,0,polar contrast,up,0,250,251,359.13349289007465,175,1,0.005292793114980099,False,10:10,360
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,False,0,polar shape,up,0,381,380,359.13349289007465,175,1,0.005292793114980099,False,10:10,229
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,False,0,rays,marked,359.13349289007465,501,500,359.13349289007465,175,1,0.005292793114980099,False,10:10,109
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,False,0,polar contrast,marked,359.13349289007465,250,251,359.13349289007465,175,1,0.005292793114980099,False,10:10,360
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,False,0,polar shape,marked,359.13349289007465,141,381,359.13349289007465,175,1,0.005292793114980099,False,10:10,251
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,False,0,rays,templates,0,500,501,359.13349289007465,175,1,0.005292793114980099,False,10:10,110
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,False,0,polar contrast,templates,0,250,251,359.13349289007465,175,1,0.005292793114980099,False,10:10,360
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,False,0,polar shape,templates,0,381,380,359.13349289007465,175,1,0.005292793114980099,False,10:10,229
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,True,0,rays,up,0,500,501,359.13274558864384,175,1,0.00494452317555738,False,10:10,110
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,True,0,polar contrast,up,0,250,251,359.13274558864384,175,1,0.00494452317555738,False,10:10,360
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,True,0,polar shape,up,0,381,380,359.13274558864384,175,1,0.00494452317555738,False,10:10,229
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,True,0,rays,marked,359.13274558864384,501,500,359.13274558864384,175,1,0.00494452317555738,False,10:10,109
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,True,0,polar contrast,marked,359.13274558864384,250,251,359.13274558864384,175,1,0.00494452317555738,False,10:10,360
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,True,0,polar shape,marked,359.13274558864384,141,381,359.13274558864384,175,1,0.00494452317555738,False,10:10,251
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,True,0,rays,templates,0,500,501,359.13274558864384,175,1,0.00494452317555738,False,10:10,110
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,True,0,polar contrast,templates,0,250,251,359.13274558864384,175,1,0.00494452317555738,False,10:10,360
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,True,0,polar shape,templates,0,381,380,359.13274558864384,175,1,0.00494452317555738,False,10:10,229
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,False,110,rays,up,0,699,479,109.13349289007465,285,1,0.007957011461257935,False,10:10,89
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,False,110,polar contrast,up,0,699,339,109.13349289007465,285,1,0.007957011461257935,False,10:10,89
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,False,110,polar shape,up,0,339,338,109.13349289007465,285,1,0.007957011461257935,False,10:10,271
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,False,110,rays,marked,109.13349289007465,501,500,109.13349289007465,285,1,0.007957011461257935,False,10:10,109
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,False,110,polar contrast,marked,109.13349289007465,250,251,109.13349289007465,285,1,0.007957011461257935,False,10:10,360
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,False,110,polar shape,marked,109.13349289007465,141,140,109.13349289007465,285,1,0.007957011461257935,False,10:10,251
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,False,110,rays,templates,0,699,479,109.13349289007465,285,1,0.007957011461257935,False,10:10,89
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,False,110,polar contrast,templates,0,699,339,109.13349289007465,285,1,0.007957011461257935,False,10:10,89
+8,train/Mpho-Mojapelo-commons_wikimedia_org-pink-alarm-on-table.jpg,correct,False,110,polar shape,templates,0,339,338,109.13349289007465,285,1,0.007957011461257935,False,10:10,271
+9,train/jonny-gios-unsplash.jpg,correct,False,0,rays,up,0,612,611,nan,nan,0,nan,False,10:51,39
+9,train/jonny-gios-unsplash.jpg,correct,False,0,polar contrast,up,0,611,612,nan,nan,0,nan,False,10:51,40
+9,train/jonny-gios-unsplash.jpg,correct,False,0,polar shape,up,0,611,612,nan,nan,0,nan,False,10:51,40
+10,train/ruslansikunov-coffee-pixabay.jpg,correct,False,0,rays,up,0,426,427,nan,nan,0,nan,False,07:04,2
+10,train/ruslansikunov-coffee-pixabay.jpg,correct,False,0,polar contrast,up,0,416,423,nan,nan,0,nan,False,07:04,8
+10,train/ruslansikunov-coffee-pixabay.jpg,correct,False,0,polar shape,up,0,356,56,nan,nan,0,nan,False,07:04,68
+11,train/pasja1000-pixabay.jpg,correct,False,0,rays,up,0,125,70,nan,nan,0,nan,False,01:09,56
+11,train/pasja1000-pixabay.jpg,correct,False,0,polar contrast,up,0,125,124,nan,nan,0,nan,False,01:09,56
+11,train/pasja1000-pixabay.jpg,correct,False,0,polar shape,up,0,125,124,nan,nan,0,nan,False,01:09,56
+12,train/content-pixie-unsplash.jpg,correct,False,0,rays,up,0,344,343,359.9999572382385,90,2,0.027487019697825077,False,03:40,124
+12,train/content-pixie-unsplash.jpg,correct,False,0,polar contrast,up,0,340,220,359.9999572382385,90,2,0.027487019697825077,False,03:40,120
+12,train/content-pixie-unsplash.jpg,correct,False,0,polar shape,up,0,220,520,359.9999572382385,90,2,0.027487019697825077,False,03:40,0
+12,train/content-pixie-unsplash.jpg,correct,False,0,rays,marked,359.9999572382385,344,343,359.9999572382385,90,2,0.027487019697825077,False,03:40,124
+12,train/content-pixie-unsplash.jpg,correct,False,0,polar contrast,marked,359.9999572382385,340,220,359.9999572382385,90,2,0.027487019697825077,False,03:40,120
+12,train/content-pixie-unsplash.jpg,correct,False,0,polar shape,marked,359.9999572382385,220,520,359.9999572382385,90,2,0.027487019697825077,False,03:40,0
+12,train/content-pixie-unsplash.jpg,correct,False,0,rays,templates,0,344,343,359.9999572382385,90,2,0.027487019697825077,False,03:40,124
+12,train/content-pixie-unsplash.jpg,correct,False,0,polar contrast,templates,0,340,220,359.9999572382385,90,2,0.027487019697825077,False,03:40,120
+12,train/content-pixie-unsplash.jpg,correct,False,0,polar shape,templates,0,220,520,359.9999572382385,90,2,0.027487019697825077,False,03:40,0
+12,train/content-pixie-unsplash.jpg,correct,True,0,rays,up,0,344,343,359.9999572280888,90,2,0.026846746603647942,False,03:40,124
+12,train/content-pixie-unsplash.jpg,correct,True,0,polar contrast,up,0,340,220,359.9999572280888,90,2,0.026846746603647942,False,03:40,120
+12,train/content-pixie-unsplash.jpg,correct,True,0,polar shape,up,0,220,520,359.9999572280888,90,2,0.026846746603647942,False,03:40,0
+12,train/content-pixie-unsplash.jpg,correct,True,0,rays,marked,359.9999572280888,344,343,359.9999572280888,90,2,0.026846746603647942,False,03:40,124
+12,train/content-pixie-unsplash.jpg,correct,True,0,polar contrast,marked,359.9999572280888,340,220,359.9999572280888,90,2,0.026846746603647942,False,03:40,120
+12,train/content-pixie-unsplash.jpg,correct,True,0,polar shape,marked,359.9999572280888,220,520,359.9999572280888,90,2,0.026846746603647942,False,03:40,0
+12,train/content-pixie-unsplash.jpg,correct,True,0,rays,templates,0,344,343,359.9999572280888,90,2,0.026846746603647942,False,03:40,124
+12,train/content-pixie-unsplash.jpg,correct,True,0,polar contrast,templates,0,340,220,359.9999572280888,90,2,0.026846746603647942,False,03:40,120
+12,train/content-pixie-unsplash.jpg,correct,True,0,polar shape,templates,0,220,520,359.9999572280888,90,2,0.026846746603647942,False,03:40,0
+12,train/content-pixie-unsplash.jpg,correct,False,35,rays,up,0,410,409,34.999957238238494,120,2,0.017301758130391365,False,03:40,190
+12,train/content-pixie-unsplash.jpg,correct,False,35,polar contrast,up,0,406,286,34.999957238238494,120,2,0.017301758130391365,False,03:40,186
+12,train/content-pixie-unsplash.jpg,correct,False,35,polar shape,up,0,286,586,34.999957238238494,120,2,0.017301758130391365,False,03:40,66
+12,train/content-pixie-unsplash.jpg,correct,False,35,rays,marked,34.999957238238494,344,343,34.999957238238494,120,2,0.017301758130391365,False,03:40,124
+12,train/content-pixie-unsplash.jpg,correct,False,35,polar contrast,marked,34.999957238238494,340,220,34.999957238238494,120,2,0.017301758130391365,False,03:40,120
+12,train/content-pixie-unsplash.jpg,correct,False,35,polar shape,marked,34.999957238238494,220,520,34.999957238238494,120,2,0.017301758130391365,False,03:40,0
+12,train/content-pixie-unsplash.jpg,correct,False,35,rays,templates,0,410,409,34.999957238238494,120,2,0.017301758130391365,False,03:40,190
+12,train/content-pixie-unsplash.jpg,correct,False,35,polar contrast,templates,0,406,286,34.999957238238494,120,2,0.017301758130391365,False,03:40,186
+12,train/content-pixie-unsplash.jpg,correct,False,35,polar shape,templates,0,286,586,34.999957238238494,120,2,0.017301758130391365,False,03:40,66
+13,train/mikhail-nilov-pexels.jpg,correct,False,0,rays,up,0,4,3,nan,nan,0,nan,False,02:03,119
+13,train/mikhail-nilov-pexels.jpg,correct,False,0,polar contrast,up,0,4,3,nan,nan,0,nan,False,02:03,119
+13,train/mikhail-nilov-pexels.jpg,correct,False,0,polar shape,up,0,60,360,nan,nan,0,nan,False,02:03,63
+14,train/yaniv-knobel-unsplash.jpg,miss,False,0,rays,up,0,361,362,nan,nan,0,nan,False,05:46,15
+14,train/yaniv-knobel-unsplash.jpg,miss,False,0,polar contrast,up,0,691,694,nan,nan,0,nan,False,05:46,345
+14,train/yaniv-knobel-unsplash.jpg,miss,False,0,polar shape,up,0,691,694,nan,nan,0,nan,False,05:46,345
+15,train/Silent-killer18-commons_wikimedia_org-pink-alarm-clock.jpg,correct,False,0,rays,up,0,204,203,nan,nan,0,nan,False,11:19,245
+15,train/Silent-killer18-commons_wikimedia_org-pink-alarm-clock.jpg,correct,False,0,polar contrast,up,0,258,204,nan,nan,0,nan,False,11:19,299
+15,train/Silent-killer18-commons_wikimedia_org-pink-alarm-clock.jpg,correct,False,0,polar shape,up,0,678,258,nan,nan,0,nan,False,11:19,1
+16,train/julius-dollefeld-unsplash.jpg,correct,False,0,rays,up,0,426,427,nan,nan,0,nan,False,05:35,91
+16,train/julius-dollefeld-unsplash.jpg,correct,False,0,polar contrast,up,0,426,424,nan,nan,0,nan,False,05:35,91
+16,train/julius-dollefeld-unsplash.jpg,correct,False,0,polar shape,up,0,276,36,nan,nan,0,nan,False,05:35,59
+17,train/Air-fans-commons_wikimedia_org-coca-cola-clock.jpg,correct,False,0,rays,up,0,431,432,nan,nan,0,nan,False,07:10,1
+17,train/Air-fans-commons_wikimedia_org-coca-cola-clock.jpg,correct,False,0,polar contrast,up,0,431,131,nan,nan,0,nan,False,07:10,1
+17,train/Air-fans-commons_wikimedia_org-coca-cola-clock.jpg,correct,False,0,polar shape,up,0,431,432,nan,nan,0,nan,False,07:10,1
+18,train/lukas-blazek-unsplash.jpg,correct,False,0,rays,up,0,219,218,nan,nan,0,nan,False,02:18,81
+18,train/lukas-blazek-unsplash.jpg,correct,False,0,polar contrast,up,0,219,218,nan,nan,0,nan,False,02:18,81
+18,train/lukas-blazek-unsplash.jpg,correct,False,0,polar shape,up,0,219,218,nan,nan,0,nan,False,02:18,81
+19,train/rory-mckeever-unsplash.jpg,correct,False,0,rays,up,0,390,391,nan,nan,0,nan,False,06:30,0
+19,train/rory-mckeever-unsplash.jpg,correct,False,0,polar contrast,up,0,364,370,nan,nan,0,nan,False,06:30,26
+19,train/rory-mckeever-unsplash.jpg,correct,False,0,polar shape,up,0,331,31,nan,nan,0,nan,False,06:30,59
+20,train/carlos-guevara-pexels.jpg,correct,False,0,rays,up,0,462,463,355.0438195451813,355,1,0.011723528305689512,False,06:42,60
+20,train/carlos-guevara-pexels.jpg,correct,False,0,polar contrast,up,0,523,511,355.0438195451813,355,1,0.011723528305689512,False,06:42,121
+20,train/carlos-guevara-pexels.jpg,correct,False,0,polar shape,up,0,162,462,355.0438195451813,355,1,0.011723528305689512,False,06:42,240
+20,train/carlos-guevara-pexels.jpg,correct,False,0,rays,marked,355.0438195451813,520,519,355.0438195451813,355,1,0.011723528305689512,False,06:42,118
+20,train/carlos-guevara-pexels.jpg,correct,False,0,polar contrast,marked,355.0438195451813,523,524,355.0438195451813,355,1,0.011723528305689512,False,06:42,121
+20,train/carlos-guevara-pexels.jpg,correct,False,0,polar shape,marked,355.0438195451813,163,164,355.0438195451813,355,1,0.011723528305689512,False,06:42,239
+20,train/carlos-guevara-pexels.jpg,correct,False,0,rays,templates,0,462,463,355.0438195451813,355,1,0.011723528305689512,False,06:42,60
+20,train/carlos-guevara-pexels.jpg,correct,False,0,polar contrast,templates,0,523,511,355.0438195451813,355,1,0.011723528305689512,False,06:42,121
+20,train/carlos-guevara-pexels.jpg,correct,False,0,polar shape,templates,0,162,462,355.0438195451813,355,1,0.011723528305689512,False,06:42,240
+20,train/carlos-guevara-pexels.jpg,correct,True,0,rays,up,0,461,462,0.9198537228922928,350,1,0.000727305809656742,False,06:42,59
+20,train/carlos-guevara-pexels.jpg,correct,True,0,polar contrast,up,0,462,461,0.9198537228922928,350,1,0.000727305809656742,False,06:42,60
+20,train/carlos-guevara-pexels.jpg,correct,True,0,polar shape,up,0,462,461,0.9198537228922928,350,1,0.000727305809656742,False,06:42,60
+20,train/carlos-guevara-pexels.jpg,correct,True,0,rays,marked,0.9198537228922928,461,462,0.9198537228922928,350,1,0.000727305809656742,False,06:42,59
+20,train/carlos-guevara-pexels.jpg,correct,True,0,polar contrast,marked,0.9198537228922928,461,462,0.9198537228922928,350,1,0.000727305809656742,False,06:42,59
+20,train/carlos-guevara-pexels.jpg,correct,True,0,polar shape,marked,0.9198537228922928,461,462,0.9198537228922928,350,1,0.000727305809656742,False,06:42,59
+20,train/carlos-guevara-pexels.jpg,correct,True,0,rays,templates,0,461,462,0.9198537228922928,350,1,0.000727305809656742,False,06:42,59
+20,train/carlos-guevara-pexels.jpg,correct,True,0,polar contrast,templates,0,462,461,0.9198537228922928,350,1,0.000727305809656742,False,06:42,60
+20,train/carlos-guevara-pexels.jpg,correct,True,0,polar shape,templates,0,462,461,0.9198537228922928,350,1,0.000727305809656742,False,06:42,60
+20,train/carlos-guevara-pexels.jpg,correct,False,110,rays,up,0,717,718,105.0438195451813,105,1,0.011874963839848818,False,06:42,315
+20,train/carlos-guevara-pexels.jpg,correct,False,110,polar contrast,up,0,0,421,105.0438195451813,105,1,0.011874963839848818,False,06:42,318
+20,train/carlos-guevara-pexels.jpg,correct,False,110,polar shape,up,0,601,421,105.0438195451813,105,1,0.011874963839848818,False,06:42,199
+20,train/carlos-guevara-pexels.jpg,correct,False,110,rays,marked,105.0438195451813,520,519,105.0438195451813,105,1,0.011874963839848818,False,06:42,118
+20,train/carlos-guevara-pexels.jpg,correct,False,110,polar contrast,marked,105.0438195451813,523,524,105.0438195451813,105,1,0.011874963839848818,False,06:42,121
+20,train/carlos-guevara-pexels.jpg,correct,False,110,polar shape,marked,105.0438195451813,163,164,105.0438195451813,105,1,0.011874963839848818,False,06:42,239
+20,train/carlos-guevara-pexels.jpg,correct,False,110,rays,templates,0,717,718,105.0438195451813,105,1,0.011874963839848818,False,06:42,315
+20,train/carlos-guevara-pexels.jpg,correct,False,110,polar contrast,templates,0,0,421,105.0438195451813,105,1,0.011874963839848818,False,06:42,318
+20,train/carlos-guevara-pexels.jpg,correct,False,110,polar shape,templates,0,601,421,105.0438195451813,105,1,0.011874963839848818,False,06:42,199
+21,train/chirayu-trivedi-2-unsplash.jpg,miss,False,0,rays,up,0,683,682,nan,nan,0,nan,False,11:06,17
+21,train/chirayu-trivedi-2-unsplash.jpg,miss,False,0,polar contrast,up,0,295,296,nan,nan,0,nan,False,11:06,349
+21,train/chirayu-trivedi-2-unsplash.jpg,miss,False,0,polar shape,up,0,295,296,nan,nan,0,nan,False,11:06,349
+22,train/variousphotography-pixabay.jpg,correct,False,0,rays,up,0,89,366,nan,nan,0,nan,False,12:04,85
+22,train/variousphotography-pixabay.jpg,correct,False,0,polar contrast,up,0,366,389,nan,nan,0,nan,False,12:04,358
+22,train/variousphotography-pixabay.jpg,correct,False,0,polar shape,up,0,366,367,nan,nan,0,nan,False,12:04,358
+23,train/pdphotos-pixabay.jpg,correct,False,0,rays,up,0,60,5,3.398200642685657,260,0,0.010874132315317753,False,04:04,184
+23,train/pdphotos-pixabay.jpg,correct,False,0,polar contrast,up,0,65,66,3.398200642685657,260,0,0.010874132315317753,False,04:04,179
+23,train/pdphotos-pixabay.jpg,correct,False,0,polar shape,up,0,5,6,3.398200642685657,260,0,0.010874132315317753,False,04:04,239
+23,train/pdphotos-pixabay.jpg,correct,False,0,rays,marked,3.398200642685657,59,60,3.398200642685657,260,0,0.010874132315317753,False,04:04,185
+23,train/pdphotos-pixabay.jpg,correct,False,0,polar contrast,marked,3.398200642685657,65,55,3.398200642685657,260,0,0.010874132315317753,False,04:04,179
+23,train/pdphotos-pixabay.jpg,correct,False,0,polar shape,marked,3.398200642685657,5,4,3.398200642685657,260,0,0.010874132315317753,False,04:04,239
+23,train/pdphotos-pixabay.jpg,correct,False,0,rays,templates,0,60,5,3.398200642685657,260,0,0.010874132315317753,False,04:04,184
+23,train/pdphotos-pixabay.jpg,correct,False,0,polar contrast,templates,0,65,66,3.398200642685657,260,0,0.010874132315317753,False,04:04,179
+23,train/pdphotos-pixabay.jpg,correct,False,0,polar shape,templates,0,5,6,3.398200642685657,260,0,0.010874132315317753,False,04:04,239
+23,train/pdphotos-pixabay.jpg,correct,True,0,rays,up,0,60,5,3.3981774219935175,260,0,0.010919362306594849,False,04:04,184
+23,train/pdphotos-pixabay.jpg,correct,True,0,polar contrast,up,0,65,66,3.3981774219935175,260,0,0.010919362306594849,False,04:04,179
+23,train/pdphotos-pixabay.jpg,correct,True,0,polar shape,up,0,5,6,3.3981774219935175,260,0,0.010919362306594849,False,04:04,239
+23,train/pdphotos-pixabay.jpg,correct,True,0,rays,marked,3.3981774219935175,59,60,3.3981774219935175,260,0,0.010919362306594849,False,04:04,185
+23,train/pdphotos-pixabay.jpg,correct,True,0,polar contrast,marked,3.3981774219935175,65,55,3.3981774219935175,260,0,0.010919362306594849,False,04:04,179
+23,train/pdphotos-pixabay.jpg,correct,True,0,polar shape,marked,3.3981774219935175,5,4,3.3981774219935175,260,0,0.010919362306594849,False,04:04,239
+23,train/pdphotos-pixabay.jpg,correct,True,0,rays,templates,0,60,5,3.3981774219935175,260,0,0.010919362306594849,False,04:04,184
+23,train/pdphotos-pixabay.jpg,correct,True,0,polar contrast,templates,0,65,66,3.3981774219935175,260,0,0.010919362306594849,False,04:04,179
+23,train/pdphotos-pixabay.jpg,correct,True,0,polar shape,templates,0,5,6,3.3981774219935175,260,0,0.010919362306594849,False,04:04,239
+23,train/pdphotos-pixabay.jpg,correct,False,110,rays,up,0,203,204,113.39820064268565,10,0,0.003417879343032837,False,04:04,41
+23,train/pdphotos-pixabay.jpg,correct,False,110,polar contrast,up,0,444,277,113.39820064268565,10,0,0.003417879343032837,False,04:04,200
+23,train/pdphotos-pixabay.jpg,correct,False,110,polar shape,up,0,444,443,113.39820064268565,10,0,0.003417879343032837,False,04:04,200
+23,train/pdphotos-pixabay.jpg,correct,False,110,rays,marked,113.39820064268565,59,60,113.39820064268565,10,0,0.003417879343032837,False,04:04,185
+23,train/pdphotos-pixabay.jpg,correct,False,110,polar contrast,marked,113.39820064268565,65,55,113.39820064268565,10,0,0.003417879343032837,False,04:04,179
+23,train/pdphotos-pixabay.jpg,correct,False,110,polar shape,marked,113.39820064268565,125,665,113.39820064268565,10,0,0.003417879343032837,False,04:04,119
+23,train/pdphotos-pixabay.jpg,correct,False,110,rays,templates,0,203,204,113.39820064268565,10,0,0.003417879343032837,False,04:04,41
+23,train/pdphotos-pixabay.jpg,correct,False,110,polar contrast,templates,0,444,277,113.39820064268565,10,0,0.003417879343032837,False,04:04,200
+23,train/pdphotos-pixabay.jpg,correct,False,110,polar shape,templates,0,444,443,113.39820064268565,10,0,0.003417879343032837,False,04:04,200
+24,train/nathan-dumlao-unsplash.jpg,correct,False,0,rays,up,0,149,148,7.249615667627567,185,1,0.00825582941373193,False,02:28,1
+24,train/nathan-dumlao-unsplash.jpg,correct,False,0,polar contrast,up,0,149,148,7.249615667627567,185,1,0.00825582941373193,False,02:28,1
+24,train/nathan-dumlao-unsplash.jpg,correct,False,0,polar shape,up,0,149,148,7.249615667627567,185,1,0.00825582941373193,False,02:28,1
+24,train/nathan-dumlao-unsplash.jpg,correct,False,0,rays,marked,7.249615667627567,148,147,7.249615667627567,185,1,0.00825582941373193,False,02:28,0
+24,train/nathan-dumlao-unsplash.jpg,correct,False,0,polar contrast,marked,7.249615667627567,148,147,7.249615667627567,185,1,0.00825582941373193,False,02:28,0
+24,train/nathan-dumlao-unsplash.jpg,correct,False,0,polar shape,marked,7.249615667627567,148,147,7.249615667627567,185,1,0.00825582941373193,False,02:28,0
+24,train/nathan-dumlao-unsplash.jpg,correct,False,0,rays,templates,0,149,148,7.249615667627567,185,1,0.00825582941373193,False,02:28,1
+24,train/nathan-dumlao-unsplash.jpg,correct,False,0,polar contrast,templates,0,149,148,7.249615667627567,185,1,0.00825582941373193,False,02:28,1
+24,train/nathan-dumlao-unsplash.jpg,correct,False,0,polar shape,templates,0,149,148,7.249615667627567,185,1,0.00825582941373193,False,02:28,1
+24,train/nathan-dumlao-unsplash.jpg,correct,True,0,rays,up,0,149,148,7.247047395870013,185,1,0.014674852291742924,False,02:28,1
+24,train/nathan-dumlao-unsplash.jpg,correct,True,0,polar contrast,up,0,149,148,7.247047395870013,185,1,0.014674852291742924,False,02:28,1
+24,train/nathan-dumlao-unsplash.jpg,correct,True,0,polar shape,up,0,149,148,7.247047395870013,185,1,0.014674852291742924,False,02:28,1
+24,train/nathan-dumlao-unsplash.jpg,correct,True,0,rays,marked,7.247047395870013,148,147,7.247047395870013,185,1,0.014674852291742924,False,02:28,0
+24,train/nathan-dumlao-unsplash.jpg,correct,True,0,polar contrast,marked,7.247047395870013,148,147,7.247047395870013,185,1,0.014674852291742924,False,02:28,0
+24,train/nathan-dumlao-unsplash.jpg,correct,True,0,polar shape,marked,7.247047395870013,148,147,7.247047395870013,185,1,0.014674852291742924,False,02:28,0
+24,train/nathan-dumlao-unsplash.jpg,correct,True,0,rays,templates,0,149,148,7.247047395870013,185,1,0.014674852291742924,False,02:28,1
+24,train/nathan-dumlao-unsplash.jpg,correct,True,0,polar contrast,templates,0,149,148,7.247047395870013,185,1,0.014674852291742924,False,02:28,1
+24,train/nathan-dumlao-unsplash.jpg,correct,True,0,polar shape,templates,0,149,148,7.247047395870013,185,1,0.014674852291742924,False,02:28,1
+24,train/nathan-dumlao-unsplash.jpg,correct,False,35,rays,up,0,215,214,42.249615667627566,220,1,0.005033353964487786,False,02:28,67
+24,train/nathan-dumlao-unsplash.jpg,correct,False,35,polar contrast,up,0,215,214,42.249615667627566,220,1,0.005033353964487786,False,02:28,67
+24,train/nathan-dumlao-unsplash.jpg,correct,False,35,polar shape,up,0,215,575,42.249615667627566,220,1,0.005033353964487786,False,02:28,67
+24,train/nathan-dumlao-unsplash.jpg,correct,False,35,rays,marked,42.249615667627566,148,147,42.249615667627566,220,1,0.005033353964487786,False,02:28,0
+24,train/nathan-dumlao-unsplash.jpg,correct,False,35,polar contrast,marked,42.249615667627566,148,147,42.249615667627566,220,1,0.005033353964487786,False,02:28,0
+24,train/nathan-dumlao-unsplash.jpg,correct,False,35,polar shape,marked,42.249615667627566,148,147,42.249615667627566,220,1,0.005033353964487786,False,02:28,0
+24,train/nathan-dumlao-unsplash.jpg,correct,False,35,rays,templates,0,215,214,42.249615667627566,220,1,0.005033353964487786,False,02:28,67
+24,train/nathan-dumlao-unsplash.jpg,correct,False,35,polar contrast,templates,0,215,214,42.249615667627566,220,1,0.005033353964487786,False,02:28,67
+24,train/nathan-dumlao-unsplash.jpg,correct,False,35,polar shape,templates,0,215,575,42.249615667627566,220,1,0.005033353964487786,False,02:28,67
+25,train/yash-parashar-2-unsplash.jpg,correct,False,0,rays,up,0,454,455,nan,nan,0,nan,False,07:34,0
+25,train/yash-parashar-2-unsplash.jpg,correct,False,0,polar contrast,up,0,694,454,nan,nan,0,nan,False,07:34,240
+25,train/yash-parashar-2-unsplash.jpg,correct,False,0,polar shape,up,0,418,419,nan,nan,0,nan,False,07:34,36
+26,train/engin-akyurt-2-unsplash.jpg,correct,False,0,rays,up,0,545,546,nan,nan,0,nan,False,11:46,161
+26,train/engin-akyurt-2-unsplash.jpg,correct,False,0,polar contrast,up,0,545,546,nan,nan,0,nan,False,11:46,161
+26,train/engin-akyurt-2-unsplash.jpg,correct,False,0,polar shape,up,0,425,526,nan,nan,0,nan,False,11:46,281
+27,train/ondrej-supitar-unsplash.jpg,correct,False,0,rays,up,0,360,359,nan,nan,0,nan,False,04:38,82
+27,train/ondrej-supitar-unsplash.jpg,correct,False,0,polar contrast,up,0,360,359,nan,nan,0,nan,False,04:38,82
+27,train/ondrej-supitar-unsplash.jpg,correct,False,0,polar shape,up,0,390,389,nan,nan,0,nan,False,04:38,112
+28,train/ximena-balderas-unsplash.jpg,correct,False,0,rays,up,0,208,209,nan,nan,0,nan,False,03:16,12
+28,train/ximena-balderas-unsplash.jpg,correct,False,0,polar contrast,up,0,329,209,nan,nan,0,nan,False,03:16,133
+28,train/ximena-balderas-unsplash.jpg,correct,False,0,polar shape,up,0,29,209,nan,nan,0,nan,False,03:16,167
+29,train/joan-tran-unsplash.jpg,correct,False,0,rays,up,0,309,310,nan,nan,0,nan,False,10:09,300
+29,train/joan-tran-unsplash.jpg,correct,False,0,polar contrast,up,0,309,110,nan,nan,0,nan,False,10:09,300
+29,train/joan-tran-unsplash.jpg,correct,False,0,polar shape,up,0,609,9,nan,nan,0,nan,False,10:09,0
+30,train/tookapic-pixabay.jpg,correct,False,0,rays,up,0,684,683,nan,nan,0,nan,False,11:24,0
+30,train/tookapic-pixabay.jpg,correct,False,0,polar contrast,up,0,684,683,nan,nan,0,nan,False,11:24,0
+30,train/tookapic-pixabay.jpg,correct,False,0,polar shape,up,0,297,298,nan,nan,0,nan,False,11:24,333
+31,train/zoshua-colah-unsplash.jpg,borderline,False,0,rays,up,0,396,397,nan,nan,0,nan,False,06:35,1
+31,train/zoshua-colah-unsplash.jpg,borderline,False,0,polar contrast,up,0,397,396,nan,nan,0,nan,False,06:35,2
+31,train/zoshua-colah-unsplash.jpg,borderline,False,0,polar shape,up,0,693,694,nan,nan,0,nan,False,06:35,298
+32,train/yanghong-yu-unsplash.jpg,correct,False,0,rays,up,0,359,358,358.25766605422876,115,2,0.018572201331456484,False,05:59,0
+32,train/yanghong-yu-unsplash.jpg,correct,False,0,polar contrast,up,0,359,360,358.25766605422876,115,2,0.018572201331456484,False,05:59,0
+32,train/yanghong-yu-unsplash.jpg,correct,False,0,polar shape,up,0,359,479,358.25766605422876,115,2,0.018572201331456484,False,05:59,0
+32,train/yanghong-yu-unsplash.jpg,correct,False,0,rays,marked,358.25766605422876,359,358,358.25766605422876,115,2,0.018572201331456484,False,05:59,0
+32,train/yanghong-yu-unsplash.jpg,correct,False,0,polar contrast,marked,358.25766605422876,360,359,358.25766605422876,115,2,0.018572201331456484,False,05:59,1
+32,train/yanghong-yu-unsplash.jpg,correct,False,0,polar shape,marked,358.25766605422876,59,60,358.25766605422876,115,2,0.018572201331456484,False,05:59,300
+32,train/yanghong-yu-unsplash.jpg,correct,False,0,rays,templates,0,359,358,358.25766605422876,115,2,0.018572201331456484,False,05:59,0
+32,train/yanghong-yu-unsplash.jpg,correct,False,0,polar contrast,templates,0,359,360,358.25766605422876,115,2,0.018572201331456484,False,05:59,0
+32,train/yanghong-yu-unsplash.jpg,correct,False,0,polar shape,templates,0,359,479,358.25766605422876,115,2,0.018572201331456484,False,05:59,0
+32,train/yanghong-yu-unsplash.jpg,correct,True,0,rays,up,0,692,360,6.624728466925688,100,2,0.018499354521433475,False,05:59,333
+32,train/yanghong-yu-unsplash.jpg,correct,True,0,polar contrast,up,0,7,0,6.624728466925688,100,2,0.018499354521433475,False,05:59,352
+32,train/yanghong-yu-unsplash.jpg,correct,True,0,polar shape,up,0,332,7,6.624728466925688,100,2,0.018499354521433475,False,05:59,27
+32,train/yanghong-yu-unsplash.jpg,correct,True,0,rays,marked,6.624728466925688,691,359,6.624728466925688,100,2,0.018499354521433475,False,05:59,332
+32,train/yanghong-yu-unsplash.jpg,correct,True,0,polar contrast,marked,6.624728466925688,717,691,6.624728466925688,100,2,0.018499354521433475,False,05:59,358
+32,train/yanghong-yu-unsplash.jpg,correct,True,0,polar shape,marked,6.624728466925688,691,692,6.624728466925688,100,2,0.018499354521433475,False,05:59,332
+32,train/yanghong-yu-unsplash.jpg,correct,True,0,rays,templates,0,692,360,6.624728466925688,100,2,0.018499354521433475,False,05:59,333
+32,train/yanghong-yu-unsplash.jpg,correct,True,0,polar contrast,templates,0,7,0,6.624728466925688,100,2,0.018499354521433475,False,05:59,352
+32,train/yanghong-yu-unsplash.jpg,correct,True,0,polar shape,templates,0,332,7,6.624728466925688,100,2,0.018499354521433475,False,05:59,27
+32,train/yanghong-yu-unsplash.jpg,correct,False,110,rays,up,0,229,228,108.25766605422876,225,2,0.022999197244644165,False,05:59,130
+32,train/yanghong-yu-unsplash.jpg,correct,False,110,polar contrast,up,0,589,197,108.25766605422876,225,2,0.022999197244644165,False,05:59,230
+32,train/yanghong-yu-unsplash.jpg,correct,False,110,polar shape,up,0,258,497,108.25766605422876,225,2,0.022999197244644165,False,05:59,101
+32,train/yanghong-yu-unsplash.jpg,correct,False,110,rays,marked,108.25766605422876,359,358,108.25766605422876,225,2,0.022999197244644165,False,05:59,0
+32,train/yanghong-yu-unsplash.jpg,correct,False,110,polar contrast,marked,108.25766605422876,360,359,108.25766605422876,225,2,0.022999197244644165,False,05:59,1
+32,train/yanghong-yu-unsplash.jpg,correct,False,110,polar shape,marked,108.25766605422876,59,360,108.25766605422876,225,2,0.022999197244644165,False,05:59,300
+32,train/yanghong-yu-unsplash.jpg,correct,False,110,rays,templates,0,229,228,108.25766605422876,225,2,0.022999197244644165,False,05:59,130
+32,train/yanghong-yu-unsplash.jpg,correct,False,110,polar contrast,templates,0,589,197,108.25766605422876,225,2,0.022999197244644165,False,05:59,230
+32,train/yanghong-yu-unsplash.jpg,correct,False,110,polar shape,templates,0,258,497,108.25766605422876,225,2,0.022999197244644165,False,05:59,101
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,False,0,rays,up,0,535,534,351.3178620742999,0,2,0.01592077811559045,False,04:24,271
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,False,0,polar contrast,up,0,524,523,351.3178620742999,0,2,0.01592077811559045,False,04:24,260
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,False,0,polar shape,up,0,284,704,351.3178620742999,0,2,0.01592077811559045,False,04:24,20
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,False,0,rays,marked,351.3178620742999,536,537,351.3178620742999,0,2,0.01592077811559045,False,04:24,272
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,False,0,polar contrast,marked,351.3178620742999,541,538,351.3178620742999,0,2,0.01592077811559045,False,04:24,277
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,False,0,polar shape,marked,351.3178620742999,345,346,351.3178620742999,0,2,0.01592077811559045,False,04:24,81
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,False,0,rays,templates,0,535,534,351.3178620742999,0,2,0.01592077811559045,False,04:24,271
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,False,0,polar contrast,templates,0,524,523,351.3178620742999,0,2,0.01592077811559045,False,04:24,260
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,False,0,polar shape,templates,0,284,704,351.3178620742999,0,2,0.01592077811559045,False,04:24,20
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,True,0,rays,up,0,536,537,354.0319611656712,0,1,0.024752597014109257,False,04:24,272
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,True,0,polar contrast,up,0,523,524,354.0319611656712,0,1,0.024752597014109257,False,04:24,259
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,True,0,polar shape,up,0,704,343,354.0319611656712,0,1,0.024752597014109257,False,04:24,280
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,True,0,rays,marked,354.0319611656712,537,538,354.0319611656712,0,1,0.024752597014109257,False,04:24,273
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,True,0,polar contrast,marked,354.0319611656712,524,540,354.0319611656712,0,1,0.024752597014109257,False,04:24,260
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,True,0,polar shape,marked,354.0319611656712,704,345,354.0319611656712,0,1,0.024752597014109257,False,04:24,280
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,True,0,rays,templates,0,536,537,354.0319611656712,0,1,0.024752597014109257,False,04:24,272
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,True,0,polar contrast,templates,0,523,524,354.0319611656712,0,1,0.024752597014109257,False,04:24,259
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,True,0,polar shape,templates,0,704,343,354.0319611656712,0,1,0.024752597014109257,False,04:24,280
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,False,35,rays,up,0,601,600,26.31786207429991,35,2,0.016609569390614864,False,04:24,337
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,False,35,polar contrast,up,0,589,605,26.31786207429991,35,2,0.016609569390614864,False,04:24,325
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,False,35,polar shape,up,0,350,50,26.31786207429991,35,2,0.016609569390614864,False,04:24,86
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,False,35,rays,marked,26.31786207429991,536,537,26.31786207429991,35,2,0.016609569390614864,False,04:24,272
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,False,35,polar contrast,marked,26.31786207429991,541,345,26.31786207429991,35,2,0.016609569390614864,False,04:24,277
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,False,35,polar shape,marked,26.31786207429991,345,346,26.31786207429991,35,2,0.016609569390614864,False,04:24,81
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,False,35,rays,templates,0,601,600,26.31786207429991,35,2,0.016609569390614864,False,04:24,337
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,False,35,polar contrast,templates,0,589,605,26.31786207429991,35,2,0.016609569390614864,False,04:24,325
+33,train/Kaakkara-commons_wikimedia_org-square-wall-clock.jpg,correct,False,35,polar shape,templates,0,350,50,26.31786207429991,35,2,0.016609569390614864,False,04:24,86
+34,train/djedj-pixabay.jpg,correct,False,0,rays,up,0,592,593,nan,nan,0,nan,False,09:53,1
+34,train/djedj-pixabay.jpg,correct,False,0,polar contrast,up,0,593,648,nan,nan,0,nan,False,09:53,0
+34,train/djedj-pixabay.jpg,correct,False,0,polar shape,up,0,168,233,nan,nan,0,nan,False,09:53,295
+35,train/peyman-shojaei-unsplash.jpg,correct,False,0,rays,up,0,385,386,nan,nan,0,nan,False,12:54,331
+35,train/peyman-shojaei-unsplash.jpg,correct,False,0,polar contrast,up,0,297,685,nan,nan,0,nan,False,12:54,243
+35,train/peyman-shojaei-unsplash.jpg,correct,False,0,polar shape,up,0,685,505,nan,nan,0,nan,False,12:54,89
+36,train/coyot-pixabay.jpg,correct,False,0,rays,up,0,663,662,nan,nan,0,nan,False,11:02,1
+36,train/coyot-pixabay.jpg,correct,False,0,polar contrast,up,0,663,655,nan,nan,0,nan,False,11:02,1
+36,train/coyot-pixabay.jpg,correct,False,0,polar shape,up,0,355,715,nan,nan,0,nan,False,11:02,307
+37,train/jessica-mangano-unsplash.jpg,correct,False,0,rays,up,0,300,301,nan,nan,0,nan,False,05:00,0
+37,train/jessica-mangano-unsplash.jpg,correct,False,0,polar contrast,up,0,300,0,nan,nan,0,nan,False,05:00,0
+37,train/jessica-mangano-unsplash.jpg,correct,False,0,polar shape,up,0,300,660,nan,nan,0,nan,False,05:00,0
+38,train/sevenstormphotography-pexels_001.jpg,borderline,False,0,rays,up,0,30,29,nan,nan,0,nan,False,05:05,275
+38,train/sevenstormphotography-pexels_001.jpg,borderline,False,0,polar contrast,up,0,30,362,nan,nan,0,nan,False,05:05,275
+38,train/sevenstormphotography-pexels_001.jpg,borderline,False,0,polar shape,up,0,364,363,nan,nan,0,nan,False,05:05,59
+39,train/ruslansikunov-pixabay_001.jpg,correct,False,0,rays,up,0,420,419,nan,nan,0,nan,False,01:56,304
+39,train/ruslansikunov-pixabay_001.jpg,correct,False,0,polar contrast,up,0,420,429,nan,nan,0,nan,False,01:56,304
+39,train/ruslansikunov-pixabay_001.jpg,correct,False,0,polar shape,up,0,56,60,nan,nan,0,nan,False,01:56,60
+40,train/adhitya-sibikumar-unsplash.jpg,correct,False,0,rays,up,0,646,647,nan,nan,0,nan,False,10:46,0
+40,train/adhitya-sibikumar-unsplash.jpg,correct,False,0,polar contrast,up,0,646,647,nan,nan,0,nan,False,10:46,0
+40,train/adhitya-sibikumar-unsplash.jpg,correct,False,0,polar shape,up,0,646,647,nan,nan,0,nan,False,10:46,0
+41,train/turker-buk-turgut-pexels.jpg,miss,False,0,rays,up,0,636,635,nan,nan,0,nan,False,09:05,91
+41,train/turker-buk-turgut-pexels.jpg,miss,False,0,polar contrast,up,0,662,653,nan,nan,0,nan,False,09:05,117
+41,train/turker-buk-turgut-pexels.jpg,miss,False,0,polar shape,up,0,651,653,nan,nan,0,nan,False,09:05,106
+42,train/abdul-artega-unsplash.jpg,correct,False,0,rays,up,0,307,86,nan,nan,0,nan,False,02:26,161
+42,train/abdul-artega-unsplash.jpg,correct,False,0,polar contrast,up,0,307,145,nan,nan,0,nan,False,02:26,161
+42,train/abdul-artega-unsplash.jpg,correct,False,0,polar shape,up,0,307,145,nan,nan,0,nan,False,02:26,161
+43,train/dpsinghbhullar-pexels.jpg,correct,False,0,rays,up,0,57,56,1.4884698360868045,150,1,0.004486739635467529,False,05:13,256
+43,train/dpsinghbhullar-pexels.jpg,correct,False,0,polar contrast,up,0,425,417,1.4884698360868045,150,1,0.004486739635467529,False,05:13,112
+43,train/dpsinghbhullar-pexels.jpg,correct,False,0,polar shape,up,0,57,417,1.4884698360868045,150,1,0.004486739635467529,False,05:13,256
+43,train/dpsinghbhullar-pexels.jpg,correct,False,0,rays,marked,1.4884698360868045,56,57,1.4884698360868045,150,1,0.004486739635467529,False,05:13,257
+43,train/dpsinghbhullar-pexels.jpg,correct,False,0,polar contrast,marked,1.4884698360868045,425,416,1.4884698360868045,150,1,0.004486739635467529,False,05:13,112
+43,train/dpsinghbhullar-pexels.jpg,correct,False,0,polar shape,marked,1.4884698360868045,56,416,1.4884698360868045,150,1,0.004486739635467529,False,05:13,257
+43,train/dpsinghbhullar-pexels.jpg,correct,False,0,rays,templates,0,57,56,1.4884698360868045,150,1,0.004486739635467529,False,05:13,256
+43,train/dpsinghbhullar-pexels.jpg,correct,False,0,polar contrast,templates,0,425,417,1.4884698360868045,150,1,0.004486739635467529,False,05:13,112
+43,train/dpsinghbhullar-pexels.jpg,correct,False,0,polar shape,templates,0,57,417,1.4884698360868045,150,1,0.004486739635467529,False,05:13,256
+43,train/dpsinghbhullar-pexels.jpg,correct,True,0,rays,up,0,56,57,358.786223077661,150,0,0.009050657351811708,False,05:13,257
+43,train/dpsinghbhullar-pexels.jpg,correct,True,0,polar contrast,up,0,425,416,358.786223077661,150,0,0.009050657351811708,False,05:13,112
+43,train/dpsinghbhullar-pexels.jpg,correct,True,0,polar shape,up,0,56,296,358.786223077661,150,0,0.009050657351811708,False,05:13,257
+43,train/dpsinghbhullar-pexels.jpg,correct,True,0,rays,marked,358.786223077661,56,57,358.786223077661,150,0,0.009050657351811708,False,05:13,257
+43,train/dpsinghbhullar-pexels.jpg,correct,True,0,polar contrast,marked,358.786223077661,425,575,358.786223077661,150,0,0.009050657351811708,False,05:13,112
+43,train/dpsinghbhullar-pexels.jpg,correct,True,0,polar shape,marked,358.786223077661,57,56,358.786223077661,150,0,0.009050657351811708,False,05:13,256
+43,train/dpsinghbhullar-pexels.jpg,correct,True,0,rays,templates,0,56,57,358.786223077661,150,0,0.009050657351811708,False,05:13,257
+43,train/dpsinghbhullar-pexels.jpg,correct,True,0,polar contrast,templates,0,425,416,358.786223077661,150,0,0.009050657351811708,False,05:13,112
+43,train/dpsinghbhullar-pexels.jpg,correct,True,0,polar shape,templates,0,56,296,358.786223077661,150,0,0.009050657351811708,False,05:13,257
+43,train/dpsinghbhullar-pexels.jpg,correct,False,-70,rays,up,0,533,645,291.4884698360868,190,1,0.0005658566951751709,False,05:13,220
+43,train/dpsinghbhullar-pexels.jpg,correct,False,-70,polar contrast,up,0,285,413,291.4884698360868,190,1,0.0005658566951751709,False,05:13,28
+43,train/dpsinghbhullar-pexels.jpg,correct,False,-70,polar shape,up,0,285,645,291.4884698360868,190,1,0.0005658566951751709,False,05:13,28
+43,train/dpsinghbhullar-pexels.jpg,correct,False,-70,rays,marked,291.4884698360868,56,57,291.4884698360868,190,1,0.0005658566951751709,False,05:13,257
+43,train/dpsinghbhullar-pexels.jpg,correct,False,-70,polar contrast,marked,291.4884698360868,425,416,291.4884698360868,190,1,0.0005658566951751709,False,05:13,112
+43,train/dpsinghbhullar-pexels.jpg,correct,False,-70,polar shape,marked,291.4884698360868,56,416,291.4884698360868,190,1,0.0005658566951751709,False,05:13,257
+43,train/dpsinghbhullar-pexels.jpg,correct,False,-70,rays,templates,0,533,645,291.4884698360868,190,1,0.0005658566951751709,False,05:13,220
+43,train/dpsinghbhullar-pexels.jpg,correct,False,-70,polar contrast,templates,0,285,413,291.4884698360868,190,1,0.0005658566951751709,False,05:13,28
+43,train/dpsinghbhullar-pexels.jpg,correct,False,-70,polar shape,templates,0,285,645,291.4884698360868,190,1,0.0005658566951751709,False,05:13,28
+44,train/damir-pexels.jpg,correct,False,0,rays,up,0,151,373,nan,nan,0,nan,False,06:13,222
+44,train/damir-pexels.jpg,correct,False,0,polar contrast,up,0,373,151,nan,nan,0,nan,False,06:13,0
+44,train/damir-pexels.jpg,correct,False,0,polar shape,up,0,373,151,nan,nan,0,nan,False,06:13,0
+45,train/alexas_pixabay_001.jpg,correct,False,0,rays,up,0,660,715,nan,nan,0,nan,False,11:55,55
+45,train/alexas_pixabay_001.jpg,correct,False,0,polar contrast,up,0,660,715,nan,nan,0,nan,False,11:55,55
+45,train/alexas_pixabay_001.jpg,correct,False,0,polar shape,up,0,655,660,nan,nan,0,nan,False,11:55,60
+46,train/monoar_cgi-pixabay.jpg,miss,False,0,rays,up,0,363,364,nan,nan,0,nan,False,01:53,250
+46,train/monoar_cgi-pixabay.jpg,miss,False,0,polar contrast,up,0,29,363,nan,nan,0,nan,False,01:53,84
+46,train/monoar_cgi-pixabay.jpg,miss,False,0,polar shape,up,0,63,64,nan,nan,0,nan,False,01:53,50
+47,train/necip-duman-pexels.jpg,correct,False,0,rays,up,0,480,479,nan,nan,0,nan,False,08:03,3
+47,train/necip-duman-pexels.jpg,correct,False,0,polar contrast,up,0,481,4,nan,nan,0,nan,False,08:03,2
+47,train/necip-duman-pexels.jpg,correct,False,0,polar shape,up,0,99,121,nan,nan,0,nan,False,08:03,336
+48,train/PauloAvida-commons_wikimedia_org-rectangular-dojana-clock.jpg,correct,False,0,rays,up,0,452,451,nan,nan,0,nan,False,07:32,0
+48,train/PauloAvida-commons_wikimedia_org-rectangular-dojana-clock.jpg,correct,False,0,polar contrast,up,0,452,451,nan,nan,0,nan,False,07:32,0
+48,train/PauloAvida-commons_wikimedia_org-rectangular-dojana-clock.jpg,correct,False,0,polar shape,up,0,452,451,nan,nan,0,nan,False,07:32,0
+49,train/k-unsplash.jpg,correct,False,0,rays,up,0,426,427,nan,nan,0,nan,False,03:06,240
+49,train/k-unsplash.jpg,correct,False,0,polar contrast,up,0,426,66,nan,nan,0,nan,False,03:06,240
+49,train/k-unsplash.jpg,correct,False,0,polar shape,up,0,156,157,nan,nan,0,nan,False,03:06,30
+50,train/alexas-4125858_pixabay.jpg,miss,False,0,rays,up,0,691,359,nan,nan,0,nan,False,11:49,18
+50,train/alexas-4125858_pixabay.jpg,miss,False,0,polar contrast,up,0,59,717,nan,nan,0,nan,False,11:49,70
+50,train/alexas-4125858_pixabay.jpg,miss,False,0,polar shape,up,0,691,331,nan,nan,0,nan,False,11:49,18
+51,train/krebsatka-pexels.jpg,correct,False,0,rays,up,0,716,717,nan,nan,0,nan,False,06:56,300
+51,train/krebsatka-pexels.jpg,correct,False,0,polar contrast,up,0,416,415,nan,nan,0,nan,False,06:56,0
+51,train/krebsatka-pexels.jpg,correct,False,0,polar shape,up,0,416,716,nan,nan,0,nan,False,06:56,0
+52,train/sikunovruslan-pexels.jpg,correct,False,0,rays,up,0,546,545,nan,nan,0,nan,False,07:20,106
+52,train/sikunovruslan-pexels.jpg,correct,False,0,polar contrast,up,0,440,80,nan,nan,0,nan,False,07:20,0
+52,train/sikunovruslan-pexels.jpg,correct,False,0,polar shape,up,0,500,246,nan,nan,0,nan,False,07:20,60
+53,train/Sridhar-Rao-commons_wikimedia_org-black-gold-rolex-clock.jpg,correct,False,0,rays,up,0,225,224,nan,nan,0,nan,False,09:18,333
+53,train/Sridhar-Rao-commons_wikimedia_org-black-gold-rolex-clock.jpg,correct,False,0,polar contrast,up,0,234,140,nan,nan,0,nan,False,09:18,324
+53,train/Sridhar-Rao-commons_wikimedia_org-black-gold-rolex-clock.jpg,correct,False,0,polar shape,up,0,140,139,nan,nan,0,nan,False,09:18,302
+54,train/linda-gerbec-unsplash.jpg,borderline,False,0,rays,up,0,299,300,nan,nan,0,nan,False,07:55,176
+54,train/linda-gerbec-unsplash.jpg,borderline,False,0,polar contrast,up,0,658,295,nan,nan,0,nan,False,07:55,183
+54,train/linda-gerbec-unsplash.jpg,borderline,False,0,polar shape,up,0,595,598,nan,nan,0,nan,False,07:55,120
+55,train/waynejackson-pexels.jpg,correct,False,0,rays,up,0,93,92,356.6318082910564,355,2,0.02257754405339557,False,01:33,0
+55,train/waynejackson-pexels.jpg,correct,False,0,polar contrast,up,0,393,93,356.6318082910564,355,2,0.02257754405339557,False,01:33,300
+55,train/waynejackson-pexels.jpg,correct,False,0,polar shape,up,0,93,92,356.6318082910564,355,2,0.02257754405339557,False,01:33,0
+55,train/waynejackson-pexels.jpg,correct,False,0,rays,marked,356.6318082910564,93,94,356.6318082910564,355,2,0.02257754405339557,False,01:33,0
+55,train/waynejackson-pexels.jpg,correct,False,0,polar contrast,marked,356.6318082910564,393,93,356.6318082910564,355,2,0.02257754405339557,False,01:33,300
+55,train/waynejackson-pexels.jpg,correct,False,0,polar shape,marked,356.6318082910564,93,94,356.6318082910564,355,2,0.02257754405339557,False,01:33,0
+55,train/waynejackson-pexels.jpg,correct,False,0,rays,templates,0,93,92,356.6318082910564,355,2,0.02257754405339557,False,01:33,0
+55,train/waynejackson-pexels.jpg,correct,False,0,polar contrast,templates,0,393,93,356.6318082910564,355,2,0.02257754405339557,False,01:33,300
+55,train/waynejackson-pexels.jpg,correct,False,0,polar shape,templates,0,93,92,356.6318082910564,355,2,0.02257754405339557,False,01:33,0
+55,train/waynejackson-pexels.jpg,correct,True,0,rays,up,0,93,92,356.6318398320004,355,2,0.02262232700983685,False,01:33,0
+55,train/waynejackson-pexels.jpg,correct,True,0,polar contrast,up,0,393,93,356.6318398320004,355,2,0.02262232700983685,False,01:33,300
+55,train/waynejackson-pexels.jpg,correct,True,0,polar shape,up,0,93,92,356.6318398320004,355,2,0.02262232700983685,False,01:33,0
+55,train/waynejackson-pexels.jpg,correct,True,0,rays,marked,356.6318398320004,93,94,356.6318398320004,355,2,0.02262232700983685,False,01:33,0
+55,train/waynejackson-pexels.jpg,correct,True,0,polar contrast,marked,356.6318398320004,393,93,356.6318398320004,355,2,0.02262232700983685,False,01:33,300
+55,train/waynejackson-pexels.jpg,correct,True,0,polar shape,marked,356.6318398320004,93,94,356.6318398320004,355,2,0.02262232700983685,False,01:33,0
+55,train/waynejackson-pexels.jpg,correct,True,0,rays,templates,0,93,92,356.6318398320004,355,2,0.02262232700983685,False,01:33,0
+55,train/waynejackson-pexels.jpg,correct,True,0,polar contrast,templates,0,393,93,356.6318398320004,355,2,0.02262232700983685,False,01:33,300
+55,train/waynejackson-pexels.jpg,correct,True,0,polar shape,templates,0,93,92,356.6318398320004,355,2,0.02262232700983685,False,01:33,0
+55,train/waynejackson-pexels.jpg,correct,False,-70,rays,up,0,681,682,286.6318082910564,285,2,0.026505639155705696,False,01:33,132
+55,train/waynejackson-pexels.jpg,correct,False,-70,polar contrast,up,0,681,682,286.6318082910564,285,2,0.026505639155705696,False,01:33,132
+55,train/waynejackson-pexels.jpg,correct,False,-70,polar shape,up,0,681,682,286.6318082910564,285,2,0.026505639155705696,False,01:33,132
+55,train/waynejackson-pexels.jpg,correct,False,-70,rays,marked,286.6318082910564,93,94,286.6318082910564,285,2,0.026505639155705696,False,01:33,0
+55,train/waynejackson-pexels.jpg,correct,False,-70,polar contrast,marked,286.6318082910564,393,93,286.6318082910564,285,2,0.026505639155705696,False,01:33,300
+55,train/waynejackson-pexels.jpg,correct,False,-70,polar shape,marked,286.6318082910564,93,94,286.6318082910564,285,2,0.026505639155705696,False,01:33,0
+55,train/waynejackson-pexels.jpg,correct,False,-70,rays,templates,0,681,682,286.6318082910564,285,2,0.026505639155705696,False,01:33,132
+55,train/waynejackson-pexels.jpg,correct,False,-70,polar contrast,templates,0,681,682,286.6318082910564,285,2,0.026505639155705696,False,01:33,132
+55,train/waynejackson-pexels.jpg,correct,False,-70,polar shape,templates,0,681,682,286.6318082910564,285,2,0.026505639155705696,False,01:33,132
+56,train/Stefi123-commons_wikimedia_org-square-silvoz-clock.jpg,correct,False,0,rays,up,0,222,498,nan,nan,0,nan,False,03:42,0
+56,train/Stefi123-commons_wikimedia_org-square-silvoz-clock.jpg,correct,False,0,polar contrast,up,0,222,498,nan,nan,0,nan,False,03:42,0
+56,train/Stefi123-commons_wikimedia_org-square-silvoz-clock.jpg,correct,False,0,polar shape,up,0,222,221,nan,nan,0,nan,False,03:42,0
+57,train/652234-pixabay.jpg,correct,False,0,rays,up,0,62,63,nan,nan,0,nan,False,12:03,59
+57,train/652234-pixabay.jpg,correct,False,0,polar contrast,up,0,64,62,nan,nan,0,nan,False,12:03,61
+57,train/652234-pixabay.jpg,correct,False,0,polar shape,up,0,64,63,nan,nan,0,nan,False,12:03,61
+58,train/shiona-das-unsplash.jpg,correct,False,0,rays,up,0,482,481,nan,nan,0,nan,False,04:41,201
+58,train/shiona-das-unsplash.jpg,correct,False,0,polar contrast,up,0,280,281,nan,nan,0,nan,False,04:41,1
+58,train/shiona-das-unsplash.jpg,correct,False,0,polar shape,up,0,280,281,nan,nan,0,nan,False,04:41,1
+59,train/jason-tirta-unsplash.jpg,borderline,False,0,rays,up,0,520,519,nan,nan,0,nan,False,11:40,180
+59,train/jason-tirta-unsplash.jpg,borderline,False,0,polar contrast,up,0,522,520,nan,nan,0,nan,False,11:40,178
+59,train/jason-tirta-unsplash.jpg,borderline,False,0,polar shape,up,0,700,400,nan,nan,0,nan,False,11:40,0
+60,train/ihor-lypnytskyi-pexels.jpg,miss,False,0,rays,up,0,635,636,nan,nan,0,nan,False,01:35,180
+60,train/ihor-lypnytskyi-pexels.jpg,miss,False,0,polar contrast,up,0,276,275,nan,nan,0,nan,False,01:35,181
+60,train/ihor-lypnytskyi-pexels.jpg,miss,False,0,polar shape,up,0,335,276,nan,nan,0,nan,False,01:35,240
+61,train/daniil-onischenko-unsplash.jpg,correct,False,0,rays,up,0,244,245,nan,nan,0,nan,False,04:04,0
+61,train/daniil-onischenko-unsplash.jpg,correct,False,0,polar contrast,up,0,244,245,nan,nan,0,nan,False,04:04,0
+61,train/daniil-onischenko-unsplash.jpg,correct,False,0,polar shape,up,0,80,81,nan,nan,0,nan,False,04:04,164
+62,train/yash-parashar-3-unsplash.jpg,correct,False,0,rays,up,0,127,128,nan,nan,0,nan,False,08:07,360
+62,train/yash-parashar-3-unsplash.jpg,correct,False,0,polar contrast,up,0,127,130,nan,nan,0,nan,False,08:07,360
+62,train/yash-parashar-3-unsplash.jpg,correct,False,0,polar shape,up,0,67,667,nan,nan,0,nan,False,08:07,300
+63,train/Islander61-commons_wikimedia_org-red-wall-clock.jpg,correct,False,0,rays,up,0,512,511,nan,nan,0,nan,False,08:31,1
+63,train/Islander61-commons_wikimedia_org-red-wall-clock.jpg,correct,False,0,polar contrast,up,0,512,511,nan,nan,0,nan,False,08:31,1
+63,train/Islander61-commons_wikimedia_org-red-wall-clock.jpg,correct,False,0,polar shape,up,0,512,511,nan,nan,0,nan,False,08:31,1
+64,train/Slcreza-commons_wikimedia_org-casio-wall-clock.jpg,correct,False,0,rays,up,0,154,153,nan,nan,0,nan,False,07:34,300
+64,train/Slcreza-commons_wikimedia_org-casio-wall-clock.jpg,correct,False,0,polar contrast,up,0,398,454,nan,nan,0,nan,False,07:34,56
+64,train/Slcreza-commons_wikimedia_org-casio-wall-clock.jpg,correct,False,0,polar shape,up,0,454,453,nan,nan,0,nan,False,07:34,0
+65,train/alexas-364076_pixabay.jpg,miss,False,0,rays,up,0,162,493,nan,nan,0,nan,False,11:55,167
+65,train/alexas-364076_pixabay.jpg,miss,False,0,polar contrast,up,0,69,162,nan,nan,0,nan,False,11:55,74
+65,train/alexas-364076_pixabay.jpg,miss,False,0,polar shape,up,0,259,258,nan,nan,0,nan,False,11:55,264
+66,train/mayya666-pixabay.jpg,correct,False,0,rays,up,0,60,5,nan,nan,0,nan,False,02:30,90
+66,train/mayya666-pixabay.jpg,correct,False,0,polar contrast,up,0,185,485,nan,nan,0,nan,False,02:30,35
+66,train/mayya666-pixabay.jpg,correct,False,0,polar shape,up,0,185,186,nan,nan,0,nan,False,02:30,35
+67,train/elijah-grimm-unsplash.jpg,correct,False,0,rays,up,0,556,557,nan,nan,0,nan,False,11:09,113
+67,train/elijah-grimm-unsplash.jpg,correct,False,0,polar contrast,up,0,116,670,nan,nan,0,nan,False,11:09,167
+67,train/elijah-grimm-unsplash.jpg,correct,False,0,polar shape,up,0,550,549,nan,nan,0,nan,False,11:09,119
+68,train/publicdomainpictures-pixabay_001.jpg,correct,False,0,rays,up,0,256,201,nan,nan,0,nan,False,03:20,56
+68,train/publicdomainpictures-pixabay_001.jpg,correct,False,0,polar contrast,up,0,201,259,nan,nan,0,nan,False,03:20,1
+68,train/publicdomainpictures-pixabay_001.jpg,correct,False,0,polar shape,up,0,201,321,nan,nan,0,nan,False,03:20,1
+69,train/ali-berke-gul-pexels.jpg,correct,False,0,rays,up,0,707,706,nan,nan,0,nan,False,11:46,1
+69,train/ali-berke-gul-pexels.jpg,correct,False,0,polar contrast,up,0,707,706,nan,nan,0,nan,False,11:46,1
+69,train/ali-berke-gul-pexels.jpg,correct,False,0,polar shape,up,0,707,706,nan,nan,0,nan,False,11:46,1
+70,train/rodolfo-barretto-unsplash.jpg,correct,False,0,rays,up,0,71,72,nan,nan,0,nan,False,01:06,5
+70,train/rodolfo-barretto-unsplash.jpg,correct,False,0,polar contrast,up,0,66,71,nan,nan,0,nan,False,01:06,0
+70,train/rodolfo-barretto-unsplash.jpg,correct,False,0,polar shape,up,0,126,127,nan,nan,0,nan,False,01:06,60
+71,train/ali-bokhari-unsplash.jpg,correct,False,0,rays,up,0,570,571,nan,nan,0,nan,False,09:30,0
+71,train/ali-bokhari-unsplash.jpg,correct,False,0,polar contrast,up,0,570,571,nan,nan,0,nan,False,09:30,0
+71,train/ali-bokhari-unsplash.jpg,correct,False,0,polar shape,up,0,570,571,nan,nan,0,nan,False,09:30,0
+72,train/justin-dyer-unsplash.jpg,correct,False,0,rays,up,0,581,580,nan,nan,0,nan,False,09:40,1
+72,train/justin-dyer-unsplash.jpg,correct,False,0,polar contrast,up,0,581,580,nan,nan,0,nan,False,09:40,1
+72,train/justin-dyer-unsplash.jpg,correct,False,0,polar shape,up,0,581,580,nan,nan,0,nan,False,09:40,1
+73,train/will-grobbelaar-unsplash.jpg,correct,False,0,rays,up,0,666,665,nan,nan,0,nan,False,11:07,1
+73,train/will-grobbelaar-unsplash.jpg,correct,False,0,polar contrast,up,0,654,655,nan,nan,0,nan,False,11:07,13
+73,train/will-grobbelaar-unsplash.jpg,correct,False,0,polar shape,up,0,54,474,nan,nan,0,nan,False,11:07,107
+74,train/congerdesign-new-year-pixabay.jpg,borderline,False,0,rays,up,0,405,404,nan,nan,0,nan,False,06:45,0
+74,train/congerdesign-new-year-pixabay.jpg,borderline,False,0,polar contrast,up,0,524,535,nan,nan,0,nan,False,06:45,119
+74,train/congerdesign-new-year-pixabay.jpg,borderline,False,0,polar shape,up,0,465,464,nan,nan,0,nan,False,06:45,60
+75,train/conor-murphy-unsplash.jpg,borderline,False,0,rays,up,0,558,557,nan,nan,0,nan,False,09:17,1
+75,train/conor-murphy-unsplash.jpg,borderline,False,0,polar contrast,up,0,558,227,nan,nan,0,nan,False,09:17,1
+75,train/conor-murphy-unsplash.jpg,borderline,False,0,polar shape,up,0,558,318,nan,nan,0,nan,False,09:17,1
+76,train/concha-mayo-unsplash.jpg,correct,False,0,rays,up,0,666,665,nan,nan,0,nan,False,12:56,110
+76,train/concha-mayo-unsplash.jpg,correct,False,0,polar contrast,up,0,666,665,nan,nan,0,nan,False,12:56,110
+76,train/concha-mayo-unsplash.jpg,correct,False,0,polar shape,up,0,56,356,nan,nan,0,nan,False,12:56,0
+77,train/chiara-guercio-unsplash.jpg,correct,False,0,rays,up,0,581,470,nan,nan,0,nan,False,03:22,341
+77,train/chiara-guercio-unsplash.jpg,correct,False,0,polar contrast,up,0,497,492,nan,nan,0,nan,False,03:22,295
+77,train/chiara-guercio-unsplash.jpg,correct,False,0,polar shape,up,0,281,161,nan,nan,0,nan,False,03:22,79
+78,train/imad-alassiry-unsplash.jpg,correct,False,0,rays,up,0,682,681,nan,nan,0,nan,False,11:22,0
+78,train/imad-alassiry-unsplash.jpg,correct,False,0,polar contrast,up,0,262,682,nan,nan,0,nan,False,11:22,300
+78,train/imad-alassiry-unsplash.jpg,correct,False,0,polar shape,up,0,682,681,nan,nan,0,nan,False,11:22,0
+79,train/indra-projects-4-unsplash.jpg,correct,False,0,rays,up,0,608,609,357.60460373686635,0,3,0.1688270767529806,True,10:09,1
+79,train/indra-projects-4-unsplash.jpg,correct,False,0,polar contrast,up,0,608,610,357.60460373686635,0,3,0.1688270767529806,True,10:09,1
+79,train/indra-projects-4-unsplash.jpg,correct,False,0,polar shape,up,0,51,50,357.60460373686635,0,3,0.1688270767529806,True,10:09,162
+79,train/indra-projects-4-unsplash.jpg,correct,False,0,rays,marked,357.60460373686635,609,111,357.60460373686635,0,3,0.1688270767529806,True,10:09,0
+79,train/indra-projects-4-unsplash.jpg,correct,False,0,polar contrast,marked,357.60460373686635,610,609,357.60460373686635,0,3,0.1688270767529806,True,10:09,1
+79,train/indra-projects-4-unsplash.jpg,correct,False,0,polar shape,marked,357.60460373686635,51,609,357.60460373686635,0,3,0.1688270767529806,True,10:09,162
+79,train/indra-projects-4-unsplash.jpg,correct,False,0,rays,templates,0,608,609,357.60460373686635,0,3,0.1688270767529806,True,10:09,1
+79,train/indra-projects-4-unsplash.jpg,correct,False,0,polar contrast,templates,0,608,610,357.60460373686635,0,3,0.1688270767529806,True,10:09,1
+79,train/indra-projects-4-unsplash.jpg,correct,False,0,polar shape,templates,0,51,50,357.60460373686635,0,3,0.1688270767529806,True,10:09,162
+79,train/indra-projects-4-unsplash.jpg,correct,True,0,rays,up,0,608,609,357.60463375020976,0,3,0.1688072681427002,True,10:09,1
+79,train/indra-projects-4-unsplash.jpg,correct,True,0,polar contrast,up,0,608,610,357.60463375020976,0,3,0.1688072681427002,True,10:09,1
+79,train/indra-projects-4-unsplash.jpg,correct,True,0,polar shape,up,0,51,50,357.60463375020976,0,3,0.1688072681427002,True,10:09,162
+79,train/indra-projects-4-unsplash.jpg,correct,True,0,rays,marked,357.60463375020976,609,111,357.60463375020976,0,3,0.1688072681427002,True,10:09,0
+79,train/indra-projects-4-unsplash.jpg,correct,True,0,polar contrast,marked,357.60463375020976,610,609,357.60463375020976,0,3,0.1688072681427002,True,10:09,1
+79,train/indra-projects-4-unsplash.jpg,correct,True,0,polar shape,marked,357.60463375020976,51,609,357.60463375020976,0,3,0.1688072681427002,True,10:09,162
+79,train/indra-projects-4-unsplash.jpg,correct,True,0,rays,templates,0,608,609,357.60463375020976,0,3,0.1688072681427002,True,10:09,1
+79,train/indra-projects-4-unsplash.jpg,correct,True,0,polar contrast,templates,0,608,610,357.60463375020976,0,3,0.1688072681427002,True,10:09,1
+79,train/indra-projects-4-unsplash.jpg,correct,True,0,polar shape,templates,0,51,50,357.60463375020976,0,3,0.1688072681427002,True,10:09,162
+79,train/indra-projects-4-unsplash.jpg,correct,False,-70,rays,up,0,477,476,287.60460373686635,290,3,0.16535349686940515,True,10:09,132
+79,train/indra-projects-4-unsplash.jpg,correct,False,-70,polar contrast,up,0,699,458,287.60460373686635,290,3,0.16535349686940515,True,10:09,90
+79,train/indra-projects-4-unsplash.jpg,correct,False,-70,polar shape,up,0,699,639,287.60460373686635,290,3,0.16535349686940515,True,10:09,90
+79,train/indra-projects-4-unsplash.jpg,correct,False,-70,rays,marked,287.60460373686635,609,111,287.60460373686635,290,3,0.16535349686940515,True,10:09,0
+79,train/indra-projects-4-unsplash.jpg,correct,False,-70,polar contrast,marked,287.60460373686635,609,610,287.60460373686635,290,3,0.16535349686940515,True,10:09,0
+79,train/indra-projects-4-unsplash.jpg,correct,False,-70,polar shape,marked,287.60460373686635,51,609,287.60460373686635,290,3,0.16535349686940515,True,10:09,162
+79,train/indra-projects-4-unsplash.jpg,correct,False,-70,rays,templates,290,608,609,287.60460373686635,290,3,0.16535349686940515,True,10:09,1
+79,train/indra-projects-4-unsplash.jpg,correct,False,-70,polar contrast,templates,290,608,610,287.60460373686635,290,3,0.16535349686940515,True,10:09,1
+79,train/indra-projects-4-unsplash.jpg,correct,False,-70,polar shape,templates,290,111,51,287.60460373686635,290,3,0.16535349686940515,True,10:09,222
+80,train/Adoscam-commons_wikimedia_org-gold-white-wall-clock.jpg,correct,False,0,rays,up,0,299,298,nan,nan,0,nan,False,05:00,1
+80,train/Adoscam-commons_wikimedia_org-gold-white-wall-clock.jpg,correct,False,0,polar contrast,up,0,299,239,nan,nan,0,nan,False,05:00,1
+80,train/Adoscam-commons_wikimedia_org-gold-white-wall-clock.jpg,correct,False,0,polar shape,up,0,659,239,nan,nan,0,nan,False,05:00,359
+81,train/jimmykphotos-pexels.jpg,borderline,False,0,rays,up,0,230,231,nan,nan,0,nan,False,05:33,103
+81,train/jimmykphotos-pexels.jpg,borderline,False,0,polar contrast,up,0,600,530,nan,nan,0,nan,False,05:33,267
+81,train/jimmykphotos-pexels.jpg,borderline,False,0,polar shape,up,0,380,360,nan,nan,0,nan,False,05:33,47
+82,train/piro4d-the-summer-pixabay.jpg,correct,False,0,rays,up,0,139,138,nan,nan,0,nan,False,03:00,41
+82,train/piro4d-the-summer-pixabay.jpg,correct,False,0,polar contrast,up,0,199,139,nan,nan,0,nan,False,03:00,19
+82,train/piro4d-the-summer-pixabay.jpg,correct,False,0,polar shape,up,0,199,198,nan,nan,0,nan,False,03:00,19
+83,train/Zv0486-commonswiki-commons_wikimedia_org-white-two-hand-clock.jpg,correct,False,0,rays,up,0,571,572,nan,nan,0,nan,False,09:31,0
+83,train/Zv0486-commonswiki-commons_wikimedia_org-white-two-hand-clock.jpg,correct,False,0,polar contrast,up,0,571,572,nan,nan,0,nan,False,09:31,0
+83,train/Zv0486-commonswiki-commons_wikimedia_org-white-two-hand-clock.jpg,correct,False,0,polar shape,up,0,571,572,nan,nan,0,nan,False,09:31,0
+84,train/ruslansikunov-pixabay_002.jpg,correct,False,0,rays,up,0,59,60,nan,nan,0,nan,False,01:58,59
+84,train/ruslansikunov-pixabay_002.jpg,correct,False,0,polar contrast,up,0,59,60,nan,nan,0,nan,False,01:58,59
+84,train/ruslansikunov-pixabay_002.jpg,correct,False,0,polar shape,up,0,299,359,nan,nan,0,nan,False,01:58,181
+85,train/monikawl999-pixabay.jpg,correct,False,0,rays,up,0,686,687,nan,nan,0,nan,False,11:07,19
+85,train/monikawl999-pixabay.jpg,correct,False,0,polar contrast,up,0,716,670,nan,nan,0,nan,False,11:07,49
+85,train/monikawl999-pixabay.jpg,correct,False,0,polar shape,up,0,716,715,nan,nan,0,nan,False,11:07,49
+86,train/immo-wegmann-unsplash.jpg,correct,False,0,rays,up,0,660,715,nan,nan,0,nan,False,11:55,55
+86,train/immo-wegmann-unsplash.jpg,correct,False,0,polar contrast,up,0,660,715,nan,nan,0,nan,False,11:55,55
+86,train/immo-wegmann-unsplash.jpg,correct,False,0,polar shape,up,0,660,661,nan,nan,0,nan,False,11:55,55
+87,train/Head-commons_wikimedia_org-plain-wall-clock.jpg,correct,False,0,rays,up,0,260,261,nan,nan,0,nan,False,04:20,0
+87,train/Head-commons_wikimedia_org-plain-wall-clock.jpg,correct,False,0,polar contrast,up,0,260,238,nan,nan,0,nan,False,04:20,0
+87,train/Head-commons_wikimedia_org-plain-wall-clock.jpg,correct,False,0,polar shape,up,0,260,263,nan,nan,0,nan,False,04:20,0
+88,train/tumisu-pixabay.jpg,correct,False,0,rays,up,0,153,152,nan,nan,0,nan,False,02:33,0
+88,train/tumisu-pixabay.jpg,correct,False,0,polar contrast,up,0,153,393,nan,nan,0,nan,False,02:33,0
+88,train/tumisu-pixabay.jpg,correct,False,0,polar shape,up,0,153,152,nan,nan,0,nan,False,02:33,0
+89,train/Chippollino-commons_wikimedia_org-gold-woven-frame-clock.jpg,correct,False,0,rays,up,0,426,425,nan,nan,0,nan,False,01:00,354
+89,train/Chippollino-commons_wikimedia_org-gold-woven-frame-clock.jpg,correct,False,0,polar contrast,up,0,426,425,nan,nan,0,nan,False,01:00,354
+89,train/Chippollino-commons_wikimedia_org-gold-woven-frame-clock.jpg,correct,False,0,polar shape,up,0,96,36,nan,nan,0,nan,False,01:00,36
+90,train/thepaintedsquare-pexels.jpg,correct,False,0,rays,up,0,609,111,nan,nan,0,nan,False,10:10,1
+90,train/thepaintedsquare-pexels.jpg,correct,False,0,polar contrast,up,0,609,111,nan,nan,0,nan,False,10:10,1
+90,train/thepaintedsquare-pexels.jpg,correct,False,0,polar shape,up,0,591,711,nan,nan,0,nan,False,10:10,19
+91,train/ocean-ng-unsplash.jpg,correct,False,0,rays,up,0,609,110,nan,nan,0,nan,False,10:08,1
+91,train/ocean-ng-unsplash.jpg,correct,False,0,polar contrast,up,0,110,609,nan,nan,0,nan,False,10:08,222
+91,train/ocean-ng-unsplash.jpg,correct,False,0,polar shape,up,0,110,111,nan,nan,0,nan,False,10:08,222
+92,train/tubagus-andri-maulana-unsplash.jpg,correct,False,0,rays,up,0,104,105,nan,nan,0,nan,False,11:08,156
+92,train/tubagus-andri-maulana-unsplash.jpg,correct,False,0,polar contrast,up,0,104,105,nan,nan,0,nan,False,11:08,156
+92,train/tubagus-andri-maulana-unsplash.jpg,correct,False,0,polar shape,up,0,104,608,nan,nan,0,nan,False,11:08,156
+93,train/piro4d-alarm-clock-pixabay.jpg,correct,False,0,rays,up,0,359,360,nan,nan,0,nan,False,03:00,179
+93,train/piro4d-alarm-clock-pixabay.jpg,correct,False,0,polar contrast,up,0,360,359,nan,nan,0,nan,False,03:00,180
+93,train/piro4d-alarm-clock-pixabay.jpg,correct,False,0,polar shape,up,0,270,210,nan,nan,0,nan,False,03:00,90
+94,train/Banffy-commons_wikimedia_org-braun-4765-alarm.jpg,correct,False,0,rays,up,0,249,250,nan,nan,0,nan,False,06:20,131
+94,train/Banffy-commons_wikimedia_org-braun-4765-alarm.jpg,correct,False,0,polar contrast,up,0,369,379,nan,nan,0,nan,False,06:20,11
+94,train/Banffy-commons_wikimedia_org-braun-4765-alarm.jpg,correct,False,0,polar shape,up,0,369,370,nan,nan,0,nan,False,06:20,11
+95,train/brandi-redd-unsplash.jpg,correct,False,0,rays,up,0,154,153,nan,nan,0,nan,False,10:11,263
+95,train/brandi-redd-unsplash.jpg,correct,False,0,polar contrast,up,0,131,611,nan,nan,0,nan,False,10:11,240
+95,train/brandi-redd-unsplash.jpg,correct,False,0,polar shape,up,0,611,612,nan,nan,0,nan,False,10:11,0
+96,train/joshua-hoehne-2-unsplash.jpg,correct,False,0,rays,up,0,255,254,nan,nan,0,nan,False,05:14,59
+96,train/joshua-hoehne-2-unsplash.jpg,correct,False,0,polar contrast,up,0,320,321,nan,nan,0,nan,False,05:14,6
+96,train/joshua-hoehne-2-unsplash.jpg,correct,False,0,polar shape,up,0,320,314,nan,nan,0,nan,False,05:14,6
+97,train/teodora-popa-unsplash.jpg,correct,False,0,rays,up,0,359,360,5.147608984718402,125,2,0.023844510316848755,False,02:42,197
+97,train/teodora-popa-unsplash.jpg,correct,False,0,polar contrast,up,0,341,496,5.147608984718402,125,2,0.023844510316848755,False,02:42,179
+97,train/teodora-popa-unsplash.jpg,correct,False,0,polar shape,up,0,509,508,5.147608984718402,125,2,0.023844510316848755,False,02:42,347
+97,train/teodora-popa-unsplash.jpg,correct,False,0,rays,marked,5.147608984718402,688,687,5.147608984718402,125,2,0.023844510316848755,False,02:42,194
+97,train/teodora-popa-unsplash.jpg,correct,False,0,polar contrast,marked,5.147608984718402,330,340,5.147608984718402,125,2,0.023844510316848755,False,02:42,168
+97,train/teodora-popa-unsplash.jpg,correct,False,0,polar shape,marked,5.147608984718402,688,448,5.147608984718402,125,2,0.023844510316848755,False,02:42,194
+97,train/teodora-popa-unsplash.jpg,correct,False,0,rays,templates,0,359,360,5.147608984718402,125,2,0.023844510316848755,False,02:42,197
+97,train/teodora-popa-unsplash.jpg,correct,False,0,polar contrast,templates,0,341,496,5.147608984718402,125,2,0.023844510316848755,False,02:42,179
+97,train/teodora-popa-unsplash.jpg,correct,False,0,polar shape,templates,0,509,508,5.147608984718402,125,2,0.023844510316848755,False,02:42,347
+97,train/teodora-popa-unsplash.jpg,correct,True,0,rays,up,0,361,360,11.165184931209014,30,1,0.008199294408162472,False,02:42,199
+97,train/teodora-popa-unsplash.jpg,correct,True,0,polar contrast,up,0,481,390,11.165184931209014,30,1,0.008199294408162472,False,02:42,319
+97,train/teodora-popa-unsplash.jpg,correct,True,0,polar shape,up,0,690,689,11.165184931209014,30,1,0.008199294408162472,False,02:42,192
+97,train/teodora-popa-unsplash.jpg,correct,True,0,rays,marked,11.165184931209014,688,687,11.165184931209014,30,1,0.008199294408162472,False,02:42,194
+97,train/teodora-popa-unsplash.jpg,correct,True,0,polar contrast,marked,11.165184931209014,338,339,11.165184931209014,30,1,0.008199294408162472,False,02:42,176
+97,train/teodora-popa-unsplash.jpg,correct,True,0,polar shape,marked,11.165184931209014,448,447,11.165184931209014,30,1,0.008199294408162472,False,02:42,286
+97,train/teodora-popa-unsplash.jpg,correct,True,0,rays,templates,0,361,360,11.165184931209014,30,1,0.008199294408162472,False,02:42,199
+97,train/teodora-popa-unsplash.jpg,correct,True,0,polar contrast,templates,0,481,390,11.165184931209014,30,1,0.008199294408162472,False,02:42,319
+97,train/teodora-popa-unsplash.jpg,correct,True,0,polar shape,templates,0,690,689,11.165184931209014,30,1,0.008199294408162472,False,02:42,192
+97,train/teodora-popa-unsplash.jpg,correct,False,-70,rays,up,0,557,558,295.14760898471843,55,2,0.015476951996485466,False,02:42,325
+97,train/teodora-popa-unsplash.jpg,correct,False,-70,polar contrast,up,0,199,209,295.14760898471843,55,2,0.015476951996485466,False,02:42,37
+97,train/teodora-popa-unsplash.jpg,correct,False,-70,polar shape,up,0,545,365,295.14760898471843,55,2,0.015476951996485466,False,02:42,337
+97,train/teodora-popa-unsplash.jpg,correct,False,-70,rays,marked,295.14760898471843,688,687,295.14760898471843,55,2,0.015476951996485466,False,02:42,194
+97,train/teodora-popa-unsplash.jpg,correct,False,-70,polar contrast,marked,295.14760898471843,340,330,295.14760898471843,55,2,0.015476951996485466,False,02:42,178
+97,train/teodora-popa-unsplash.jpg,correct,False,-70,polar shape,marked,295.14760898471843,675,495,295.14760898471843,55,2,0.015476951996485466,False,02:42,207
+97,train/teodora-popa-unsplash.jpg,correct,False,-70,rays,templates,0,557,558,295.14760898471843,55,2,0.015476951996485466,False,02:42,325
+97,train/teodora-popa-unsplash.jpg,correct,False,-70,polar contrast,templates,0,199,209,295.14760898471843,55,2,0.015476951996485466,False,02:42,37
+97,train/teodora-popa-unsplash.jpg,correct,False,-70,polar shape,templates,0,545,365,295.14760898471843,55,2,0.015476951996485466,False,02:42,337
+98,train/maria-ionova-unsplash.jpg,correct,False,0,rays,up,0,338,447,nan,nan,0,nan,False,07:27,109
+98,train/maria-ionova-unsplash.jpg,correct,False,0,polar contrast,up,0,327,447,nan,nan,0,nan,False,07:27,120
+98,train/maria-ionova-unsplash.jpg,correct,False,0,polar shape,up,0,327,447,nan,nan,0,nan,False,07:27,120
+99,train/alexas_pixabay_002.jpg,miss,False,0,rays,up,0,421,37,nan,nan,0,nan,False,11:49,288
+99,train/alexas_pixabay_002.jpg,miss,False,0,polar contrast,up,0,164,134,nan,nan,0,nan,False,11:49,175
+99,train/alexas_pixabay_002.jpg,miss,False,0,polar shape,up,0,311,312,nan,nan,0,nan,False,11:49,322
+100,train/koolshooters-pexels.jpg,correct,False,0,rays,up,0,612,613,nan,nan,0,nan,False,11:52,100
+100,train/koolshooters-pexels.jpg,correct,False,0,polar contrast,up,0,712,612,nan,nan,0,nan,False,11:52,0
+100,train/koolshooters-pexels.jpg,correct,False,0,polar shape,up,0,712,672,nan,nan,0,nan,False,11:52,0
