@@ -8,7 +8,6 @@ from pathlib import Path
 import cv2
 import numpy as np
 
-
 @dataclass
 class Face:
     """Winning outline and hand pivot in working-image (x, y) coordinates."""
@@ -18,9 +17,16 @@ class Face:
     pivot: np.ndarray
     score: float
 
+def read_time(path: str | Path) -> str | None:
+    """Return the predicted 12-hour HH:MM string, or None if no face was found."""
+    view, face = detect_face(path)
+    if face is None:
+        return None
+    return read_dial(normalize_dial(view, face))
+
 
 def _boundary_support(points, distance):
-    # Sample approximately once per pixel along the entire model boundary.
+    # sample approximately once per pixel along the entire model boundary.
     lengths = np.linalg.norm(np.roll(points, -1, axis=0) - points, axis=1)
     offsets = np.r_[0, np.cumsum(lengths)]
     samples = np.arange(0, offsets[-1], 1.0)
@@ -31,15 +37,19 @@ def _boundary_support(points, distance):
     return np.count_nonzero(distance[sy[inside], sx[inside]] <= 2) / len(samples)
 
 
+# uses our heuristic scoring, look up in report.
+# tries to fit ellipses and quads.
 def _contours(edges, distance):
-    """Fit ellipses and convex quadrilaterals to connected rim fragments."""
-    # Bridge short gaps for tracing. Measure support on the original edges.
-    joined = cv2.morphologyEx(edges, cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8))
-    contours, _ = cv2.findContours(joined, cv2.RETR_LIST, cv2.CHAIN_APPROX_NONE)
+    # edges - white canny pixels
+    # distance - distance map between pixels and canny pixels (see up)
+
+    joined = cv2.morphologyEx(edges, cv2.MORPH_CLOSE, np.ones((3, 3), np.uint8)) # dilates the edge pixels and then erodes them preserving connectedness (i.e. water turns to ice, but droplets that touch when they expand become big droplets - no, that's not a gpt example, that's my example, Linn).
+    contours, _ = cv2.findContours(joined, cv2.RETR_LIST, cv2.CHAIN_APPROX_NONE) #ordered sequences of points that are connected.
     height, width = edges.shape
     proposals = []
 
     def score_outline(kind, points):
+        # kind = "ellipse" | "quad"
         points = np.rint(points).astype(np.int32).reshape(-1, 2)
         x, y = points.T
         if x.min() < 1 or y.min() < 1 or x.max() >= width-1 or y.max() >= height-1:
@@ -80,12 +90,13 @@ _ANGLE_GAP = np.abs(np.arange(180)[:, None] - np.arange(180))
 _SEPARATE = np.minimum(_ANGLE_GAP, 180-_ANGLE_GAP) >= 7
 
 
+# samples a grid of 9 points inside the shape and tries to fit the hands into it, gives a score at the end
 def _hand_evidence(gray, outline):
     centre, (width, height), angle = cv2.minAreaRect(outline.astype(np.float32))
     turn = np.deg2rad(angle)
     basis = np.array([[np.cos(turn), -np.sin(turn)],
                       [np.sin(turn),  np.cos(turn)]]) @ np.diag([width/2, height/2])
-    # Sample in dial coordinates; map points and rays back to image coordinates.
+    # sample in dial coordinates; map points and rays back to image coordinates.
     offsets = _RAYS @ basis.T
     origin = np.asarray(centre) + _PIVOTS @ basis.T
     coords = origin[:, None, None, :] + offsets
@@ -196,7 +207,7 @@ def hand_bearings(dial: np.ndarray) -> tuple[int, int]:
     distance = abs(np.arange(360) - first)
     second = np.argmax(np.where(np.minimum(distance, 360-distance) > 10, profile, 0))
 
-    # The minute hand generally leaves more ink farther out on the dial.
+    # the minute hand generally leaves more ink farther out on the dial.
     if ink[first, outer:].mean() > ink[second, outer:].mean():
         first, second = second, first
     return int((first + 90) % 360), int((second + 90) % 360)
@@ -211,11 +222,3 @@ def time_from_bearings(hour_angle: int, minute_angle: int) -> str:
 def read_dial(dial: np.ndarray) -> str:
     """Read a normalized grayscale dial using image-up as 12. Return HH:MM."""
     return time_from_bearings(*hand_bearings(dial))
-
-
-def read_time(path: str | Path) -> str | None:
-    """Return the predicted 12-hour HH:MM string, or None if no face was found."""
-    view, face = detect_face(path)
-    if face is None:
-        return None
-    return read_dial(normalize_dial(view, face))
