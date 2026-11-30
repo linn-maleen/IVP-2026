@@ -181,8 +181,8 @@ def normalize_dial(view: np.ndarray, face: Face) -> np.ndarray:
                           borderMode=cv2.BORDER_REPLICATE)
 
 
-def read_dial(dial: np.ndarray) -> str:
-    """Read a normalized grayscale dial using image-up as 12. Return HH:MM."""
+def hand_bearings(dial: np.ndarray) -> tuple[int, int]:
+    """Return the hour and minute directions in degrees clockwise from image-up."""
     radius = 96
     warped = cv2.warpPolar(cv2.medianBlur(dial, 5), (radius, 360), (112, 112),
                            radius, cv2.WARP_POLAR_LINEAR)
@@ -199,9 +199,18 @@ def read_dial(dial: np.ndarray) -> str:
     # The minute hand generally leaves more ink farther out on the dial.
     if ink[first, outer:].mean() > ink[second, outer:].mean():
         first, second = second, first
-    minute = round(((second + 90) % 360) / 6) % 60
-    hour = round(((first + 90) % 360) / 30 - minute / 60 - 1) % 12 + 1
+    return int((first + 90) % 360), int((second + 90) % 360)
+
+
+def time_from_bearings(hour_angle: int, minute_angle: int) -> str:
+    minute = round(minute_angle / 6) % 60
+    hour = round(hour_angle / 30 - minute / 60 - 1) % 12 + 1
     return f"{hour:02d}:{minute:02d}"
+
+
+def read_dial(dial: np.ndarray) -> str:
+    """Read a normalized grayscale dial using image-up as 12. Return HH:MM."""
+    return time_from_bearings(*hand_bearings(dial))
 
 
 def read_time(path: str | Path) -> str | None:
