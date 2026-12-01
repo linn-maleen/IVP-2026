@@ -1,0 +1,47 @@
+This is BibTeX, Version 0.99e (TeX Live 2026)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: report.aux
+The style file: cas-model2-names.bst
+Database file #1: references.bib
+Reallocated singl_function (elt_size=4) to 100 items from 50.
+You've used 7 entries,
+            2990 wiz_defined-function locations,
+            773 strings with 7286 characters,
+and the built_in function-call counts, 3951 in all, are:
+= -- 318
+> -- 118
+< -- 6
++ -- 46
+- -- 39
+* -- 370
+:= -- 581
+add.period$ -- 24
+call.type$ -- 7
+change.case$ -- 52
+chr.to.int$ -- 7
+cite$ -- 7
+duplicate$ -- 321
+empty$ -- 293
+format.name$ -- 52
+if$ -- 739
+int.to.chr$ -- 1
+int.to.str$ -- 1
+missing$ -- 55
+newline$ -- 53
+num.names$ -- 28
+pop$ -- 119
+preamble$ -- 1
+purify$ -- 41
+quote$ -- 0
+skip$ -- 111
+stack$ -- 0
+substring$ -- 152
+swap$ -- 203
+text.length$ -- 2
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 63
+warning$ -- 0
+while$ -- 26
+width$ -- 0
+write$ -- 115

@@ -1,0 +1,130 @@
+%%
+%% IVP 2026 report template
+%%
+\documentclass[a4paper,fleqn]{cas-sc}
+
+\usepackage[authoryear]{natbib}
+
+\usepackage{float}
+\usepackage{amsmath}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{multirow}
+\usepackage{gensymb}
+
+%%%Author definitions
+\def\tsc#1{\csdef{#1}{\textsc{\lowercase{#1}}\xspace}}
+
+\begin{document}
+
+\graphicspath{{./}}
+
+% Change your group name in both by replacing X!
+\shorttitle{Group A business of ferrets}
+\shortauthors{Group A business of ferrets}
+
+% Change your group name in both by replacing X!
+\title [mode = title]{IVP2026 Group A business of ferrets Report}
+
+% Change your names here for all members
+% Replace StudentNameX with your full name. You can use spaces here.
+% Replace studentidX with your student id. Only the digits. Do not put i or I at the beginning!
+% Replace kaggleidX with your Kaggle handle and gitnameX with your Git username.
+% Do not omit any optional fields
+% Order of authors should be in alphebetical ordered by last name.
+\author[1]{Linn Maleen Schulze}[studentid=6414209, kaggleid=linnmaleenschulze, gitname=linnmaleen]
+\author[1]{Mihai Solescu}[studentid=6352231, kaggleid=mihaisolescu, gitname=Mihai-Solescu]
+\author[1]{David Weis}[studentid=6414272, kaggleid=rangifertarandus, gitname=elastic-rock]
+
+% Do not change!
+\affiliation[1]{organization={Department of Advanced Computing Sciences, Maastricht University},
+            city={Maastricht},
+            country={The Netherlands}}
+
+% Do not change!!
+\begin{abstract}
+This report has been submitted for the BCS2710A - Image and Video Processing course in Department of Advanced Computing Sciences at Maastricht University. The report is a requirement of the IVP-2026 challenge. The challenge has been created by Dr.\@~Petra Bosilj \citep{the_challenge}.
+\end{abstract}
+
+% Do not change!!
+\begin{keywords}
+BCS2710A \sep IVP2026 \sep Digital images \sep Analogue clock reader 
+\end{keywords}
+\maketitle
+\clearpage
+
+% Your main text goes here!!!!
+
+\section{Methodology}
+
+Our methodology has been based on a number of online code repositories, some research papers, as well as in class material. Specifically, this is DavidePietragalla's Analog Clock Reader repository \citep{davidepietragalla}, wongkj12's clock-reader repository \citep{wongkj12}, trietcs' clock-time-extraction-opencv repository \citep{trietcs}. In the case of public repositories, no code was copied from those, they have only been used as inspiration for our own processing pipeline.
+
+\section*{Face detection}
+We limit the longest side to 720 pixels, convert to grayscale, apply a $5\times5$ Gaussian blur ($\sigma=1$ pixel) and run Canny at 30 and 90. We compute the Euclidean distance map from these edges. To close small gaps, we dilate a copy once with a $3\times3$ square and erode once with the same square. We trace the boundaries, discard small or elongated contours and fit ellipses by least squares (on polynomial terms; \texttt{cv2.fitEllipse}). We also simplify each contour with Douglas-Peucker (\texttt{cv2.approxPolyDP}) to a tolerance of $2.5\%$ of its perimeter and keep convex four-corner outlines, since some watches have square faces, and also adding Hough circles (slightly improving the score for arcane reasons).
+
+We rank each outline by $s^3 a^p h$. Following Cakir et al.~\citeyearpar{cakir2016}, we measure rim coverage. Our support $s$ is the fraction of perimeter samples within two pixels of an original Canny edge. The idea is to penalise partial incomplete shapes, like an ellipse put through part of a teaspoon (actual example from the dataset). The area fraction $a$ is the enclosed area divided by the image area. We tried $p\in\{0.25,0.5,0.75,1,1.5\}$ on the labelled training images and chose $0.75$ based on hand-angle accuracy.
+
+\citet{moreira1996} used radial scans to locate candidate watch hands. For hand evidence $h$, we try nine pivots on a $3\times3$ grid around the center of the outline's minimum-area rectangle. Its half-width and half-height scale the rays and give the grid spacing ($8\%$ of each). Every $2^\circ$ we sample 30 positions from $14\%$ to $72\%$ of the radius, reading the grayscale intensity on the ray and on either side. If the middle is brighter or darker than both sides, $c$ is the smaller absolute difference. Otherwise $c=0$. For a bright hand, $c$ equals half the positive part of the lane-marking response in Eq.~(5) of \citet{nieto2011}. We average $c/(c+20)$ over three bands of ten, from the center out. The short-hand score is $S=\min(b_1,b_2)$ and the long-hand score is $L=\min(b_1,b_2,b_3)$ for band means $b_1,b_2,b_3$. We take the largest $\sqrt{SL}$ over ray pairs at least $14^\circ$ apart at the same pivot, then over all pivots. For the winning face we center a $225\times225$ grayscale crop on its pivot, scale the nominal radius to 96 pixels and apply a $5\times5$ median filter.
+
+\section{Reading the time from the face}
+
+Once the face is correctly selected, the detected circle is unwrapped using the polar unwrapped method. This results in an image where columns of the image represent angles of the detected face circle. Otsu's method is then used to apply thresholding in order to select the arms of the clock. Otsu's method is used specifically to avoid having to set a threshold manually, as it may not be appropriate for the current image, instead allowing it to be selected algorithmically. Next, the band between \(0.15 \times radius\) and \(0.60 \times radius\) is selected to avoid using the regions where the hub and the numerals usually are for peak detection. If the face is dark, the colours are inverted to make sure the resulting binary image is always a white background with black hands.
+
+The hand detection works by computing the mean amount of black colours, representing the hands, for each degree the band. A box filter is applied to smooth values in a 7 degree region. The two degrees with the highest means are then interpreted as the hands. In addition, a constraint for spacing between the two peaks is applied, where they must be at least 10 degrees apart to avoid one thick peak being detected twice. This means that a time such as 12:01 can never be detected, as the constraint prevents times where the hour and minute handle are less than 2 minutes apart from being read as two separate peaks. However, this nonetheless results in better detection outcomes due to the high frequency of double-detection, and demonstrates the limits of classical image processing.
+
+Finally, the two peaks are interpreted based on their length past \(0.6 \times radius\), where the longer one is assumed to be the minute hand and the other the hour hand. Their angles are then determined as \(angle = \theta  + 90\degree\). This is because the unwrapping of the image starts at 90°. As a last step, the angles are converted into minutes and hours whilst following the specified format.
+
+\bibliographystyle{cas-model2-names}
+\bibliography{references}
+
+% \begin{figure}[h]
+%     \centering
+%     \includegraphics[height=150px]{Images/malvestida-unsplash.jpg}
+%     \includegraphics[height=150px]{Images/Phrontis-commons_wikimedia_org-braun-abw30-black.jpg}
+%     \caption{Example figure. Left: photo by malvestida from \url{unsplash.com}. Right: photo by Phrontis from \url{commons.wikimedia.org}, licensed under \href{https://creativecommons.org/licenses/by-sa/3.0/}{CC BY-SA 3.0}.}
+%     \label{fig:image1}
+% \end{figure}
+% \begin{figure}[h]
+%     \centering
+%     \includegraphics[width=0.4\linewidth]{Images/kapa65-pixabay.jpg}
+%     \caption{Second example figure. Photo by kapa65 from \url{pixabay.com}.}
+%     \label{fig:image2}
+% \end{figure}
+
+\section*{AI disclosure (Mihai Solescu)}
+My contribution to face detection was proposing ideas, directing experiments, inspecting plots and failure cases, and deciding what to keep. Codex wrote and ran the notebook cells, produced plots and scores, debugged the code, wrote the final face detector and integrated it with the existing time reader and submission code. I did my initial research through a couple ChatGPT deep research prompts, which found the rim-detection paper by \citet{cakir2016}
+I asked Codex to count Hough lines passing through a box around the center. Codex designed the sampled-ray test instead and carried it from the experiments into the final detector. I missed that difference during review. When I later checked the method with Codex, we found the radial hand search of \citet{moreira1996} and the matching stripe test of \citet{nieto2011}. I cannot verify whether Codex drew on either paper when it generated the code.
+
+\clearpage
+\appendix
+\section{Face-detection design choices}
+Each row shows the same photograph in two runs of a notebook experiment. The outline marks the selected face. The short lines from the pivot show the rays used to score hand evidence.
+
+% Each viewport selects a photo panel from its original notebook figure (PDF points).
+\newcommand{\dialpanel}[2]{%
+  \makebox[\linewidth][c]{\includegraphics[viewport={#2},clip,width=\linewidth,height=39mm,keepaspectratio]{Images/#1.jpg}}}
+\begin{center}
+\small
+\begin{tabular}{@{}m{.27\linewidth}@{\hspace{.02\linewidth}}m{.27\linewidth}@{\hspace{.03\linewidth}}m{.40\linewidth}@{}}
+\textbf{Before} & \textbf{After} & \textbf{What changed} \\[3pt]
+\dialpanel{rim-comparison-7}{2.87 86.01 462.56 393.73} &
+\dialpanel{rim-comparison-7}{473.07 86.01 932.76 393.73} &
+\textbf{Tilted dial.} The original Hough circle extends past the upper rim. The fitted ellipse follows the tilt and has edge support along 88\% of its perimeter. \\[7pt]
+\dialpanel{hand-evidence}{51.73 317.53 145.47 458.12} &
+\dialpanel{hand-evidence}{447.73 317.53 541.47 458.12} &
+\textbf{Hand evidence.} Rim support and area alone select a leaf below the clock. Adding the two-ray score selects the shadowed dial from the same candidates. \\[7pt]
+\dialpanel{area-gain}{16.55 22.06 1335.45 1006.59} &
+\dialpanel{area-gain}{1368.55 22.06 2687.45 1006.59} &
+\textbf{Area weight.} At $p=0.25$ a small outline on a hand wins. At $p=0.75$ the quadrilateral covers the dial. The larger of the two ray-angle errors drops from $32.7^\circ$ to $2.8^\circ$. \\[7pt]
+\dialpanel{hough-pool-examples}{42.04 881.84 427.38 1137.63} &
+\dialpanel{hough-pool-examples}{512.62 881.84 897.96 1137.63} &
+\textbf{Rim hidden by grass.} The best contour extends into the grass. Adding Hough proposals lets a circle follow the visible rim. Both panels use the same scoring rule. \\[7pt]
+\dialpanel{hough-pool-examples}{42.04 297.84 427.38 553.63} &
+\dialpanel{hough-pool-examples}{512.62 297.84 897.96 553.63} &
+\textbf{False circle on gravel.} Adding the same proposals moves the winner from the clock to the gravel. The dial was already a candidate. The error here is in the ranking. \\
+\end{tabular}
+\end{center}
+{\footnotesize Photographs from the IVP-2026 challenge~\citep{the_challenge}. From top to bottom: Karl Callwood and Tolu Akinyemi (Unsplash), PauloAvida (Wikimedia Commons), and Alexas (Pixabay, two photos). Overlays from the project notebook.}
+
+\end{document}

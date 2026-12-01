@@ -1,0 +1,65 @@
+\begin{thebibliography}{7}
+\expandafter\ifx\csname natexlab\endcsname\relax\def\natexlab#1{#1}\fi
+\providecommand{\url}[1]{\texttt{#1}}
+\providecommand{\href}[2]{#2}
+\providecommand{\path}[1]{#1}
+\providecommand{\DOIprefix}{doi:}
+\providecommand{\ArXivprefix}{arXiv:}
+\providecommand{\URLprefix}{URL: }
+\providecommand{\Pubmedprefix}{pmid:}
+\providecommand{\doi}[1]{\href{http://dx.doi.org/#1}{\path{#1}}}
+\providecommand{\Pubmed}[1]{\href{pmid:#1}{\path{#1}}}
+\providecommand{\bibinfo}[2]{#2}
+\ifx\xfnm\relax \def\xfnm[#1]{\unskip,\space#1}\fi
+%Type = Misc
+\bibitem[{Bosilj(2026)}]{the_challenge}
+\bibinfo{author}{Bosilj, P.}, \bibinfo{year}{2026}.
+\newblock \bibinfo{title}{{IVP2026-Challenge}}.
+\newblock
+  \bibinfo{howpublished}{\url{https://www.kaggle.com/competitions/ivp-2026/}}.
+\newblock \bibinfo{note}{Accessed: 2026-10-28}.
+%Type = Inproceedings
+\bibitem[{Cakir et~al.(2016)Cakir, Benligiray and Topal}]{cakir2016}
+\bibinfo{author}{Cakir, H.I.}, \bibinfo{author}{Benligiray, B.},
+  \bibinfo{author}{Topal, C.}, \bibinfo{year}{2016}.
+\newblock \bibinfo{title}{Combining feature-based and model-based approaches
+  for robust ellipse detection}, in: \bibinfo{booktitle}{24th European Signal
+  Processing Conference (EUSIPCO)}, pp. \bibinfo{pages}{2430--2434}.
+\newblock \bibinfo{note}{Section III-C.
+  \url{https://www.eurasip.org/Proceedings/Eusipco/Eusipco2016/papers/1570256298.pdf}}.
+%Type = Misc
+\bibitem[{DavidePietragalla(2025)}]{davidepietragalla}
+\bibinfo{author}{DavidePietragalla}, \bibinfo{year}{2025}.
+\newblock \bibinfo{title}{Analog clock reader}.
+\newblock \bibinfo{note}{Accessed: 2026-11-14}.
+%Type = Techreport
+\bibitem[{Moreira et~al.(1996)Moreira, Fiesler and Pante}]{moreira1996}
+\bibinfo{author}{Moreira, M.}, \bibinfo{author}{Fiesler, E.},
+  \bibinfo{author}{Pante, G.}, \bibinfo{year}{1996}.
+\newblock \bibinfo{title}{Minimizing the Training Set for Image Classification
+  Applied to Quality Control}.
+\newblock \bibinfo{type}{Technical Report} \bibinfo{number}{96-10}. IDIAP.
+\newblock \URLprefix
+  \url{https://publications.idiap.ch/attachments/reports/1996/rr96-10.pdf}.
+%Type = Article
+\bibitem[{Nieto et~al.(2011)Nieto, Arr{\'o}spide~Laborda and
+  Salgado}]{nieto2011}
+\bibinfo{author}{Nieto, M.}, \bibinfo{author}{Arr{\'o}spide~Laborda, J.},
+  \bibinfo{author}{Salgado, L.}, \bibinfo{year}{2011}.
+\newblock \bibinfo{title}{Road environment modeling using robust perspective
+  analysis and recursive {Bayesian} segmentation}.
+\newblock \bibinfo{journal}{Machine Vision and Applications}
+  \bibinfo{volume}{22}, \bibinfo{pages}{927--945}.
+\newblock \DOIprefix\doi{10.1007/s00138-010-0287-7}.
+%Type = Misc
+\bibitem[{trietcs(2024)}]{trietcs}
+\bibinfo{author}{trietcs}, \bibinfo{year}{2024}.
+\newblock \bibinfo{title}{clock-time-extraction-opencv}.
+\newblock \bibinfo{note}{Accessed: 2026-11-14}.
+%Type = Misc
+\bibitem[{wongkj12(2021)}]{wongkj12}
+\bibinfo{author}{wongkj12}, \bibinfo{year}{2021}.
+\newblock \bibinfo{title}{clock-reader}.
+\newblock \bibinfo{note}{Accessed: 2026-11-14}.
+
+\end{thebibliography}
